@@ -109,10 +109,29 @@ select{width:100%;max-width:100%;min-width:0}
 .cat.shut>.grid{display:none}
 .cat.nomatch,.entry.nomatch,.topic.nomatch{display:none}
 @media (max-width:860px){.toc{position:static}}
+
+/* Three tabs: research, what works, funder shelf */
+.tabs{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px;background:var(--bg);border:1px solid var(--line);border-radius:10px}
+.tabs button{all:unset;box-sizing:border-box;cursor:pointer;text-align:center;min-height:48px;padding:8px 10px;border-radius:7px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:600 14.5px/1.25 var(--body);display:grid;align-content:center;gap:2px}
+.tabs button small{font:400 11.5px var(--mono);color:var(--muted)}
+.tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.tabs button[aria-selected="true"] small{color:var(--accent-ink);opacity:.85}
+.tabs button:focus-visible{outline:3px solid #c8962e;outline-offset:2px}
+@media (max-width:560px){.tabs button{font-size:13px;padding:6px 4px}.tabs button small{display:none}}
+.wrap[data-tab="works"] .toc,.wrap[data-tab="funders"] .toc,
+.wrap[data-tab="works"] .findbox,.wrap[data-tab="funders"] .findbox,
+.wrap[data-tab="works"] .std,.wrap[data-tab="funders"] .std,
+.wrap[data-tab="works"] #cite,.wrap[data-tab="funders"] #cite,
+.wrap[data-tab="works"] section.cat:not(#whatworks),
+.wrap[data-tab="funders"] section.cat:not(#funders),
+.wrap[data-tab="research"] section.cat.partner{display:none}
+.wrap[data-tab="works"] .layout,.wrap[data-tab="funders"] .layout{grid-template-columns:minmax(0,1fr)}
+.cat{scroll-margin-top:84px}
+.copy[hidden]{display:none}
 </style>
 </head>
 <body>
-<div class="wrap">
+<div class="wrap" data-tab="research">
   <header>
     <div class="eyebrow"><a href="../">Verdant Equanim</a><span>·</span><a href="../atlas/">Nebraska Stress Atlas</a><span>·</span><a href="../pillars/">Four pillars</a><span>·</span><a href="../results/">Results prototype</a><span>·</span><span>Research Library v1.3 · updated 2026-11-16</span></div>
     <h1 style="margin-top:8px">Research Library</h1>
@@ -127,8 +146,13 @@ select{width:100%;max-width:100%;min-width:0}
     <p class="about" id="roleLine">Pick a role and the shelves below reorder to what that role usually needs first. The entries do not change. Individuals never need a code; everything public is yours.</p>
     <div id="roleExtras" class="roleextras" hidden></div>
   </section>
+  <div class="tabs" role="tablist" aria-label="Sections of the library">
+    <button type="button" role="tab" id="tab-research" data-tab="research" aria-selected="true">Upstream drivers<small>the research, 75 sources</small></button>
+    <button type="button" role="tab" id="tab-works" data-tab="works" aria-selected="false">What works<small>graded interventions</small></button>
+    <button type="button" role="tab" id="tab-funders" data-tab="funders" aria-selected="false">Funder shelf<small>30 programs</small></button>
+  </div>
   <div class="layout">
-    <nav class="panel toc" aria-label="Categories"><h2>Categories</h2><ol><li><a href="#chronic_stress">Chronic stress and chronic disease</a><span>6</span></li><li><a href="#money">Money, work and health</a><span>4</span></li><li><a href="#sleep">Sleep</a><span>5</span></li><li><a href="#mood">Mood and anxiety</a><span>6</span></li><li><a href="#social">Social connection and loneliness</a><span>3</span></li><li><a href="#childhood">Childhood adversity</a><span>16</span></li><li><a href="#family_history">Family history: famine, war and displacement</a><span>2</span></li><li><a href="#food">Food security and diet</a><span>6</span></li><li><a href="#physical_activity">Physical activity</a><span>6</span></li><li><a href="#recreation">Recreation and free time</a><span>3</span></li><li><a href="#environment">Environment</a><span>2</span></li><li><a href="#substance">Substance use</a><span>3</span></li><li><a href="#access">Access to help</a><span>2</span></li><li><a href="#differences">Differences by race, sex, income and disability</a><span>4</span></li><li><a href="#methods">Methods and data sources</a><span>7</span></li><li><a href="#funders">Funder shelf</a><span>30</span></li></ol></nav>
+    <nav class="panel toc" aria-label="Categories"><h2>Categories</h2><ol><li><a href="#chronic_stress">Chronic stress and chronic disease</a><span>6</span></li><li><a href="#money">Money, work and health</a><span>4</span></li><li><a href="#sleep">Sleep</a><span>5</span></li><li><a href="#mood">Mood and anxiety</a><span>6</span></li><li><a href="#social">Social connection and loneliness</a><span>3</span></li><li><a href="#childhood">Childhood adversity</a><span>16</span></li><li><a href="#family_history">Family history: famine, war and displacement</a><span>2</span></li><li><a href="#food">Food security and diet</a><span>6</span></li><li><a href="#physical_activity">Physical activity</a><span>6</span></li><li><a href="#recreation">Recreation and free time</a><span>3</span></li><li><a href="#environment">Environment</a><span>2</span></li><li><a href="#substance">Substance use</a><span>3</span></li><li><a href="#access">Access to help</a><span>2</span></li><li><a href="#differences">Differences by race, sex, income and disability</a><span>4</span></li><li><a href="#methods">Methods and data sources</a><span>7</span></li></ol></nav>
     <div class="main">
       <div class="panel findbox"><label for="q">Search the library</label><input id="q" type="search" placeholder="Try sleep, diabetes, loneliness" autocomplete="off"><div id="qn" class="about" role="status" aria-live="polite"></div></div>
       <details class="panel std"><summary>The standard for what goes in</summary><ol><li>A finding is included when it has been replicated in at least two independent populations, or comes from a meta-analysis or a cohort of tens of thousands, and has held for at least ten years. Federal surveillance data (BRFSS, Census, vital statistics) is included as the source for a measure itself.</li><li>Primary sources only: the original study or the federal record, never a news story or a vendor summary. Systematic reviews and meta-analyses rank above single studies.</li><li>Every entry carries a DOI or PubMed ID, the sample size, the population, one plain sentence on what it shows, and the date it was last checked. If the one sentence cannot be written from the record, the entry is not included.</li><li>Entries report what was measured. They do not report why. Where the study&#x27;s own authors say an effect is small, the entry says so.</li><li>The bar is set by the evidence on the evidence: Ioannidis (2005) on why most published findings are false, and the 2015 Reproducibility Project, which replicated 36 of 100 psychology findings. Both are in the Methods shelf.</li><li>Nothing is added to pad a category. A category with two entries that have stood for twenty years is complete.</li></ol><p class="about" style="margin-top:10px">Review: Pending: data governance board review. Once a year, and whenever a source is added or retired.</p></details>
@@ -646,7 +670,7 @@ select{width:100%;max-width:100%;min-width:0}
 </section>
       <section class="cat partner" id="whatworks">
         <div class="cathead"><h2>What works <span class="pp">partner preview</span></h2><div class="n" id="wwN">Graded interventions for each Atlas measure</div></div>
-        <p class="about">A separate shelf with a separate standard. The library above reports what was measured. This shelf reports what has been tested as an intervention, and only as graded by three bodies: the Community Preventive Services Task Force (The Community Guide), the U.S. Preventive Services Task Force, and Cochrane systematic reviews. Each entry carries the body's own grade in its own words, including "insufficient evidence" and "recommended against." Nothing ungraded goes on. This shelf is a partner preview until the data governance board's reviewer has signed off; then it opens to everyone.</p>
+        <p class="about">A separate shelf with a separate standard. The Upstream drivers tab reports what was measured. This shelf reports what has been tested as an intervention, and only as graded by three bodies: the Community Preventive Services Task Force (The Community Guide), the U.S. Preventive Services Task Force, and Cochrane systematic reviews. Each entry carries the body's own grade in its own words, including "insufficient evidence" and "recommended against." Nothing ungraded goes on. This shelf is a partner preview until the data governance board's reviewer has signed off; then it opens to everyone.</p>
         <div id="wwBody"></div>
       </section>
       <section class="cat partner" id="funders">
@@ -760,8 +784,24 @@ Promise.all([
   const fromHash = (location.hash.match(/role=([a-z_]+)/) || [])[1];
   const r = fromHash || saved; if (r && (AUD.audiences||[]).some(x => x.id === r)) { sel.value = r; applyRole(r); } else { renderFD(); }
   renderWW();
-  const hs = location.hash.slice(1); if (hs === "funders" || hs === "whatworks") { const t = document.getElementById(hs); if (t) setTimeout(() => t.scrollIntoView(), 80); }
 });
+// ---------- three tabs ----------
+const wrapEl = document.querySelector(".wrap"), tabBtns = [...document.querySelectorAll(".tabs button")];
+function setTab(t, scroll){
+  wrapEl.dataset.tab = t;
+  tabBtns.forEach(b => b.setAttribute("aria-selected", String(b.dataset.tab === t)));
+  if (scroll) { const bar = document.querySelector(".tabs"); if (bar.getBoundingClientRect().top < 0 || scroll === "top") bar.scrollIntoView(); }
+}
+function tabForHash(){
+  const id = (location.hash || "").slice(1);
+  if (id === "funders") return "funders";
+  if (id === "whatworks") return "works";
+  if (id && id.indexOf("=") < 0 && catEls[id]) return "research";
+  return null;
+}
+tabBtns.forEach(b => b.addEventListener("click", () => setTab(b.dataset.tab, "top")));
+window.addEventListener("hashchange", () => { const t = tabForHash(); if (t) { setTab(t); const el = document.getElementById(location.hash.slice(1)); if (el && t === "research") el.scrollIntoView(); } });
+{ const t = tabForHash(); if (t) { setTab(t); if (t === "research") { const el = document.getElementById(location.hash.slice(1)); if (el) setTimeout(() => el.scrollIntoView(), 80); } } }
 </script>
 
 <script>

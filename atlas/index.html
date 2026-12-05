@@ -128,7 +128,11 @@ svg{display:block;width:100%;height:auto;max-width:100%}
 .dist .row .trk{grid-column:1/-1;height:6px;border-radius:3px;background:var(--soft);position:relative}
 .dist .row .trk i{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:var(--survey)}
 .dist .row b{font:500 13px var(--mono);text-align:right;font-variant-numeric:tabular-nums}
-ol.top{margin:0;padding:0;list-style:none;display:grid;gap:4px;counter-reset:t}
+ol.top{margin:0;padding:0 6px 0 0;list-style:none;display:grid;gap:4px;counter-reset:t;max-height:296px;overflow-y:scroll;scrollbar-width:thin;scrollbar-color:var(--muted) var(--soft)}
+ol.top::-webkit-scrollbar{width:10px}
+ol.top::-webkit-scrollbar-track{background:var(--soft);border-radius:5px}
+ol.top::-webkit-scrollbar-thumb{background:var(--muted);border-radius:5px}
+ol.top li.sel{background:var(--soft);font-weight:600}
 ol.top li{display:grid;grid-template-columns:22px 1fr auto;gap:8px;align-items:center;font-size:14px;cursor:pointer;padding:3px 4px;border-radius:5px}
 ol.top li:hover{background:var(--soft)}
 ol.top li::before{counter-increment:t;content:counter(t);font:400 12px var(--mono);color:var(--muted);text-align:right}
@@ -288,7 +292,7 @@ a{color:var(--accent)}
       <div class="grid2">
         <section class="panel card" id="detail" aria-live="polite"></section>
         <section class="panel card">
-          <h3 id="topTitle">Highest 10 counties</h3>
+          <h3 id="topTitle">All counties, highest first</h3>
           <ol class="top" id="top"></ol>
         </section>
       </div>
@@ -548,7 +552,7 @@ const counties = gC.selectAll("path").data(P.geo.features).join("path")
   .attr("class","county").attr("d", path)
   .on("mouseenter", (e,f) => showDetail(f.id))
   .on("mouseleave", () => showDetail(selected))
-  .on("click", (e,f) => { selected = f.id; showDetail(f.id); showPriorities(f.id); counties.classed("sel", d => d.id === selected); });
+  .on("click", (e,f) => { selected = f.id; showDetail(f.id); showPriorities(f.id); counties.classed("sel", d => d.id === selected); document.querySelectorAll("#top li").forEach(x => { const on = x.dataset.id === String(f.id); x.classList.toggle("sel", on); if (on) x.parentNode.scrollTop = x.offsetTop - x.parentNode.offsetTop - 120; }); });
 counties.append("title");
 const gL = svg.append("g").attr("class","ranklabels").attr("pointer-events","none");
 const centroids = {}; P.geo.features.forEach(f => centroids[f.id] = path.centroid(f));
@@ -589,12 +593,12 @@ function render(){
   if (!it.places) leg += `<div class="hatch"><i></i><span class="lbl">under ${FLOOR()} responses</span></div>`;
   document.getElementById("legend").innerHTML = leg;
   document.getElementById("stamp").textContent = it.chr ? "County Health Rankings & Roadmaps 2025" : it.places ? "CDC PLACES, released 2024" : `HeadWater survey data as of ${AGG.generated||"–"}`;
-  document.getElementById("topTitle").textContent = it.cat ? "Counties with data" : "Highest 10 counties";
-  const top = Object.entries(vals).sort((a,b) => b[1]-a[1]).slice(0,10);
+  document.getElementById("topTitle").textContent = it.cat ? "Counties with data" : "All counties, highest first";
+  const top = Object.entries(vals).sort((a,b) => b[1]-a[1]);
   const ol = document.getElementById("top"); ol.innerHTML = "";
   if (!top.length) ol.innerHTML = `<li><span style="color:var(--muted)">No county has reached the floor for this layer yet.</span><b></b></li>`;
-  top.forEach(([id,v]) => { const li = document.createElement("li"); li.innerHTML = `<span>${names[id]}</span><b>${it.cat ? (AGG.counties[id].n + " resp.") : (v.toFixed(1)+L.unit)}</b>`;
-    li.addEventListener("click", () => { selected = id; showDetail(id); showPriorities(id); counties.classed("sel", d => d.id === selected); }); ol.appendChild(li); });
+  top.forEach(([id,v]) => { const li = document.createElement("li"); li.dataset.id = id; if (id === selected) li.className = "sel"; li.innerHTML = `<span>${names[id]}</span><b>${it.cat ? (AGG.counties[id].n + " resp.") : (v.toFixed(1)+L.unit)}</b>`;
+    li.addEventListener("click", () => { selected = id; showDetail(id); showPriorities(id); counties.classed("sel", d => d.id === selected); ol.querySelectorAll("li").forEach(x => x.classList.toggle("sel", x.dataset.id === id)); }); ol.appendChild(li); });
   document.querySelectorAll(".mbtn").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.id === current)));
   showDetail(selected); showPriorities(selected);
   const rp = document.getElementById("rlPanel"); if (rp && !rp.hidden) renderResearchPanel(); else if (rp) { const c = catById[catFor(current)]; const n = RL.entries.filter(e => e.category === c.id).length; document.getElementById("rlBtn").textContent = `Research behind this layer: ${c.name} (${n})`; document.getElementById("rlHint").textContent = c.developing ? "evidence developing" : ""; }

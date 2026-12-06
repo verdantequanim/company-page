@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="How the HeadWater survey from Verdant Equanim collects, uses, shares and keeps information.">
+<title>Privacy Policy | HeadWater | Verdant Equanim</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* Layout: a prairie horizon. A wide, low hero with the Nebraska outline as the only picture, then one quiet column of text with a thin rule between sections. */
+:root{
+  --bg:#f7f4ec;        /* winter wheat */
+  --fg:#1d241c;
+  --muted:#5e6657;
+  --rule:#d9d3c2;
+  --green:#214517;     /* the brand green from the app */
+  --gold:#c8962e;      /* harvest */
+  --sky:#dfe9ee;
+  --card:#efeadc;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#15190f; --fg:#eee8d8; --muted:#a9b09c; --rule:#2e3626;
+    --green:#8fbf6f; --gold:#e0b453; --sky:#1f2b33; --card:#1c2217; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#15190f; --fg:#eee8d8; --muted:#a9b09c; --rule:#2e3626;
+  --green:#8fbf6f; --gold:#e0b453; --sky:#1f2b33; --card:#1c2217; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:1.05rem;line-height:1.55;margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.top{padding-block:22px 10px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mark{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--fg)}
+.mark .seal{width:38px;height:38px;border-radius:50%;background:var(--green);display:grid;place-items:center;color:var(--bg);font-family:var(--display);font-size:1.1rem;font-weight:600}
+.mark .name{font-family:var(--display);font-size:1.25rem;letter-spacing:.01em}
+nav{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.92rem;text-transform:uppercase;letter-spacing:.08em}
+nav a{white-space:nowrap}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover,nav a:focus-visible{color:var(--green);outline:none;text-decoration:underline}
+
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:end;padding-block:40px 48px;border-bottom:1px solid var(--rule)}
+.hero h1{font-family:var(--display);font-weight:500;font-size:clamp(2.3rem,5vw,3.9rem);line-height:1.05;margin:0 0 18px;text-wrap:balance;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--green)}
+.hero p{max-width:34em;margin:0 0 22px;color:var(--muted);font-size:1.12rem}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--green);color:var(--bg);padding:12px 20px;border-radius:4px;text-decoration:none;font-weight:600;letter-spacing:.02em}
+.cta:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.cta small{font-weight:400;opacity:.85}
+.cta::before{content:"\2192";font-size:1.2rem;line-height:1;margin-right:2px}
+.cta:hover::before{transform:translateX(3px)}
+@media (prefers-reduced-motion:no-preference){.cta::before{transition:transform .15s ease}}
+.mapwrap{display:grid;gap:22px;justify-items:center;min-width:0}
+.map{width:100%;max-width:100%;height:auto;display:block}
+.map .county{fill:var(--sky);stroke:var(--green);stroke-width:.7;stroke-linejoin:round}
+.map .county.hot{fill:var(--green)}
+.map .county.warm{fill:var(--gold)}
+.maplink{display:block;width:100%}
+.maplink:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.map .county{cursor:pointer}
+.map .county:hover{fill:var(--gold)}
+.map text{font-family:var(--body);font-size:11px;fill:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+
+section{padding-block:40px;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+.lede{display:grid;grid-template-columns:200px 1fr;gap:28px}
+.lede h2{font-family:var(--display);font-weight:500;font-size:1.55rem;margin:0;line-height:1.2;text-wrap:balance}
+.lede .text{max-width:62ch;min-width:0}
+.lede p{margin:0 0 14px}
+.lede p:last-child{margin-bottom:0}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.fact{background:var(--card);padding:16px 18px;border-left:3px solid var(--gold)}
+.fact b{display:block;font-family:var(--display);font-size:1.6rem;font-weight:500;line-height:1.1;font-variant-numeric:tabular-nums}
+.fact span{color:var(--muted);font-size:.92rem}
+.plain{background:var(--card);padding:18px 20px;max-width:62ch}
+.plain strong{color:var(--green)}
+footer{padding-block:34px 44px;color:var(--muted);font-size:.95rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--rule)}
+.contact{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.contact code{font-family:var(--body);background:var(--card);padding:4px 8px;border-radius:3px;color:var(--fg);user-select:all}
+.contact button{font:inherit;font-size:.85rem;background:none;border:1px solid var(--rule);color:var(--muted);padding:4px 10px;border-radius:3px;cursor:pointer}
+.contact button:focus-visible{outline:2px solid var(--gold)}
+.eyebrow{font-family:var(--body);font-size:.92rem;font-weight:400;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 16px}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.door{border-radius:8px;padding:22px 20px;display:grid;gap:12px;min-width:0}
+.door h3{font-family:var(--display);font-weight:500;font-size:1.7rem;line-height:1.15;margin:0}
+.door .sub{margin:0;font-size:.98rem}
+.door.me{background:var(--green);color:var(--bg)}
+.door.us{background:var(--card);color:var(--fg)}
+.door.us .sub{color:var(--muted)}
+.choice{display:flex;gap:12px;align-items:flex-start;padding:13px 14px;border-radius:6px;text-decoration:none;color:inherit;min-height:48px}
+.choice b{display:block;font-weight:600}
+.choice span{display:block;font-size:.95rem}
+.door.me .choice{flex-direction:column;gap:2px;background:color-mix(in srgb,var(--bg) 14%,transparent)}
+.door.me .choice span{opacity:.9}
+.door.us .choice{background:var(--bg)}
+.door.us .choice .t span{color:var(--muted)}
+.choice em{font-family:var(--display);font-style:normal;font-size:1.6rem;line-height:1;color:var(--green);min-width:20px}
+.choice .t{flex:1;min-width:0}
+.door.me a.choice{display:grid;grid-template-columns:auto 1fr;column-gap:12px;row-gap:2px}
+.door.me a.choice::before{content:"\2192";font-size:1.25rem;line-height:1.25;grid-column:1;grid-row:1 / span 2;opacity:.9}
+.door.me a.choice b,.door.me a.choice span{grid-column:2}
+.door.us a.choice em{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.door.us a.choice em::after{content:"\2192";font-family:var(--body);font-size:1.2rem;line-height:1;color:var(--fg);opacity:.85}
+a.choice:hover::before,.door.us a.choice:hover em::after{transform:translateX(3px)}
+@media (prefers-reduced-motion:no-preference){a.choice::before,.door.us a.choice em::after{transition:transform .15s ease}}
+a.choice:hover b{text-decoration:underline}
+a.choice:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.choice i{font-style:normal;font-weight:400;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;border:1px solid currentColor;border-radius:999px;padding:1px 8px;margin-left:6px;white-space:nowrap;opacity:.85}
+.choice.soon{opacity:.92}
+.crisis{display:flex;gap:16px;align-items:center;border:1px solid var(--green);border-radius:8px;padding:14px 18px;margin-top:20px}
+.crisis b{font-family:var(--display);font-weight:500;font-size:2rem;line-height:1;color:var(--green)}
+.crisis span{font-size:.98rem}
+footer a{color:var(--muted)}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;gap:24px}
+  .doors{grid-template-columns:1fr}
+  .lede{grid-template-columns:1fr;gap:10px}
+  .facts{grid-template-columns:1fr}
+  nav{gap:6px 16px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .map .county.hot,.map .county.warm{animation:pulse 5s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.7}}
+}
+</style>
+<style>
+.page{padding-block:34px 10px;border-bottom:1px solid var(--rule)}
+.page h1{font-family:var(--display);font-weight:500;font-size:clamp(2rem,4.5vw,3rem);line-height:1.08;margin:0 0 14px;text-wrap:balance}
+.page p{max-width:62ch;margin:0;color:var(--muted);font-size:1.12rem}
+ol.steps{margin:0;padding-left:22px;display:grid;gap:8px}
+ul.uses{margin:0;padding-left:20px;display:grid;gap:8px}
+dl.names{margin:0;display:grid;gap:14px}
+dl.names dt{font-weight:600}
+dl.names dt span{font-weight:400;color:var(--muted)}
+dl.names dd{margin:2px 0 0}
+dl.names i{font-style:normal;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;border:1px solid var(--muted);color:var(--muted);border-radius:999px;padding:1px 8px;margin-left:6px;white-space:nowrap}
+details.gloss summary{cursor:pointer;font-weight:600;padding:10px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="mark" href="../"><span class="seal">VE</span><span class="name">Verdant Equanim</span></a>
+  <nav>
+    <a href="../">Home</a>
+    <a href="../atlas/">The Atlas</a>
+    <a href="../pillars/">Four pillars</a>
+    <a href="../results/">Results prototype</a>
+    <a href="../research/">Research Library</a>
+    <a href="https://www.vereq.co/surveys/nebraska-under-stress-community-wellbeing-survey-wave-2-draft/204bf54e-aff6-430a-ae0f-11d1440c9fc3?public=true">Take the survey</a>
+  </nav>
+</header>
+
+<div class="page">
+<h1>HeadWater Privacy Policy</h1>
+<p>Effective December 5, 2026. HeadWater is a survey about stress and daily life in Nebraska. It is run by Verdant Equanim, LLC, 1430 South Street, Lincoln, Nebraska 68502. This policy covers the HeadWater survey on the web and in the HeadWater app. HeadWater is not medical care and it does not give a diagnosis.</p>
+</div>
+<section>
+<div class="lede">
+<h2>Who can take part</h2>
+<div class="text">
+<p>Adults 19 and older. HeadWater is not meant for anyone under 19, and we do not knowingly collect information from them. If you believe someone under 19 has taken the survey, write to us and we will remove what we can find.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="lede">
+<h2>What we collect</h2>
+<div class="text">
+<p><strong>Your answers.</strong> The survey asks about your county, the first three numbers of your ZIP code, your age range, sex, race and ethnicity, schooling, work and money, sleep, stress, feelings, the people around you, early life, family history, food, health conditions, substance use and your community.</p>
+<p>Some of these answers are sensitive, such as answers about your health, your mental health, substance use, and your race or ethnicity. We collect them only if you agree to take part at the start of the survey and choose to answer. You can skip any question and stop at any time.</p>
+<p><strong>What we do not ask for.</strong> We do not ask your name, your street address, your date of birth or your phone number.</p>
+<p><strong>From the web survey.</strong> The time you started and your answers. The web survey does not collect your location or details about your device. Public survey links use Google reCAPTCHA to keep out automated traffic. For that check, Google receives information about your browser and device under Google's own privacy policy. Like any website, our servers receive your internet (IP) address when you connect. We do not save it with your answers.</p>
+<p><strong>From the app.</strong> The first time you open the app, it makes up a random ID for that copy of the app. The ID is not your phone's serial number and it is not tied to your name. The app sends that ID, the name and version of your phone's operating system, your answers, and how long each answer took.</p>
+<p>The app asks permission to send you notifications when you first open it. You can say no. If you say yes, Google Firebase gives the app a notification address for your phone so survey reminders can reach you. The app also includes Google Firebase Crashlytics. If the app crashes, it can send a crash report with your phone model, operating system version and what the app was doing when it stopped.</p>
+<p><strong>Your email, only if you give it.</strong> At the end of the survey you can choose to give an email address so we can send you a short follow-up survey in about 90 days and the full survey again in about a year, and a copy of your results if you ask for one. Your email is kept apart from your answers. If you tick the separate box for updates from Verdant Equanim, your email also goes on a separate updates list.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="lede">
+<h2>How we use it</h2>
+<div class="text">
+<ul>
+<li>To show you your own results at the end of the survey.</li>
+<li>To build a picture of stress and wellbeing by county, so communities, health departments and other organizations in Nebraska can see what is needed and what works.</li>
+<li>To improve the survey.</li>
+<li>To send the follow-up surveys, a copy of your results, or updates, if you asked for them.</li>
+</ul>
+<p>We do not sell your information. We do not use it for advertising. We do not use it to make decisions about you.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="lede">
+<h2>What we share</h2>
+<div class="text">
+<p><strong>Grouped results only.</strong> We share results in grouped form, such as by county. Any county with fewer than 30 responses is grouped with similar counties, so no small group can be singled out. Release of survey results is decided by Verdant Equanim's data governance board.</p>
+<p><strong>Companies that help us run HeadWater.</strong> We use these kinds of service providers:</p>
+<ul>
+<li>Cloud hosting. Amazon Web Services stores the survey data in the United States.</li>
+<li>A check against automated traffic. Google reCAPTCHA, on public survey links.</li>
+<li>App notifications and crash reports. Google Firebase, in the app.</li>
+<li>Email delivery, for the follow-up emails described above.</li>
+</ul>
+<p>They may handle information only to provide their service to us, and they must protect it at least as well as this policy does.</p>
+<p><strong>The law.</strong> We may disclose information if the law requires it.</p>
+<p><strong>Research.</strong> If you take part in HeadWater through a research study, the study's consent form applies along with this policy.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="lede">
+<h2>If you tell us you have thought about hurting yourself</h2>
+<div class="text">
+<p>The survey shows you how to reach the 988 Suicide and Crisis Lifeline. No one at Verdant Equanim sees your answer and contacts you. If you need to talk to someone now, call or text 988. If you are in immediate danger, call 911.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="lede">
+<h2>How long we keep it</h2>
+<div class="text">
+<ul>
+<li><strong>Survey answers.</strong> Kept for as long as HeadWater runs, so change can be measured over time. They have no name attached.</li>
+<li><strong>Email for follow-up.</strong> Kept for about one year and deleted after the last follow-up.</li>
+<li><strong>Email for updates.</strong> Kept until you ask us to remove it.</li>
+</ul>
+</div>
+</div>
+</section>
+<section>
+<div class="lede">
+<h2>Your choices and rights</h2>
+<div class="text">
+<p>You can skip any question or stop at any time. In the app, you can turn notifications off in your phone's settings, and you can delete the app.</p>
+<p>You can ask us to:</p>
+<ul>
+<li>tell you whether we hold information about you, and give you a copy</li>
+<li>correct it</li>
+<li>delete it</li>
+<li>remove your email from the follow-up list or the updates list</li>
+</ul>
+<p><strong>How to ask.</strong> Email <a href="mailto:privacy@verdantequanim.com">privacy@verdantequanim.com</a> or write to the address below. You do not need an account. There is no charge.</p>
+<p><strong>What we can find.</strong> Because we do not ask your name, we usually cannot match a set of answers to one person. If you gave us an email, we can always find it and delete it. If you used the app, tell us and we will work with you to try to find the answers sent from your copy of the app.</p>
+<p><strong>When we answer.</strong> Within 45 days. If we cannot do what you asked, we will tell you why. You can appeal by replying to our answer or by emailing us with the word Appeal in the subject line. We answer appeals within 60 days. If we deny your appeal, you can contact the Nebraska Attorney General's office at <a href="https://protectthegoodlife.nebraska.gov/">protectthegoodlife.nebraska.gov</a>.</p>
+<p>We do not sell personal information, use it for targeted advertising, or use it to profile you, so there is nothing of that kind to opt out of. We will not treat you differently for making a request.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="lede">
+<h2>Security</h2>
+<div class="text">
+<p>Information is sent over an encrypted connection and stored on servers in the United States. Access is limited to the people who need it to run HeadWater. No system is perfectly secure.</p>
+<p>If a security breach affects your information, we will tell you as the law requires. Where we have your email, we will write to you. We will also post a notice on this page.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="lede">
+<h2>Changes</h2>
+<div class="text">
+<p>If we change this policy, we will post the new version here with a new effective date.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="lede">
+<h2>Contact</h2>
+<div class="text">
+<p><a href="mailto:privacy@verdantequanim.com">privacy@verdantequanim.com</a><br>Verdant Equanim, LLC<br>1430 South Street<br>Lincoln, Nebraska 68502</p>
+</div>
+</div>
+</section>
+
+<footer>
+  <div class="contact">Privacy questions: <code>privacy@verdantequanim.com</code></div>
+  <div>Verdant Equanim, LLC · Lincoln, Nebraska</div>
+</footer>
+</div>
+</body>
+</html>

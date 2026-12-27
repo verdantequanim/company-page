@@ -147,7 +147,7 @@ select{width:100%;max-width:100%;min-width:0}
   </section>
   <div class="tabs" role="tablist" aria-label="Sections of the library">
     <button type="button" role="tab" id="tab-research" data-tab="research" aria-selected="true">What drives stress<small>82 studies and sources</small></button>
-    <button type="button" role="tab" id="tab-works" data-tab="works" aria-selected="false">What works<small>tested programs and treatments</small></button>
+    <button type="button" role="tab" id="tab-works" data-tab="works" aria-selected="false">What has been tested<small>programs and treatments</small></button>
     <button type="button" role="tab" id="tab-funders" data-tab="funders" aria-selected="false">Grant money<small id="fdTab">grants and places to look</small></button>
   </div>
   <div class="layout">
@@ -710,8 +710,8 @@ select{width:100%;max-width:100%;min-width:0}
 </div></div>
 </section>
       <section class="cat partner" id="whatworks">
-        <div class="cathead"><h2>What works <span class="pp">partner preview</span></h2><div class="n" id="wwN">Graded interventions for each Atlas measure</div></div>
-        <p class="about">Programs and treatments that have been tested, and how each one was graded. We only use grades from three groups: the Community Preventive Services Task Force (The Community Guide), the U.S. Preventive Services Task Force, and Cochrane systematic reviews. Each one carries that group's own grade in its own words, including "insufficient evidence" and "recommended against." It is open to partners while the data governance board's reviewer checks it. After that it opens to everyone.</p>
+        <div class="cathead"><h2>What has been tested</h2><div class="n" id="wwN">Graded interventions for each Atlas measure</div></div>
+        <p class="about">Programs and treatments that have been tested, and how each one was graded. We only use grades from three groups: the Community Preventive Services Task Force (The Community Guide), the U.S. Preventive Services Task Force, and Cochrane systematic reviews. Each one carries that group's own grade in its own words, including "insufficient evidence" and "recommended against." Not everything here worked, so read the grade first. The best supported come first in each topic. Our clinical reviewer has not gone over this list yet.</p>
         <div id="wwBody"></div>
       </section>
       <section class="cat partner" id="funders">
@@ -770,14 +770,15 @@ function wireGate(root){
   }));
 }
 function gradeClass(g){ const s = (g||"").toLowerCase(); if (/against|not recommended/.test(s)) return "warn"; if (/insufficient|low|very low|uncertain|unclear|protocol|no finding|none/.test(s)) return "weak"; return ""; }
+// Same rule as the Atlas: which grades count as well supported.
+function okGrade(w){ return /^(Recommended, |Grade [AB]\b|High|Moderate(?! to low))/.test(w.grade||"") ? 1 : 0; }
 function renderWW(){
   const body = document.getElementById("wwBody"); const n = document.getElementById("wwN");
   const es = WW.entries || [];
   n.textContent = `${es.length} graded entries · Community Preventive Services Task Force, U.S. Preventive Services Task Force, Cochrane`;
-  if (!partner) { body.innerHTML = gateHtml("ww"); wireGate(body); return; }
   if (!es.length) { body.innerHTML = `<p class="about">Loading.</p>`; return; }
   const topics = []; es.forEach(e => { if (!topics.includes(e.topic)) topics.push(e.topic); });
-  body.innerHTML = topics.map(t => `<h3 class="wwtopic">${esc(t)}</h3><div class="grid">` + es.filter(e => e.topic === t).map(w => `<div class="wwi"><div class="nm">${esc(w.intervention)}</div><div><span class="gr ${gradeClass(w.grade)}">${esc(w.grade)}</span><span class="by">${esc(w.body)}${w.year ? " · " + esc(w.year) : ""}${w.setting ? " · " + esc(w.setting) : ""}</span></div><div class="fd">${esc(w.finding)}</div><div class="by">${w.url ? `<a href="${esc(w.url)}" target="_blank" rel="noopener">Source page</a> · ` : ""}measures: ${(w.measures||[]).map(esc).join(", ")}${w.checked ? " · checked " + esc(nice(w.checked)) : ""}</div></div>`).join("") + `</div>`).join("");
+  body.innerHTML = topics.map(t => `<h3 class="wwtopic">${esc(t)}</h3><div class="grid">` + es.filter(e => e.topic === t).sort((a,b) => okGrade(b) - okGrade(a)).map(w => `<div class="wwi"><div class="nm">${esc(w.intervention)}</div><div><span class="gr ${gradeClass(w.grade)}">${esc(w.grade)}</span><span class="by">${esc(w.body)}${w.year ? " · " + esc(w.year) : ""}${w.setting ? " · " + esc(w.setting) : ""}</span></div><div class="fd">${esc(w.finding)}</div><div class="by">${w.url ? `<a href="${esc(w.url)}" target="_blank" rel="noopener">Source page</a> · ` : ""}measures: ${(w.measures||[]).map(esc).join(", ")}${w.checked ? " · checked " + esc(nice(w.checked)) : ""}</div></div>`).join("") + `</div>`).join("");
 }
 const FD_GROUPS = [
   ["open","Taking applications now","Due soonest first."],
@@ -840,7 +841,7 @@ function applyRole(id){
     if (role.seats) ex += `<div class="seats">${role.seats.map(s => `<span>${esc(s)}</span>`).join("")}</div>`;
     if (role.one_page) ex += `<div class="onepage">These are the few sections you are most likely to need. The <a href="../atlas/">county card on the Atlas</a> has your county's numbers. Press "Show the library as it is" to see everything.</div>`;
     if (role.review_note) ex += `<div class="onepage">${esc(role.review_note)}</div>`;
-    if (role.id === "individual") ex += `<div class="onepage">Your county's page, including what works and what is in place, is on the <a href="../atlas/">Atlas</a>. Click your county.</div>`;
+    if (role.id === "individual") ex += `<div class="onepage">Your county's page, including what has been tested and what is in place, is on the <a href="../atlas/">Atlas</a>. Click your county.</div>`;
     extras.innerHTML = ex; extras.hidden = !ex; clear.hidden = false;
     try { localStorage.setItem("nsa-role", role.id); } catch(e){}
   } else {

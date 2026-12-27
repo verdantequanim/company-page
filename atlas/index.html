@@ -800,11 +800,14 @@ function topPriorities(id){
   const cdc = cdcRanked(id), chr = chrRanked(id);
   const byId = {}; cdc.concat(chr).forEach(r => byId[r.id] = r);
   const picked = [], seen = new Set();
-  // 1. topics where both public sources put the county in the top quarter
-  Object.entries(PUBPAIR).forEach(([a,b]) => { const ra = byId[a], rb = byId[b]; if (ra && rb && ra.q25 && rb.q25) { picked.push({ lead: ra.rank <= rb.rank ? ra : rb, pair: [ra, rb], agree: true }); seen.add(a); seen.add(b); } });
-  picked.sort((x,y) => (x.lead.rank/x.lead.n) - (y.lead.rank/y.lead.n));
-  // 2. then the rest of the top quarter, strongest first
-  cdc.concat(chr).filter(r => r.q25 && !seen.has(r.id)).sort((a,b) => (a.rank/a.n) - (b.rank/b.n)).forEach(r => { if (picked.length >= 5) return; const twin = PUBPAIR[r.id] || Object.keys(PUBPAIR).find(k => PUBPAIR[k] === r.id); if (twin && seen.has(twin)) return; picked.push({ lead: r, pair: [r], agree: false }); seen.add(r.id); if (twin) seen.add(twin); });
+  // Top quarter topics, strongest signal first. Two matching measures count as one topic, placed by the stronger rank. The tag is information only and does not affect the order.
+  cdc.concat(chr).filter(r => r.q25).sort((a,b) => (a.rank/a.n) - (b.rank/b.n)).forEach(r => {
+    if (seen.has(r.id)) return;
+    const twinId = PUBPAIR[r.id] || Object.keys(PUBPAIR).find(k => PUBPAIR[k] === r.id), twin = byId[twinId];
+    const agree = !!(twin && twin.q25);
+    picked.push({ lead: r, pair: agree ? (r.chr ? [twin, r] : [r, twin]) : [r], agree });
+    seen.add(r.id); if (twinId) seen.add(twinId);
+  });
   return picked.slice(0,5);
 }
 function wwItemHtml(w){
@@ -852,7 +855,7 @@ function showChain(id){
     </div>`;
   }).join("");
   const nInv = (inv.entries||[]).length;
-  document.getElementById("chainFoot").innerHTML = `Priorities are the topics where ${esc(names[id])} County is in the top quarter of the state, topics that line up on two measures first. ${live ? `HeadWater layer live since ${fmtDate(new Date(live+"T00:00:00"))}.` : "HeadWater layer not yet live for this county."} ${nInv} reported item${nInv===1?"":"s"} in place. Reports are verified before posting; nothing here is a judgment of the county, and the priority call belongs to the county and the data governance board. <a href="../research/#role=grant_writer">Write about this county: open the Research Library as a grant writer ›</a>`;
+  document.getElementById("chainFoot").innerHTML = `Priorities are the topics where ${esc(names[id])} County is in the top quarter of the state, strongest signal first. ${live ? `HeadWater layer live since ${fmtDate(new Date(live+"T00:00:00"))}.` : "HeadWater layer not yet live for this county."} ${nInv} reported item${nInv===1?"":"s"} in place. Reports are verified before posting; nothing here is a judgment of the county, and the priority call belongs to the county and the data governance board. <a href="../research/#role=grant_writer">Write about this county: open the Research Library as a grant writer ›</a>`;
 }
 let POP = { counties: {} };
 function popLine(id, c){

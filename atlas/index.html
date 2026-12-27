@@ -315,7 +315,7 @@ a{color:var(--accent)}
         <div class="priohead">
           <h3>From priority to action</h3>
           <p class="cname" id="chainName"></p>
-          <p class="def">For each of this county's top priorities, in order: the problem here, why it matters, what works, what is already in place, and the gap. "What works" lists only interventions graded by the Community Preventive Services Task Force, the U.S. Preventive Services Task Force or Cochrane, in their own words. "In place" is what organizations in this county have reported and Verdant Equanim has verified. One year after a county's survey results go live, this section also shows what is still missing.</p>
+          <p class="def">For each of this county's top priorities, in order: the problem here, why it matters, what has been tested, what is already in place, and the gap. "What has been tested" lists only programs graded by the Community Preventive Services Task Force, the U.S. Preventive Services Task Force or Cochrane, in their own words. "In place" is what organizations in this county have reported and Verdant Equanim has verified. The gap lists the tested programs nobody has reported in this county yet. Some may be here already. If so, tell us and we will add them.</p>
         </div>
         <div id="chainBody" class="chainbody"></div>
         <p class="def small" id="chainFoot"></p>
@@ -327,7 +327,7 @@ a{color:var(--accent)}
         <p><strong>Public layer.</strong> CDC PLACES county estimates, age-adjusted percent of adults, from 2023 BRFSS (short sleep from 2022). Model-based estimates, not direct counts. Source: <a href="https://data.cdc.gov/resource/swc5-untb" target="_blank" rel="noopener">data.cdc.gov PLACES county data</a>.</p>
         <p><strong>Survey data.</strong> HeadWater survey layers open county by county once a county passes the respondent floor and the Verdant Equanim data governance board approves release. No survey results are published here yet. This version of the survey opened October 22, 2026.<span id="stamp2" hidden></span></p>
         <p><strong>Population.</strong> The resident count under each county name is the U.S. Census Bureau's annual estimate as of July 1, 2025 (Vintage 2025, released March 2026). It is there so a reader can judge what a HeadWater response count means in that county, and so a rate can be turned into a number of people. Counties are marked rural under the Rural Health Transformation Program's own definition: every county except Douglas, Lancaster and Sarpy. Refreshed each spring with the County Health Rankings update.</p>
-        <p><strong>Year one.</strong> For each county, the "From priority to action" panel shows what works on its top priorities and what the county has reported it already has in place. The gap between the two is not shown until one year after the day that county's HeadWater layer goes live. During that year the inventory reads "not yet reported," never "nothing." Each county gets its own year, counted from its own go-live date, and any county can report what it has at any time.</p>
+        <p><strong>The gap.</strong> For each county, the "From priority to action" panel lists the tested programs for its top priorities that no one has reported in the county yet. "Not yet reported" does not mean "not there." There is no waiting period. Any county can report what it has at any time, and it comes off the list once verified.</p>
         <p><strong>Partner access.</strong> The passcode opens a preview for partners. It is not an account. Accounts for hospitals, health departments, schools, Tribal Nations and others are planned for 2027. Until then, <a id="reqAccess" href="#">request partner access by email</a> and Verdant Equanim verifies by hand. You do not need a code to use the map, the county pages or the research.</p>
       </section>
     </div>
@@ -792,7 +792,6 @@ Anything else:
 }
 function gradeClass(g){ const s = (g||"").toLowerCase(); if (/against|not recommended/.test(s)) return "warn"; if (/insufficient|low|very low|uncertain|unclear/.test(s)) return "weak"; return ""; }
 function wwFor(mid){ return (WW.entries||[]).filter(e => (e.measures||[]).includes(mid)); }
-function plusOneYear(iso){ const d = new Date(iso + "T00:00:00"); d.setFullYear(d.getFullYear()+1); return d; }
 function fmtDate(d){ return d.toLocaleDateString("en-US", { year:"numeric", month:"long", day:"numeric" }); }
 function topPriorities(id){
   const cdc = cdcRanked(id), chr = chrRanked(id);
@@ -816,7 +815,6 @@ function showChain(id){
   document.getElementById("chainName").textContent = names[id] + " County";
   const inv = (INV.counties||{})[id] || {};
   const live = inv.live_since || null;
-  const gapOpen = live ? (new Date() >= plusOneYear(live)) : false;
   const pri = topPriorities(id);
   if (!pri.length) { el.innerHTML = `<div class="pstep"><p class="def">${names[id]} County is not in the top quarter of the state on any public measure. Its county priorities list above still shows where it sits on every measure.</p></div>`; }
   else el.innerHTML = pri.map(p => {
@@ -825,22 +823,21 @@ function showChain(id){
     let ww = []; mids.forEach(m => wwFor(m).forEach(w => { if (!ww.includes(w)) ww.push(w); }));
     const invRows = (inv.entries||[]).filter(e => (e.measures||[]).some(m => mids.includes(m)) || (e.interventions||[]).some(n => ww.some(w => w.id === n)));
     const rankTxt = p.pair.map(x => `${x.chr ? "County Health Rankings" : "CDC PLACES"} ${x.rank} of ${x.n}`).join(" · ");
-    // step 3: what works (partner preview until the governance board's reviewer signs off)
+    const okGrade = w => /^(Recommended, |Grade [AB]\b|High|Moderate(?! to low))/.test(w.grade||"");
+    ww = ww.filter(okGrade).concat(ww.filter(w => !okGrade(w))); // best supported first
+    // step 3: what works, open to everyone
     let s3;
-    if (!partner) s3 = `<div class="step locked"><h5>What works</h5><p>Tested programs for this problem are open to partners while they are being reviewed.</p><a class="reqlink" href="${accessMail()}">Request partner access</a></div>`;
-    else if (!WW.entries || !WW.entries.length) s3 = `<div class="step"><h5>What works</h5><p class="gapwait">Loading the graded interventions.</p></div>`;
-    else if (!ww.length) s3 = `<div class="step"><h5>What works</h5><p class="gapwait">None of the three grading bodies has a finding on this measure yet. That is recorded as a gap in the evidence, not filled.</p></div>`;
-    else s3 = `<div class="step"><h5>What works <span class="n">${ww.length} graded</span></h5><div class="ww">${ww.map(wwItemHtml).join("")}</div></div>`;
+    if (!WW.entries || !WW.entries.length) s3 = `<div class="step"><h5>What has been tested</h5><p class="gapwait">Loading the graded interventions.</p></div>`;
+    else if (!ww.length) s3 = `<div class="step"><h5>What has been tested</h5><p class="gapwait">None of the three grading bodies has a finding on this measure yet. That is recorded as a gap in the evidence, not filled.</p></div>`;
+    else s3 = `<div class="step"><h5>What has been tested <span class="n">${ww.length} graded</span></h5><div class="ww">${ww.map(wwItemHtml).join("")}</div></div>`;
     // step 4: in place
-    const s4 = `<div class="step"><h5>In place in ${esc(names[id])} County</h5>${invRows.length ? `<div class="inv">${invRows.map(e => `<div><b>${esc(e.intervention)}</b> · ${esc(e.org_type||"")}${e.since ? " · since " + esc(e.since) : ""}${e.verified ? " · verified " + esc(e.verified) : ""}</div>`).join("")}</div>` : `<div class="inv"><span class="none">Not yet reported.</span></div>`}<a class="mail" href="${inventoryMail(names[id], r.q, partner ? ww : [])}">Report what ${esc(names[id])} County has in place</a></div>`;
-    // step 5: the gap
-    let s5;
-    if (!live) s5 = ""; else if (0) s5 = `<div class="step"><h5>The gap</h5><p class="gapwait">Opens one year after ${esc(names[id])} County's HeadWater layer goes live. The county's layer is not live yet.</p></div>`;
-    else if (!gapOpen) s5 = `<div class="step"><h5>The gap</h5><p class="gapwait">Opens ${fmtDate(plusOneYear(live))}. ${esc(names[id])} County's HeadWater layer went live ${fmtDate(new Date(live + "T00:00:00"))}.</p></div>`;
-    else {
+    const s4 = `<div class="step"><h5>In place in ${esc(names[id])} County</h5>${invRows.length ? `<div class="inv">${invRows.map(e => `<div><b>${esc(e.intervention)}</b> · ${esc(e.org_type||"")}${e.since ? " · since " + esc(e.since) : ""}${e.verified ? " · verified " + esc(e.verified) : ""}</div>`).join("")}</div>` : `<div class="inv"><span class="none">Not yet reported.</span></div>`}<a class="mail" href="${inventoryMail(names[id], r.q, ww)}">Report what ${esc(names[id])} County has in place</a></div>`;
+    // step 5: the gap, open to everyone, no waiting period
+    let s5 = "";
+    if (ww.length) {
       const have = new Set(invRows.flatMap(e => e.interventions||[]));
-      const missing = ww.filter(w => !have.has(w.id) && !/against|insufficient/i.test(w.grade||""));
-      s5 = `<div class="step"><h5>The gap <span class="n">${missing.length} not yet in place</span></h5>${missing.length ? `<div class="inv">${missing.map(w => `<div>${esc(w.intervention)} <span class="n">${esc(w.grade)}</span></div>`).join("")}</div>` : `<p>Every graded intervention for this priority has been reported in place.</p>`}</div>`;
+      const missing = ww.filter(w => !have.has(w.id) && okGrade(w));
+      s5 = `<div class="step"><h5>The gap <span class="n">${missing.length} not yet reported here</span></h5>${missing.length ? `<p class="gapwait">These have good support. No one has reported them in ${esc(names[id])} County yet. Some may already be here. If so, tell us and we will add them.</p><div class="inv">${missing.map(w => `<div>${esc(w.intervention)} <span class="n">${esc(w.grade)}</span></div>`).join("")}</div>` : `<p>Nothing to list. Either every well-supported program here has been reported, or none of the tested programs has strong enough support.</p>`}</div>`;
     }
     return `<div class="pstep">
       <div class="ptitle"><b>${esc(r.q)}</b><span class="rk">${rankTxt}</span>${p.agree ? `<span class="tag">${pairTag(p.pair[0].id)}</span>` : ""}</div>

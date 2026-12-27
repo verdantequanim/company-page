@@ -5,9 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Prototype of the HeadWater results screen: your picture by area in plain words, what the research says, what works, and what your county is doing.">
 <title>Your HeadWater results · Verdant Equanim</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 :root{
   --bg:#F5F6F0; --panel:#FFFFFF; --ink:#1B2420; --muted:#5A6760; --line:#D8DDD3; --soft:#ECEFE6;
@@ -68,20 +65,18 @@ footer{color:var(--muted);font-size:13px;display:flex;gap:14px;flex-wrap:wrap}
 .hidden{display:none}
 @media (max-width:600px){ h1{font-size:25px} .panel{padding:14px 15px} }
 </style>
+<link rel="stylesheet" href="../assets/site.css">
 </head>
-<body>
+<body class="v-tool">
+<div class="ve-in ve-top"><a class="ve-name" href="../">Verdant Equanim</a><nav class="ve-nav" aria-label="Main"><a href="../#survey">The survey</a><a href="../atlas/">The Atlas</a><a href="../research/">Research</a><a href="../#about">About us</a></nav></div>
+<div class="ve-band "><div class="ve-in"><h1>Your HeadWater results</h1><p>Try the screen people see at the end of the survey. Answer a few questions and see how the results are explained.</p></div></div>
 <div class="wrap">
-  <header>
-    <div class="eyebrow"><a href="../" style="color:inherit">‹ Verdant Equanim, LLC</a><a href="../atlas/" style="color:inherit">The Atlas</a><a href="../pillars/" style="color:inherit">Four pillars</a><span class="pill preview">Prototype · nothing here is saved</span><span class="pill">HeadWater</span></div>
-    <h1>Your HeadWater results</h1>
-    <p class="lede">The picture by area, in plain words, and one overall number underneath. No labels. Where an area is strained, you see what the research says, what has been shown to work, and what your county is doing about it.</p>
-  </header>
-
-  <div class="note"><b>This is a prototype of the screen a person will see at the end of the survey.</b> It is here for reviewers to try. It scores the three areas the same way the survey is designed to. Answer the questions below to try it, or arrive here from the survey with your scores already filled in. Nothing you enter is sent anywhere.</div>
+  
+  <div class="note"><b>This is a practice version.</b> It shows more detail than the live survey does. Nothing you enter here is sent anywhere.</div>
 
   <section class="panel" id="formPanel">
     <h2>Try it</h2>
-    <p class="hint">Eight of the survey's questions, worded as they are on the survey, plus the three feelings questions. The eight make up the three areas and the overall. Each takes a few seconds.</p>
+    <p class="hint">Eleven questions from the survey. It takes about a minute.</p>
     <form id="f">
       <fieldset class="grp">
         <legend>Money, work and getting around</legend>
@@ -128,7 +123,7 @@ footer{color:var(--muted);font-size:13px;display:flex;gap:14px;flex-wrap:wrap}
   <section class="panel hidden" id="results">
     <div class="eyebrow"><span id="resDate"></span><span id="resCounty"></span></div>
     <h2>Your picture by area</h2>
-    <p class="hint">Each area is scored 0 to 100 from your own answers to its questions. Higher means steadier, better rested, better supported. These are descriptions, not diagnoses. The bands are first drafts and the survey science reviewer sets the final cut points.</p>
+    <p class="hint">Each area is scored 0 to 100 from your own answers to its questions. Higher means steadier, better rested, better supported. These are descriptions, not diagnoses. The cut points are first drafts and are still being reviewed.</p>
     <div class="areas" id="areas"></div>
 
     <h2 style="margin-top:18px">How you have been feeling</h2>
@@ -156,7 +151,7 @@ footer{color:var(--muted);font-size:13px;display:flex;gap:14px;flex-wrap:wrap}
       <button type="button" class="ghost" id="again">Change my answers</button>
       <span class="cmp" id="cmp"></span>
     </div>
-    <p class="hint" style="margin-top:10px">Saving keeps a copy only in this browser so you can compare in about 90 days. Nothing leaves your device. The real screen will offer a text reminder instead.</p>
+    <p class="hint" style="margin-top:10px">Saving keeps a copy only in this browser so you can compare in about 90 days. Nothing leaves your device. The live survey offers an email reminder instead.</p>
   </section>
 
   <footer>
@@ -166,13 +161,16 @@ footer{color:var(--muted);font-size:13px;display:flex;gap:14px;flex-wrap:wrap}
     <span>Scoring follows the HeadWater Scoring Specification v1.1 (mean of available items, at least two per area).</span>
   </footer>
 </div>
+<div class="ve-help"><p class="ve-in">If you need to talk to someone now, <b>call or text 988</b>. Any hour. Veterans: call 988, then press 1.</p></div>
+<div class="ve-foot"><div class="ve-in"><div><b>Verdant Equanim, LLC</b><br>1430 South Street, Lincoln, Nebraska 68502<br>Questions or corrections: <a href="mailto:jluginbill@verdantequanim.com">jluginbill@verdantequanim.com</a></div><ul><li><a href="../survey/">Take the survey</a></li><li><a href="../questions/">Read the questions</a></li><li><a href="../pillars/">Sleep, food, exercise and mindfulness</a></li><li><a href="../care/">Low cost care</a></li></ul><ul><li><a href="../howto/">How to use this site</a></li><li><a href="../results/">Results screen prototype</a></li><li><a href="../privacy/">Privacy policy</a></li></ul></div></div>
+
 
 <script>
 // ---------- areas (Scoring Spec v1.1) ----------
 const AREAS = [
   { id:"stability", name:"Money, work and getting around", items:["q09","q16","q11"], min:2, cat:"money",
     measures:["HOUSINSECU","chr_sevhouse","chr_unemp","chr_income","chr_costburden","SHUTUTILITY"],
-    words:{ steady:"Your money, work and transportation feel steady right now. That is the single strongest protector against chronic stress in the research, so this is a real asset.",
+    words:{ steady:"Your money, work and transportation feel steady right now. That is worth protecting.",
             mixed:"Some of this is steady and some is not. Money and work strain tends to show up in sleep and mood before people notice it, so it is worth watching.",
             strained:"Money, work or getting around is hard for you right now. This is the area most tied to long term stress load in the research, and it is also the one where community programs make the most difference." } },
   { id:"sleep", name:"Sleep", items:["q53","q24"], min:2, cat:"sleep",
@@ -182,7 +180,7 @@ const AREAS = [
             strained:"Sleep is not working for you right now. Short or broken sleep raises stress hormones and lowers the ability to cope the next day, so this is often the first thing to address." } },
   { id:"support", name:"People around you", items:["q27","q48","q51"], min:2, cat:"social",
     measures:["LONELINESS","EMOTIONSPT","chr_support"],
-    words:{ steady:"You have people who care, someone to talk to, and confidence you could find help. That buffers stress more than almost anything else.",
+    words:{ steady:"You have people who care, someone to talk to, and confidence you could find help. That helps when stress is high.",
             mixed:"You have some support but not always when you need it. One more person you can call changes this picture.",
             strained:"You are carrying this with too little support. Loneliness has health effects comparable to smoking in large studies. It is also one of the most fixable things on this page, and your county has people whose job this is." } }
 ];

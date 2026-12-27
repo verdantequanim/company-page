@@ -861,6 +861,8 @@ function popLine(id, c){
   const per = c && c.n ? ` · <b>${(c.n / p.pop * 1000).toFixed(1)}</b> HeadWater responses per 1,000 residents` : "";
   return `<p class="popline"><b>${p.pop.toLocaleString()}</b> residents, ${POP.as_of ? "Census estimate, " + POP.as_of : "Census estimate"} · ${p.rhtp_rural ? "rural under the Rural Health Transformation Program" : "one of the three counties the program does not count as rural"}${per}</p>`;
 }
+// The Research Library's own file replaces the copy built into this page, so the two always match.
+fetch("../research/research.json").then(r => r.ok ? r.json() : null).then(j => { if (j && j.entries && j.categories) { Object.assign(RL, j); RL.categories.forEach(c => catById[c.id] = c); render(); } }).catch(() => {});
 fetch("../data/population.json").then(r => r.ok ? r.json() : null).then(j => { if (j) { POP = j; showDetail(selected); if (document.getElementById("prioPop")) showPriorities(selected); } }).catch(() => {});
 Promise.all([
   fetch("../data/whatworks.json").then(r => r.ok ? r.json() : { entries: [] }).catch(() => ({ entries: [] })),

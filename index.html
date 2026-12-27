@@ -59,12 +59,12 @@ h1{font-size:clamp(2.2rem,4.7vw,3.7rem);line-height:1.04}
 <p>Survey results come later. We do not show them for a county until at least 30 people have answered and our data governance board approves.</p>
 <a class="btn" href="atlas/">Open the Atlas</a></div></div></section>
 <style>
-.work{padding-block:76px} .work dl{margin:30px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px 48px} .work dt{font-weight:700;font-size:1.2rem} .work dd{margin:6px 0 0;color:var(--quiet)}
+.work{padding-block:76px} .work dl{margin:30px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px 48px} .work dt{font-weight:700;font-size:1.2rem} .work dd{margin:6px 0 0;color:var(--quiet)} #gDue{display:block;margin-top:12px} #gDue[hidden]{display:none} #gDue b{color:var(--brown)}
 @media(max-width:760px){.work{padding-block:52px}.work dl{grid-template-columns:1fr}}
 </style>
 <section class="work in"><h2>For counties, hospitals, schools and grant writers</h2><dl>
 <div><dt><a href="research/">Research Library</a></dt><dd>What the research says is behind each problem on the map.</dd></div>
-<div><dt><a href="research/#funders">Find grant money</a></dt><dd>Need to pay for a health or community project in Nebraska? Here are 61 grants and places to look, with due dates and a link to each one.</dd></div>
+<div><dt><a href="research/#funders">Find grant money</a></dt><dd>Need to pay for a health or community project in Nebraska? Here are <span id="gN">61</span> grants and places to look, with due dates and a link to each one.<span id="gDue" hidden></span></dd></div>
 <div><dt><a href="howto/">How to use the site</a></dt><dd>Where to begin, what the numbers mean and what they do not.</dd></div></dl></section>
 <style>
 .about{display:grid;grid-template-columns:1fr 1fr;background:var(--brown);color:#fff} .about>img{width:100%;height:100%;min-height:300px;object-fit:cover;object-position:28% 50%;display:block}
@@ -87,4 +87,17 @@ footer{padding-block:34px 48px;display:grid;grid-template-columns:1fr 1fr;gap:20
 <div class="ve-help"><p class="ve-in">If you need to talk to someone now, <b>call or text 988</b>. Any hour. Veterans: call 988, then press 1.</p></div>
 <div class="ve-foot"><div class="ve-in"><div><b>Verdant Equanim, LLC</b><br>1430 South Street, Lincoln, Nebraska 68502<br>Questions or corrections: <a href="mailto:jluginbill@verdantequanim.com">jluginbill@verdantequanim.com</a></div><ul><li><a href="survey/">Take the survey</a></li><li><a href="questions/">Read the questions</a></li><li><a href="pillars/">Sleep, food, exercise and mindfulness</a></li><li><a href="care/">Low cost care</a></li></ul><ul><li><a href="howto/">How to use this site</a></li><li><a href="results/">Results screen prototype</a></li><li><a href="privacy/">Privacy policy</a></li></ul><small>Photos: sandhill cranes on the Platte River by <a href="https://commons.wikimedia.org/wiki/File:Platte_River_sunrise_panorama_of_departure_of_sandhill_cranes.jpg">WolfmanSF</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, cropped. Windmill at Crescent Lake refuge by Brandon Jones, U.S. Fish and Wildlife Service, public domain, cropped.</small></div></div>
 
+<script>
+// The next three grants due, from the grant list
+fetch("data/funders.json").then(r => r.ok ? r.json() : null).then(j => {
+  const fs = j && j.funders; if (!fs || !fs.length) return;
+  const n = new Date(), p = x => String(x).padStart(2, "0"), today = n.getFullYear() + "-" + p(n.getMonth() + 1) + "-" + p(n.getDate());
+  document.getElementById("gN").textContent = fs.length;
+  const next = fs.filter(f => f.kind === "deadline" && !(f.opens && f.opens > today)).map(f => ({ n: f.name.replace(/ \(.*\)$/, ""), d: (f.due || []).find(d => d >= today) })).filter(x => x.d).sort((a, b) => a.d.localeCompare(b.d)).slice(0, 3);
+  if (!next.length) return;
+  const el = document.getElementById("gDue"), b = document.createElement("b"); b.textContent = "Due next:"; el.appendChild(b);
+  next.forEach(x => { const q = x.d.split("-"); el.appendChild(document.createElement("br")); el.appendChild(document.createTextNode(new Date(+q[0], q[1] - 1, +q[2]).toLocaleDateString("en-US", { month: "long", day: "numeric" }) + ": " + x.n)); });
+  el.hidden = false;
+}).catch(() => {});
+</script>
 </body></html>

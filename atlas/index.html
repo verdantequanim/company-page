@@ -627,7 +627,7 @@ function showDetail(id){
       <div class="svy">${c ? `<strong>HeadWater: ${c.n} responses</strong> in this county.` : `No HeadWater responses past the floor of ${FLOOR()} yet.`}</div>`;
     return;
   }
-  if (!c) { document.getElementById("detail").innerHTML = head + `<div class="svy">Fewer than ${FLOOR()} HeadWater responses so far. Results for this county appear automatically once it reaches the floor.</div>`; return; }
+  if (!c) { document.getElementById("detail").innerHTML = head + `<div class="svy">Fewer than ${FLOOR()} HeadWater responses so far. Results for this county are designed to open once it reaches the floor and the data governance board approves release.</div>`; return; }
   if (it.scale) {
     const s = c.scales && c.scales[current];
     document.getElementById("detail").innerHTML = head + (s ? `

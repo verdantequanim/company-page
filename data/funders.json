@@ -1,18 +1,870 @@
 {
- "name": "Funder shelf",
+ "name": "Grant list",
  "owner": "Verdant Equanim, LLC",
- "version": "0.1",
- "updated": "2026-11-08",
- "standard": "Each entry is a funding program verified on the program's own page on the date shown: who it says can apply, where, on what cycle. No aggregator sites, no sample language, no grant advice. Partner access only until the review process is in place.",
+ "version": "0.2",
+ "updated": "2026-12-27",
+ "standard": "Each entry was checked on the program's own page on the date shown: what it pays for, who it says can apply, where and when. Plain words, no grant advice. Entries with a due date move to the closed list by themselves once every date has passed.",
  "funders": [
   {
-   "name": "Nebraska Funding and Opportunities (Rural Health Information Hub)",
-   "sponsor": "Rural Health Information Hub, Center for Rural Health, University of North Dakota, supported by HRSA",
+   "name": "Working Here Fund",
+   "sponsor": "Farm Credit Services of America",
+   "pays": "Farm education, hunger relief, rural disaster relief and rural health services.",
+   "can": "Groups serving rural communities. Nonprofits get priority.",
+   "much": "Up to $5,000, $15,000 or $25,000",
+   "kind": "deadline",
+   "url": "https://www.fcsamerica.com/about/community-involvement/working-here-fund-grants",
+   "tags": [
+    "community",
+    "agriculture",
+    "hospital",
+    "rural_health",
+    "extension",
+    "foundation"
+   ],
+   "where": "Nebraska, Iowa, South Dakota and Wyoming",
+   "checked": "2026-12-27",
+   "due": [
+    "2026-12-31"
+   ],
+   "after": "The smallest grants are given every quarter and the larger ones twice a year. Look for the next date on their page."
+  },
+  {
+   "name": "Fremont Area Community Foundation grants",
+   "sponsor": "Fremont Area Community Foundation",
+   "pays": "Projects that help the Fremont area. Usually not regular operating costs.",
+   "can": "Nonprofits, schools and government offices.",
+   "much": "Amount varies. Requests of $50,000 or more are reviewed only in January.",
+   "kind": "deadline",
+   "url": "https://www.facfoundation.org/grants/apply-for-a-grant.html",
+   "tags": [
+    "community",
+    "education",
+    "public_health",
+    "foundation"
+   ],
+   "where": "Fremont and nearby towns",
+   "checked": "2026-12-27",
+   "due": [
+    "2027-01-04",
+    "2027-04-01",
+    "2027-07-01",
+    "2027-10-01"
+   ]
+  },
+  {
+   "name": "School kitchen grants (Rural Health Transformation Program)",
+   "sponsor": "Nebraska Department of Health and Human Services",
+   "pays": "Kitchen updates so rural schools can cook more food from scratch.",
+   "can": "Rural schools, school districts and Educational Service Units. Schools that won this grant in 2026 cannot apply again.",
+   "much": "Less than $50,000 each; about $1.28 million in all",
+   "kind": "deadline",
+   "url": "https://dhhs.ne.gov/Grants%20and%20Contract%20Opportunity%20Docs/RHTP%20BP2%20RFA%20001%20Initiative%201.1.pdf",
+   "tags": [
+    "education",
+    "rural_health"
+   ],
+   "where": "Rural and frontier counties",
+   "checked": "2026-12-27",
+   "due": [
+    "2027-01-07"
+   ]
+  },
+  {
+   "name": "Civic and Community Center Financing Fund",
+   "sponsor": "Nebraska Department of Economic Development",
+   "pays": "Planning, building or fixing community, civic and recreation centers.",
+   "can": "Cities, villages and tribal governments. Not Lincoln or Omaha.",
+   "much": "Pays up to half of the project. Your town pays the other half.",
+   "when": "First form due January 15. Full application due February 15.",
+   "kind": "deadline",
+   "url": "https://opportunity.nebraska.gov/programs/community/cccff/",
+   "tags": [
+    "community"
+   ],
+   "where": "Nebraska",
+   "note": "You must send the first form to be allowed to send the full one.",
+   "checked": "2026-12-27",
+   "opens": "2027-01-01",
+   "due": [
+    "2027-01-15"
+   ],
+   "after": "This opens again each January."
+  },
+  {
+   "name": "Betterment Grants",
+   "sponsor": "Mid-Nebraska Community Foundation",
+   "pays": "Community projects. Not regular operating costs.",
+   "can": "Nonprofits and government offices.",
+   "much": "Last year's grants ran from $500 to $50,000",
+   "kind": "deadline",
+   "url": "https://midnebraskafoundation.org/grants/grants-available.html",
+   "tags": [
+    "community",
+    "education",
+    "public_health",
+    "foundation"
+   ],
+   "where": "Arthur, Custer, Dawson, Frontier, Hayes, Hooker, Keith, Lincoln, Logan, McPherson, Perkins and Thomas counties",
+   "checked": "2026-12-27",
+   "due": [
+    "2027-01-15",
+    "2027-04-15",
+    "2027-07-15",
+    "2027-10-15"
+   ]
+  },
+  {
+   "name": "Serving Neighbors Through Congregational Collaborations",
+   "sponsor": "Lilly Endowment Inc.",
+   "pays": "Charities and Christian congregations working together to help their neighbors.",
+   "can": "Charities that work with congregations.",
+   "much": "Up to $50,000 to plan. Then, if invited, up to $5 million over four years.",
+   "kind": "deadline",
+   "url": "https://lillyendowment.org/serving-neighbors-initiative/",
+   "tags": [
+    "community",
+    "foundation"
+   ],
+   "where": "National",
+   "checked": "2026-12-27",
+   "due": [
+    "2027-01-19"
+   ]
+  },
+  {
+   "name": "Building for Tomorrow",
+   "sponsor": "Kearney Area Community Foundation",
+   "pays": "Programs and projects in the Kearney area.",
+   "can": "Nonprofits, or groups working through one.",
+   "much": "Ask the foundation",
+   "when": "That date is for a short letter. If it is approved, the full application is due two weeks later.",
+   "kind": "deadline",
+   "url": "https://www.kearneyfoundation.org/building-for-tomorrow",
+   "tags": [
+    "community",
+    "education",
+    "public_health",
+    "foundation"
+   ],
+   "where": "Kearney and nearby towns",
+   "checked": "2026-12-27",
+   "due": [
+    "2027-02-01",
+    "2027-08-01"
+   ]
+  },
+  {
+   "name": "Workforce Development Grant Program",
+   "sponsor": "Nebraska Department of Labor",
+   "pays": "Projects that train workers or help fill jobs in Nebraska.",
+   "can": "The page does not say who can apply. Ask before you start.",
+   "much": "Not listed",
+   "kind": "deadline",
+   "url": "https://dol.nebraska.gov/ReemploymentServices/WDGP",
+   "tags": [
+    "community",
+    "education",
+    "hospital",
+    "behavioral_health"
+   ],
+   "where": "Nebraska",
+   "checked": "2026-12-27",
+   "due": [
+    "2027-02-01"
+   ],
+   "after": "Applications are due February 1 each year."
+  },
+  {
+   "name": "Early Childhood Education Grant Program",
+   "sponsor": "Nebraska Department of Education",
+   "pays": "Preschool programs for children ages 3 to 5.",
+   "can": "Public school districts and Educational Service Units.",
+   "much": "Up to half of what the program costs to run each year",
+   "kind": "deadline",
+   "url": "https://www.education.ne.gov/oec/public-schools-esus/",
+   "tags": [
+    "education"
+   ],
+   "where": "Nebraska",
+   "checked": "2026-12-27",
+   "opens": "2026-12-02",
+   "due": [
+    "2027-02-05"
+   ]
+  },
+  {
+   "name": "Woods Charitable Fund grants",
+   "sponsor": "Woods Charitable Fund, Inc.",
+   "pays": "Programs that improve life for people in Lincoln. Not medical care, health research or single-school programs.",
+   "can": "Nonprofits serving Lincoln.",
+   "much": "First-time applicants should ask for $10,000 or less",
+   "when": "That date is for a short letter. You send a full application only if invited.",
+   "kind": "deadline",
+   "url": "https://woodscharitable.org/apply/",
+   "tags": [
+    "community",
+    "education",
+    "foundation"
+   ],
+   "where": "Lincoln",
+   "note": "Call or email them before you send anything.",
+   "checked": "2026-12-27",
+   "due": [
+    "2027-02-15",
+    "2027-08-15"
+   ]
+  },
+  {
+   "name": "Community Health Endowment of Lincoln grants",
+   "sponsor": "Community Health Endowment of Lincoln",
+   "pays": "Better access to health care, healthy food and mental health help.",
+   "can": "Nonprofits, government offices, schools and tribal organizations.",
+   "much": "Not listed",
+   "when": "Due February 26, before noon. Free idea meetings with staff run January 7 to February 12.",
+   "kind": "deadline",
+   "url": "https://www.chelincoln.org/whatwedo/funding/fundingcycleinfo.html",
+   "tags": [
+    "behavioral_health",
+    "community",
+    "education",
+    "public_health",
+    "hospital",
+    "foundation"
+   ],
+   "where": "Lincoln area",
+   "note": "Fill out the short eligibility form first.",
+   "checked": "2026-12-27",
+   "due": [
+    "2027-02-26"
+   ]
+  },
+  {
+   "name": "Community Interest Funds and Neighborhood Grants",
+   "sponsor": "Omaha Community Foundation",
+   "pays": "Projects led by Omaha neighborhoods and communities.",
+   "can": "It depends on the fund. For Neighborhood Grants, a neighborhood group in Omaha does not need to be a nonprofit.",
+   "much": "Neighborhood Grants average $2,500",
+   "kind": "deadline",
+   "url": "https://omahafoundation.org/nonprofits/community-interest-funds/",
+   "tags": [
+    "community",
+    "foundation"
+   ],
+   "where": "Omaha area",
+   "checked": "2026-12-27",
+   "opens": "2027-01-01",
+   "due": [
+    "2027-03-01"
+   ],
+   "after": "These open every January 1 and close March 1."
+  },
+  {
+   "name": "North Central rural development grants",
+   "sponsor": "North Central Regional Center for Rural Development",
+   "pays": "Research and Extension projects that improve life in rural areas.",
+   "can": "Faculty and staff at land-grant universities, such as the University of Nebraska-Lincoln, and their partners.",
+   "much": "Small Grants: up to $20,000. Others: up to $5,000, $20,000 or $40,000.",
+   "when": "Small Grants due March 1. The other three take applications any time.",
+   "kind": "deadline",
+   "url": "https://ncrcrd.ag.purdue.edu/funding-opportunities/grants-and-fellowships/",
+   "tags": [
+    "extension",
+    "research",
+    "agriculture"
+   ],
+   "where": "12 North Central states",
+   "checked": "2026-12-27",
+   "due": [
+    "2027-03-01"
+   ],
+   "after": "The other three grants still take applications any time."
+  },
+  {
+   "name": "Community Ties Local Grants",
+   "sponsor": "Union Pacific",
+   "pays": "Local projects in railroad towns.",
+   "can": "Nonprofits in towns served by Union Pacific. Groups that won in 2024, 2025 and 2026 must sit out 2027.",
+   "much": "Most are $5,000 to $30,000",
+   "kind": "deadline",
+   "url": "https://www.up.com/communities/philanthropic-giving/local-grants/app-process-timeline",
+   "tags": [
+    "community",
+    "education",
+    "foundation"
+   ],
+   "where": "Union Pacific communities",
+   "checked": "2026-12-27",
+   "opens": "2027-04-01",
+   "due": [
+    "2027-04-30"
+   ]
+  },
+  {
+   "name": "Fund for Omaha",
+   "sponsor": "Omaha Community Foundation",
+   "pays": "Everyday running costs for local nonprofits.",
+   "can": "Nonprofits with a yearly budget of $5 million or less.",
+   "much": "Up to $25,000",
+   "kind": "deadline",
+   "url": "https://omahafoundation.org/nonprofits/fund-for-omaha/",
+   "tags": [
+    "community",
+    "foundation"
+   ],
+   "where": "Douglas and Sarpy counties in Nebraska, Pottawattamie County in Iowa",
+   "checked": "2026-12-27",
+   "opens": "2027-07-01",
+   "due": [
+    "2027-08-01"
+   ]
+  },
+  {
+   "name": "Rural Health Network Development Program",
+   "sponsor": "Health Resources and Services Administration",
+   "pays": "Rural hospitals and clinics working together as a network.",
+   "can": "Nonprofits, businesses, governments, schools, tribes, clinics and hospitals with experience serving rural people.",
+   "much": "$300,000 to $500,000 each; about 23 grants",
+   "when": "Expected to open January 14",
+   "kind": "expected",
+   "url": "https://simpler.grants.gov/opportunity/8bb15754-c013-462d-b305-f2a8dd116e08",
+   "tags": [
+    "hospital",
+    "rural_health",
+    "federal",
+    "public_health",
+    "behavioral_health"
+   ],
+   "where": "National, rural",
+   "note": "This is a federal forecast. The dates can move.",
+   "checked": "2026-12-27",
+   "due": [
+    "2027-03-16"
+   ]
+  },
+  {
+   "name": "After-school grants (21st Century Community Learning Centers)",
+   "sponsor": "Nebraska Department of Education",
+   "pays": "After-school and summer programs.",
+   "can": "Schools where at least 40 percent of students got free or reduced-price meals in 2025-26, and their partners.",
+   "much": "2027 amount not posted",
+   "when": "Opens in January",
+   "kind": "expected",
+   "url": "https://www.education.ne.gov/21stcclc/grant-competition/",
+   "tags": [
+    "education",
+    "community"
+   ],
+   "where": "Nebraska",
+   "checked": "2026-12-27",
+   "due": [
+    "2027-03-19"
+   ]
+  },
+  {
+   "name": "Rural Health Network Planning Program",
+   "sponsor": "Health Resources and Services Administration",
+   "pays": "Planning a new rural health network.",
+   "can": "Nonprofits, businesses, governments, schools and tribes with experience serving rural people.",
+   "much": "Up to $100,000 each; about 10 grants. No match needed.",
+   "when": "Expected to open January 23",
+   "kind": "expected",
+   "url": "https://simpler.grants.gov/opportunity/01a1f3ea-fac9-40f9-8414-6aa74edc8a21",
+   "tags": [
+    "hospital",
+    "rural_health",
+    "federal",
+    "public_health",
+    "behavioral_health"
+   ],
+   "where": "National, rural",
+   "note": "This is a federal forecast. The dates can move.",
+   "checked": "2026-12-27",
+   "due": [
+    "2027-03-23"
+   ]
+  },
+  {
+   "name": "Drug-Free Communities (first-time grants)",
+   "sponsor": "Centers for Disease Control and Prevention and the White House Office of National Drug Control Policy",
+   "pays": "Local coalitions that work to keep young people from using drugs and alcohol.",
+   "can": "Community coalitions that have never had this grant.",
+   "much": "Up to $125,000 each; about 50 grants. You must match it.",
+   "when": "Expected to open January 26",
+   "kind": "expected",
+   "url": "https://simpler.grants.gov/opportunity/a36c6294-903e-4aa3-80c9-914060a60380",
+   "tags": [
+    "behavioral_health",
+    "public_health",
+    "community",
+    "education",
+    "federal"
+   ],
+   "where": "National",
+   "note": "This is a federal forecast. The dates can move.",
+   "checked": "2026-12-27",
+   "due": [
+    "2027-03-31"
+   ]
+  },
+  {
+   "name": "Rural opioid grants: overdose response",
+   "sponsor": "Health Resources and Services Administration",
+   "pays": "Quick help to prevent overdoses and support recovery.",
+   "can": "Nonprofits, businesses, governments, schools and tribes.",
+   "much": "$300,000 each; about 35 grants. No match needed.",
+   "when": "Expected to open March 1",
+   "kind": "expected",
+   "url": "https://simpler.grants.gov/opportunity/6e9b19d6-ad0b-423f-830e-97341e72b6da",
+   "tags": [
+    "behavioral_health",
+    "hospital",
+    "public_health",
+    "rural_health",
+    "federal",
+    "community"
+   ],
+   "where": "Rural areas only",
+   "note": "This is a federal forecast. The dates can move.",
+   "checked": "2026-12-27",
+   "due": [
+    "2027-04-30"
+   ]
+  },
+  {
+   "name": "Rural opioid grants: children and families",
+   "sponsor": "Health Resources and Services Administration",
+   "pays": "Mental health and support services for children, teens and families affected by substance use.",
+   "can": "Nonprofits, businesses, governments, schools and tribes.",
+   "much": "$750,000 to $1 million each; about 9 grants. No match needed.",
+   "when": "Expected to open March 15",
+   "kind": "expected",
+   "url": "https://simpler.grants.gov/opportunity/579974eb-28f3-4ba0-8741-fa1a1183cd3e",
+   "tags": [
+    "behavioral_health",
+    "hospital",
+    "public_health",
+    "rural_health",
+    "federal",
+    "education"
+   ],
+   "where": "Rural areas only",
+   "note": "This is a federal forecast. The dates can move.",
+   "checked": "2026-12-27",
+   "due": [
+    "2027-05-14"
+   ]
+  },
+  {
+   "name": "Rural opioid grants: building local systems of care",
+   "sponsor": "Health Resources and Services Administration",
+   "pays": "Groups that join together to offer substance use care in a rural region.",
+   "can": "Nonprofits, businesses, governments, schools and tribes.",
+   "much": "$300,000 to $500,000 each; about 6 grants. No match needed.",
+   "when": "Expected to open March 29",
+   "kind": "expected",
+   "url": "https://simpler.grants.gov/opportunity/02b2d236-f596-4aca-874d-b8e364156ddc",
+   "tags": [
+    "behavioral_health",
+    "hospital",
+    "public_health",
+    "rural_health",
+    "federal"
+   ],
+   "where": "Rural areas only",
+   "note": "This is a federal forecast. The dates can move.",
+   "checked": "2026-12-27",
+   "due": [
+    "2027-05-28"
+   ]
+  },
+  {
+   "name": "Nebraska Blue Foundation spring grants",
+   "sponsor": "Blue Cross and Blue Shield of Nebraska",
+   "pays": "This round: preventive health care and help for older adults.",
+   "can": "Nebraska nonprofits.",
+   "much": "In spring 2026, 20 groups shared $300,000",
+   "when": "The foundation has said letters of intent open at the start of 2027. No date is posted yet.",
+   "kind": "expected",
+   "url": "https://www.nebraskablue.com/foundation/grant-cycle",
+   "tags": [
+    "hospital",
+    "public_health",
+    "community",
+    "behavioral_health",
+    "foundation"
+   ],
+   "where": "Nebraska",
+   "checked": "2026-12-27",
+   "until": "2027-04-01",
+   "after": "A second round, for jobs and community gathering places, has run each fall."
+  },
+  {
+   "name": "AARP Community Challenge",
+   "sponsor": "AARP",
+   "pays": "Small, quick projects that make a town better for people of all ages, mainly those 50 and older.",
+   "can": "Nonprofits and governments.",
+   "much": "Up to $25,000 in 2026; most were smaller",
+   "when": "2027 dates are not posted yet. The 2026 round was due March 4.",
+   "kind": "expected",
+   "url": "https://www.aarp.org/livable-communities/community-challenge/info-2026/2026-challenge.html",
+   "tags": [
+    "community",
+    "public_health",
+    "foundation"
+   ],
+   "where": "National",
+   "checked": "2026-12-27",
+   "until": "2027-04-01"
+  },
+  {
+   "name": "Robert Wood Johnson Foundation calls for proposals",
+   "sponsor": "Robert Wood Johnson Foundation",
+   "pays": "The next call is about compassion and community well-being.",
+   "can": "Listed in each call.",
+   "much": "Listed in each call",
+   "when": "Next call opens in January 2027. No calls are open now.",
+   "kind": "expected",
+   "url": "https://www.rwjf.org/en/grants/active-funding-opportunities.html",
+   "tags": [
+    "community",
+    "public_health",
+    "research",
+    "foundation"
+   ],
+   "where": "National",
+   "checked": "2026-12-27",
+   "until": "2027-04-01"
+  },
+  {
+   "name": "Open Door Grants",
+   "sponsor": "Lincoln Community Foundation",
+   "pays": "Running costs, programs or buildings for local nonprofits.",
+   "can": "Nonprofits in or serving Lincoln and Lancaster County.",
+   "much": "Up to $20,000",
+   "when": "Apply any time from January through November 30. Reviewed every month.",
+   "kind": "anytime",
+   "url": "https://lcf.org/helping-nonprofits/open-door-grants.html",
+   "tags": [
+    "community",
+    "behavioral_health",
+    "education",
+    "public_health",
+    "foundation"
+   ],
+   "where": "Lincoln and Lancaster County",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Community Facilities loans and grants",
+   "sponsor": "USDA Rural Development",
+   "pays": "Buildings and equipment a town needs, such as clinics, fire halls and child care.",
+   "can": "Local governments, community nonprofits and tribes.",
+   "much": "Mostly low-interest loans. Grants pay 15 to 75 percent, based on town size and income.",
+   "when": "Open all year",
+   "kind": "anytime",
+   "url": "https://www.rd.usda.gov/programs-services/community-facilities/community-facilities-direct-loan-grant-program",
+   "tags": [
+    "community",
+    "education",
+    "hospital",
+    "public_health",
+    "rural_health",
+    "federal",
+    "tribal"
+   ],
+   "where": "Towns of 20,000 people or fewer",
+   "note": "Start with the USDA Rural Development office for Nebraska.",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Nebraska Loan Repayment Program",
+   "sponsor": "Nebraska Office of Rural Health",
+   "pays": "Paying off student loans for health workers, including mental health workers, who work where there is a shortage.",
+   "can": "Health workers with a job lined up. State employees cannot apply.",
+   "much": "About $90,000 over three years for most jobs; about $180,000 for doctors and dentists",
+   "when": "Apply any time",
+   "kind": "anytime",
+   "url": "https://dhhs.ne.gov/Pages/Loan-Repayment-FAQ.aspx",
+   "tags": [
+    "hospital",
+    "behavioral_health",
+    "public_health",
+    "rural_health"
+   ],
+   "where": "State shortage areas",
+   "note": "The local employer pays half.",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Child care start-up, emergency and quality grants",
+   "sponsor": "Nebraska Department of Health and Human Services",
+   "pays": "Opening or growing a child care, fixing something an inspection found, or better learning materials.",
+   "can": "Child care homes and centers.",
+   "much": "Start-up: up to $5,000 for homes and $10,000 for centers. Emergency: up to $2,000. Quality: up to $500.",
+   "when": "Reviewed every month. Mail it by the first of the month.",
+   "kind": "anytime",
+   "url": "https://dhhs.ne.gov/Pages/Child-Care-Grants.aspx",
+   "tags": [
+    "education",
+    "community"
+   ],
+   "where": "Nebraska",
+   "note": "You can get only one of the three, once every three years.",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Child care inside nursing homes (Intergenerational Childcare)",
+   "sponsor": "Nebraska Department of Health and Human Services",
+   "pays": "Starting or growing a child care inside a nursing home or assisted living.",
+   "can": "Nursing homes and assisted living facilities that take Medicare or Medicaid.",
+   "much": "Up to $100,000",
+   "when": "Open until the money is gone",
+   "kind": "anytime",
+   "url": "https://dhhs.ne.gov/Grants%20and%20Contract%20Opportunity%20Docs/RFA%20R3891%20Intergenerational%20Childcare%20Continuous.pdf",
+   "tags": [
+    "hospital",
+    "community"
+   ],
+   "where": "Nebraska",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Library Connection Grants",
+   "sponsor": "Nebraska Community Foundation",
+   "pays": "Projects between a town's community fund and its library.",
+   "can": "A Nebraska Community Foundation fund and a library, applying together.",
+   "much": "$1,000 to $10,000. The fund must match it.",
+   "when": "Open since September 15. No closing date is listed. The money must be spent by September 1, 2027.",
+   "kind": "anytime",
+   "url": "https://www.nebcommfound.org/library/",
+   "tags": [
+    "community",
+    "education",
+    "foundation"
+   ],
+   "where": "Greater Nebraska",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Academic Research and Development Grants",
+   "sponsor": "Nebraska Department of Economic Development",
+   "pays": "Businesses doing research with a Nebraska college or university.",
+   "can": "For-profit businesses with a location in Nebraska.",
+   "much": "Up to $100,000 first, then up to $400,000. You must match it.",
+   "when": "Open until the money is gone",
+   "kind": "anytime",
+   "url": "https://opportunity.nebraska.gov/programs/business/nebraska-academic-research-and-development-grant/",
+   "tags": [
+    "research"
+   ],
+   "where": "Nebraska",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Small business research grants (SBIR and STTR help)",
+   "sponsor": "Nebraska Department of Economic Development",
+   "pays": "Help applying for, and matching, federal small business research grants.",
+   "can": "For-profit small businesses based in Nebraska.",
+   "much": "Up to $5,000 to apply. Match of up to $150,000, then up to $300,000.",
+   "when": "Open until June 30, 2027, or until the money is gone",
+   "kind": "anytime",
+   "url": "https://opportunity.nebraska.gov/wp-content/uploads/2026/07/NEDED-SBIR-STTR-Program-Guidelines-Updated-July-2026.pdf",
+   "tags": [
+    "research"
+   ],
+   "where": "Nebraska",
+   "checked": "2026-12-27",
+   "until": "2027-07-01",
+   "after": "A new year starts each July 1."
+  },
+  {
+   "name": "Your town's community fund",
+   "sponsor": "Nebraska Community Foundation",
+   "pays": "Local projects. Each town's fund makes its own choices.",
+   "can": "It depends on the fund.",
+   "much": "It depends on the fund",
+   "kind": "ask",
+   "url": "https://www.nebcommfound.org/our-network/affiliated-funds/",
+   "tags": [
+    "agriculture",
+    "community",
+    "education",
+    "extension",
+    "public_health",
+    "foundation"
+   ],
+   "where": "Nebraska",
+   "note": "Use the search on their page to find the fund for your town, then call it.",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Greater Grand Island Community Foundation grants",
+   "sponsor": "Greater Grand Island Community Foundation",
+   "pays": "Community health, children, basic needs, education, veterans, arts and more.",
+   "can": "Nonprofits. Governments can apply for buildings and equipment only.",
+   "much": "Not listed",
+   "kind": "ask",
+   "url": "https://www.gicf.org/nonprofits/grants/",
+   "tags": [
+    "community",
+    "education",
+    "public_health",
+    "foundation"
+   ],
+   "where": "Hall County",
+   "note": "Meet with their staff before you start.",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Cooper Foundation grants",
+   "sponsor": "Cooper Foundation",
+   "pays": "Human services, education, the arts, the environment and community life.",
+   "can": "Nebraska nonprofits, mostly in Lincoln and Lancaster County.",
+   "much": "Not listed",
+   "when": "Decisions come in March, June, September and December.",
+   "kind": "ask",
+   "url": "https://cooperfoundation.org/for-grantseekers/application-process/",
+   "tags": [
+    "community",
+    "education",
+    "foundation"
+   ],
+   "where": "Nebraska",
+   "note": "Email them six months ahead. The waiting list fills fast.",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Sherwood Foundation grants",
+   "sponsor": "The Sherwood Foundation",
+   "pays": "Running costs, programs, and buildings or equipment.",
+   "can": "Groups the foundation invites after a short form.",
+   "much": "Not listed",
+   "when": "Programs and buildings: February 1 to 28. Running costs: September 1 to 30.",
+   "kind": "ask",
+   "url": "https://sherwoodfoundation.org/apply/",
+   "tags": [
+    "behavioral_health",
+    "community",
+    "education",
+    "public_health",
+    "foundation"
+   ],
+   "where": "Nebraska",
+   "note": "Send the short form at least one month before the window opens. For February, that means by January 1.",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Peter Kiewit Foundation grants",
+   "sponsor": "Peter Kiewit Foundation",
+   "pays": "College success, youth programs, jobs, public places, and community foundations.",
+   "can": "Nonprofits. Some programs are for the Omaha area only.",
+   "much": "Not listed",
+   "kind": "ask",
+   "url": "https://peterkiewitfoundation.org/how-to-apply/",
+   "tags": [
+    "community",
+    "education",
+    "foundation"
+   ],
+   "where": "Nebraska and western Iowa",
+   "note": "Talk to their staff first. They no longer pay for everyday running costs.",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Roy and Gloria Dinsdale Foundation grants",
+   "sponsor": "Roy and Gloria Dinsdale Foundation",
+   "pays": "Health care, rural hospice, disabilities, education, arts, veterans and first responders.",
+   "can": "Nonprofits and governments.",
+   "much": "$10,000 or more",
+   "when": "The 2026 round opened in January. No 2027 date is posted.",
+   "kind": "ask",
+   "url": "https://omahafoundation.org/?p=28090",
+   "tags": [
+    "community",
+    "hospital",
+    "education",
+    "foundation"
+   ],
+   "where": "Nebraska, Wyoming and Colorado, mostly rural",
+   "note": "You need a referral from a board member, a family member, or someone who works at Pinnacle Bank or Bank of Colorado.",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Helmsley Rural Healthcare Program",
+   "sponsor": "The Leona M. and Harry B. Helmsley Charitable Trust",
+   "pays": "Telehealth, mental health services and medical equipment in rural places.",
+   "can": "The page does not say. Contact them.",
+   "much": "Not listed",
+   "kind": "ask",
+   "url": "https://www.helmsleytrust.org/?p=196",
+   "tags": [
+    "hospital",
+    "behavioral_health",
+    "rural_health",
+    "foundation"
+   ],
+   "where": "Nebraska and eight other states",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Bring Up Nebraska community collaboratives",
+   "sponsor": "Nebraska Children and Families Foundation",
+   "pays": "Local groups that work together to help families before a crisis.",
+   "can": "There is no form. Contact the group for your county.",
+   "much": "Not listed",
+   "kind": "ask",
+   "url": "https://bringupnebraska.org/who-we-are/collaboratives/community-collaboratives.html",
+   "tags": [
+    "behavioral_health",
+    "community",
+    "education",
+    "public_health",
+    "tribal"
+   ],
+   "where": "22 local groups across Nebraska",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Your Behavioral Health Region",
+   "sponsor": "Nebraska's six Behavioral Health Regions",
+   "pays": "Mental health and substance use services and prevention. Regions also share out opioid settlement money.",
+   "can": "It depends on the Region.",
+   "much": "It depends on the Region",
+   "when": "Each Region sets its own dates.",
+   "kind": "ask",
+   "url": "https://dhhs.ne.gov/Behavioral%20Health%20Documents/Nebraska's%206%20Behavioral%20Health%20Regions.pdf",
+   "tags": [
+    "behavioral_health",
+    "community",
+    "education",
+    "public_health"
+   ],
+   "where": "Nebraska",
+   "note": "This link lists each Region's website and who runs it.",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Trailblazer Community Investment Fund",
+   "sponsor": "Nebraska Community Foundation",
+   "pays": "Food pantries, nursing homes and early childhood programs along the Trailblazer pipeline.",
+   "can": "By invitation only. If you think you should be on the list, email trailblazer@nebcommfound.org.",
+   "much": "$500 to $2,000 a year",
+   "kind": "ask",
+   "url": "https://www.nebcommfound.org/trailblazer/",
+   "tags": [
+    "community"
+   ],
+   "where": "26 Nebraska counties. The page lists them.",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Nebraska rural health funding list",
+   "sponsor": "Rural Health Information Hub",
+   "pays": "A list of rural grants and loans for Nebraska, kept up to date.",
+   "can": "See each grant.",
+   "much": "See each grant",
+   "kind": "list",
    "url": "https://www.ruralhealthinfo.org/states/nebraska/funding",
-   "eligibility": "A listing, not a funder. Lists current Nebraska opportunities with sponsor and deadline, browseable nationwide by type, topic and sponsor. Inactive programs are kept because they are often offered again.",
-   "geography": "Nebraska listing; national database",
-   "cycle": "Updated continuously; on Nov 8, 2026 it listed ten Nebraska items including the Nebraska Graduate Trainee Support Program (due Nov 10, 2026) and the Nebraska Loan Repayment Program for Rural Health Professionals (ongoing)",
-   "note": "First stop for every rural role.",
    "tags": [
     "hospital",
     "behavioral_health",
@@ -26,16 +878,40 @@
     "rural_health",
     "federal"
    ],
-   "checked": "2026-11-08"
+   "where": "Nebraska",
+   "note": "If you only check one page, check this one.",
+   "checked": "2026-12-27"
   },
   {
-   "name": "Rural Health Transformation Program (RHTP)",
-   "sponsor": "Nebraska Department of Health and Human Services; federal funder is the Centers for Medicare and Medicaid Services",
+   "name": "Nebraska Health and Human Services grants",
+   "sponsor": "Nebraska Department of Health and Human Services",
+   "pays": "Every state health grant, including the Rural Health Transformation Program. Nebraska was awarded $219.2 million for year two of that program in November 2026.",
+   "can": "See each grant.",
+   "much": "See each grant",
+   "when": "Most year-one rural health grants are closed. Year-two grants are starting to post.",
+   "kind": "list",
+   "url": "https://dhhs.ne.gov/Pages/Grant-Opportunities.aspx",
+   "tags": [
+    "behavioral_health",
+    "community",
+    "hospital",
+    "public_health",
+    "research",
+    "tribal",
+    "rural_health",
+    "education"
+   ],
+   "where": "Nebraska",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Nebraska Rural Health Transformation Program",
+   "sponsor": "Nebraska Department of Health and Human Services",
+   "pays": "News and plans for the state's rural health money.",
+   "can": "See each grant.",
+   "much": "See each grant",
+   "kind": "list",
    "url": "https://dhhs.ne.gov/Pages/Rural-Health-Transformation.aspx",
-   "eligibility": "Varies by request for applications and is listed per RFA. Examples on the page: local and tribal health departments, critical access and rural emergency hospitals, federally qualified health centers, individual providers, licensed training agencies, schools in rural or frontier counties, nonprofits, assisted living facilities.",
-   "geography": "Rural Nebraska; the page notes 88 of 93 counties are rural",
-   "cycle": "RFAs posted on the Funding Opportunities section, the timeline PDF and the RHTP dashboard; as of Nov 8, 2026 all posted RFAs show closed and under review",
-   "note": "About $218.5 million to Nebraska for year one of five. Six initiative areas: Food as Medicine; Regionalized Rural Access and Navigation; Rural Workforce Acceleration; eHealth and Mobile Care; Rural Emergency Behavioral Health; Assisted Living Special Needs Incentive Model. Questions: DHHS.RHTP@nebraska.gov.",
    "tags": [
     "hospital",
     "behavioral_health",
@@ -45,16 +921,52 @@
     "community",
     "rural_health"
    ],
-   "checked": "2026-11-08"
+   "where": "Rural Nebraska",
+   "note": "Questions: DHHS.RHTP@nebraska.gov",
+   "checked": "2026-12-27"
   },
   {
-   "name": "Rural Health Funding Opportunities (Federal Office of Rural Health Policy)",
+   "name": "Nebraska Division of Behavioral Health",
+   "sponsor": "Nebraska Department of Health and Human Services",
+   "pays": "State mental health and substance use funding, including money for opioid treatment buildings.",
+   "can": "See each grant.",
+   "much": "See each grant",
+   "kind": "list",
+   "url": "https://dhhs.ne.gov/Pages/behavioral-health.aspx",
+   "tags": [
+    "behavioral_health",
+    "community",
+    "hospital",
+    "public_health"
+   ],
+   "where": "Nebraska",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Nebraska Crime Commission grants",
+   "sponsor": "Nebraska Crime Commission",
+   "pays": "Help for crime victims, youth programs and violence prevention.",
+   "can": "See each grant.",
+   "much": "See each grant",
+   "when": "Most of these open once a year, in the winter or spring.",
+   "kind": "list",
+   "url": "https://ncc.nebraska.gov/grant-announcements",
+   "tags": [
+    "community",
+    "behavioral_health",
+    "public_health"
+   ],
+   "where": "Nebraska",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Federal rural health grants",
    "sponsor": "Health Resources and Services Administration",
+   "pays": "Links to every federal rural health program.",
+   "can": "See each grant.",
+   "much": "See each grant",
+   "kind": "list",
    "url": "https://www.hrsa.gov/rural-health/funding-opportunities/funding.html",
-   "eligibility": "Not stated on this page; per notice. The page names community programs (rural networks, emergency medical services), state and hospital programs (State Offices of Rural Health, Medicare Rural Hospital Flexibility), and policy research programs.",
-   "geography": "National, rural",
-   "cycle": "Open notices through HRSA Find Funding filtered to FORHP",
-   "note": "Contact forhp@hrsa.gov.",
    "tags": [
     "hospital",
     "behavioral_health",
@@ -62,380 +974,35 @@
     "rural_health",
     "federal"
    ],
-   "checked": "2026-11-08"
+   "where": "National, rural",
+   "checked": "2026-12-27"
   },
   {
-   "name": "How to Apply for a SAMHSA Grant",
+   "name": "Federal mental health and substance use grants",
    "sponsor": "Substance Abuse and Mental Health Services Administration",
+   "pays": "How to apply for federal mental health and substance use grants.",
+   "can": "U.S. public groups and nonprofits.",
+   "much": "See each grant",
+   "kind": "list",
    "url": "https://www.samhsa.gov/grants/how-to-apply",
-   "eligibility": "Per notice of funding opportunity. Registrations referenced on the site: SAM.gov, Grants.gov, eRA Commons.",
-   "geography": "National",
-   "cycle": "Current notices and next-year forecasts on the SAMHSA Grants Dashboard",
-   "note": "",
    "tags": [
     "behavioral_health",
     "tribal",
     "public_health",
     "federal"
    ],
-   "checked": "2026-11-08"
+   "where": "National",
+   "note": "You must sign up in a system called eRA Commons first. That can take six weeks, so start early.",
+   "checked": "2026-12-27"
   },
   {
-   "name": "Rural Healthcare Program",
-   "sponsor": "The Leona M. and Harry B. Helmsley Charitable Trust",
-   "url": "https://www.helmsleytrust.org/?p=196",
-   "eligibility": "Not stated on the page. Describes partners in telemedicine, behavioral health (training fellowships, 24/7 telebehavioral teams, a law enforcement and mental health video pilot) and equipment.",
-   "geography": "Nine states including Nebraska",
-   "cycle": "Not stated; contact through the Trust's contact page",
-   "note": "No application instructions on the page.",
-   "tags": [
-    "hospital",
-    "behavioral_health",
-    "rural_health",
-    "foundation"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "How to Apply",
-   "sponsor": "Peter Kiewit Foundation",
-   "url": "https://peterkiewitfoundation.org/how-to-apply/",
-   "eligibility": "Not stated on this page. Priorities: College Access and Success, Youth Development, Economic Development and Opportunity, Quality of Place Amenities, Community Capacity. Process: talk with the team member for the priority, then a request summary, then an invited online application.",
-   "geography": "Not stated on this page; see What We Fund",
-   "cycle": "Not stated",
-   "note": "",
-   "tags": [
-    "community",
-    "education",
-    "foundation"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "Grant Opportunities (Nebraska DHHS)",
-   "sponsor": "Nebraska Department of Health and Human Services",
-   "url": "https://dhhs.ne.gov/Pages/Grant-Opportunities.aspx",
-   "eligibility": "Varies by RFA. Non-RHTP items currently posted: Intergenerational Childcare (nursing homes or assisted living facilities; local governments, tribes, higher education, nonprofits and for-profit facilities eligible); SNAP Employment and Training (entities providing job training for low-income adults); NCDD subawards (local governments, Indian tribes, higher education, nonprofits; individuals and for-profits not eligible); Child Care Grants (child care providers); Rural Health Student Loans (Nebraska residents in health programs).",
-   "geography": "Nebraska statewide",
-   "cycle": "Intergenerational Childcare and SNAP E&T accept applications continuously. NCDD RFAs 7571, 7572, 7573 were due October 26, 2026. All RHTP RFAs on the page are marked CLOSED and under review. Stem Cell Research RFA closed 4/26/2026.",
-   "note": "Single DHHS listing page for all RFAs. Each RFA PDF carries its own eligibility and contact. General grant questions go to dhhs.grants@nebraska.gov. Subscribe to GovDelivery for new postings. The NCDD subawards exclude for-profit organizations.",
-   "tags": [
-    "behavioral_health",
-    "community",
-    "hospital",
-    "public_health",
-    "research",
-    "tribal"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "Division of Behavioral Health",
-   "sponsor": "Nebraska Department of Health and Human Services",
-   "url": "https://dhhs.ne.gov/Pages/behavioral-health.aspx",
-   "eligibility": "Not stated on page. The Division 'provides funding and oversight' for the public behavioral health system and administers it through six behavioral health regions. One current grant link: Opioid Treatment Infrastructure Cash Fund request for applications.",
-   "geography": "Nebraska statewide, administered through six regions",
-   "cycle": "Not stated",
-   "note": "Most Division funding for community providers flows through contracts with the six Regional Behavioral Health Authorities rather than open statewide grants. Providers should contact their Region. The page links an Opioid Treatment Infrastructure Cash Fund RFA; check that document for eligibility and dates.",
-   "tags": [
-    "behavioral_health",
-    "community",
-    "hospital",
-    "public_health"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "Nebraska's 6 Behavioral Health Regions (Regional Administrators list)",
-   "sponsor": "Nebraska DHHS Division of Behavioral Health",
-   "url": "https://dhhs.ne.gov/Behavioral%20Health%20Documents/Nebraska's%206%20Behavioral%20Health%20Regions.pdf",
-   "eligibility": "Not stated on page. Lists the six regions with administrators and websites: Region 1 (Scottsbluff, region1bhs.net), Region 2 (North Platte, r2hs.com), Region 3 (Kearney, region3.net), Region 4 (Norfolk, region4bhs.org), Region 5 (Lincoln, region5systems.net), Region 6 (Omaha, regionsix.com).",
-   "geography": "Nebraska, by region; counties not listed on this document",
-   "cycle": "Not stated",
-   "note": "This DHHS document is a directory, not a funding announcement. Each Region posts its own provider contracting and prevention funding on its own site. County coverage must be confirmed on each Region's website.",
-   "tags": [
-    "behavioral_health",
-    "community",
-    "education",
-    "public_health"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "Affiliated Funds",
-   "sponsor": "Nebraska Community Foundation",
-   "url": "https://www.nebcommfound.org/our-network/affiliated-funds/",
-   "eligibility": "Not stated on page. Affiliated funds are community-led funds 'across the state' that invest in their hometowns. Individual fund pages (for example the O'Neill Community Foundation Fund) link local grant applications decided by a volunteer Fund Advisory Committee for 'local worthy causes and projects.'",
-   "geography": "Nebraska statewide, each fund serving its own town or county",
-   "cycle": "Not stated on the network page; set by each local fund",
-   "note": "NCF itself does not run an open statewide grant program for outside organizations. Grants come from individual affiliated funds; find the local fund through the Give page and read its own guidelines. Grant sizes are typically small and local.",
-   "tags": [
-    "agriculture",
-    "community",
-    "education",
-    "extension",
-    "public_health"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "Library Connection Grants",
-   "sponsor": "Nebraska Community Foundation",
-   "url": "https://www.nebcommfound.org/library/",
-   "eligibility": "'Funding is available exclusively to funds in the NCF Network who wish to partner with a Greater Nebraska library.' Both an affiliated fund representative and a library representative must complete the application.",
-   "geography": "Greater Nebraska (outside the metro areas)",
-   "cycle": "Applications opened September 15, 2026; funds must be spent by September 1, 2027",
-   "note": "Requests $1,000 to $10,000 with a 1:1 cash match from the affiliated fund. $100,000 total. Three-step inquiry process. Only reachable through an NCF affiliated fund partnering with a public library.",
-   "tags": [
-    "community",
-    "education"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "Trailblazer Community Investment Fund",
-   "sponsor": "Nebraska Community Foundation (funded by Tallgrass under a Community Benefits Agreement)",
-   "url": "https://www.nebcommfound.org/trailblazer/",
-   "eligibility": "Early childhood providers (Step Up to Quality participants), nursing homes that accept Medicare and Medicaid, and local food pantries. Must 'be a nonprofit, church, or government entity' located in an eligible county. For-profit nursing homes and assisted living facilities are excluded.",
-   "geography": "26 Nebraska counties along the Trailblazer pipeline: Adams, Banner, Buffalo, Butler, Cass, Clay, Dawson, Fillmore, Frontier, Gage, Gosper, Hall, Hamilton, Johnson, Kearney, Kimball, Lincoln, Merrick, Otoe, Perkins, Phelps, Platte, Polk, Saline, Sarpy, York; plus counties in CO, IA, WY",
-   "cycle": "Annual; no public deadline",
-   "note": "Invitation only. Qualifying organizations 'have already been identified and will be invited.' Grants are $500 to $2,000 per organization, unrestricted. Organizations that qualify but were not invited can email trailblazer@nebcommfound.org.",
-   "tags": [
-    "community"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "Operating Grants, Program Grants, Capital Grants",
-   "sponsor": "The Sherwood Foundation",
-   "url": "https://sherwoodfoundation.org/apply/",
-   "eligibility": "Organizations 'closely aligned with our funding priorities and eligibility requirements' are invited to apply after submitting an Inquiry Form. Specific eligibility requirements are not stated on the page.",
-   "geography": "Nebraska (homepage: making the state 'a more equitable place to live, work, learn, and play')",
-   "cycle": "Operating Grants: applications September 1 to 30. Program and Capital Grants: February 1 to 28. Inquiry Form due at least one month before the target window. Deadlines close at noon CST.",
-   "note": "Invitation only. Four steps: Inquiry Form, staff review, possible conversation, invitation. No LOI; the Inquiry Form is the screen. Organizations with an existing Sherwood grant contact their Program Director instead.",
-   "tags": [
-    "behavioral_health",
-    "community",
-    "education",
-    "public_health"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "Woods Charitable Fund grants (general cycles and Breakthrough Initiative Grants)",
-   "sponsor": "Woods Charitable Fund, Inc.",
-   "url": "https://woodscharitable.org/apply/",
-   "eligibility": "'Only accepts applications from nonprofit organizations serving Lincoln, Nebraska.' Generally 501(c)(3) organizations with a 509(a)(1), (2) or (3) ruling in good standing with the IRS.",
-   "geography": "Primarily Lincoln, Nebraska; other locations considered only 'in the context of their impact on Lincoln'",
-   "cycle": "Two cycles per year. August cycle: LOI August 15, proposal August 31, decision November. February cycle: LOI February 15, proposal February 28, decision May (timetable page).",
-   "note": "Call or email before submitting anything. LOI first; full application by invitation. First-time applicants should request no more than $10,000. Limitations page excludes 'physical health organizations, medical and scientific research,' 'residential care and medical clinics,' 'programs for individual schools,' capital projects and religious programs. The page name is Woods Charitable Fund, not Foundation.",
-   "tags": [
-    "community",
-    "education"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "Community Health Endowment of Lincoln funding (Place Matters priorities and Mental Wellness and Human Connection)",
-   "sponsor": "Community Health Endowment of Lincoln",
-   "url": "https://www.chelincoln.org/whatwedo/funding/what-we-fund.html",
-   "eligibility": "Community organizations 'tax-exempt under Section 501(c)(3)'; 'Government agencies are also eligible for CHE funding.' Must serve Lincoln and the surrounding area.",
-   "geography": "Lincoln, Nebraska and surrounding area (Lancaster County), with priority census tracts from Place Matters 4.0",
-   "cycle": "Not stated on this page; see the Current Funding Cycle page. FAQ: brief eligibility form first, staff respond within five business days, then full application.",
-   "note": "No minimum or maximum grant amount. Indirect capped at 15 percent. Capital and equipment need a dollar-for-dollar match. Mental wellness applications should be non-clinical (mentoring, peer support). For-profits are not listed as eligible.",
-   "tags": [
-    "behavioral_health",
-    "community",
-    "education",
-    "public_health"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "Bring Up Nebraska Community Collaboratives",
-   "sponsor": "Nebraska Children and Families Foundation",
-   "url": "https://bringupnebraska.org/who-we-are/collaboratives/community-collaboratives.html",
-   "eligibility": "Not stated on page. Lists 22 community collaboratives and the counties or Tribal Nations each covers (for example Panhandle Partnership, Heartland Family Partners, North Central Collaborative, Southeast Nebraska Collaborative, Winnebago, Omaha Tribe, Santee Sioux Nation).",
-   "geography": "Nebraska, by collaborative service area; most counties covered",
-   "cycle": "Not stated",
-   "note": "No open grant application is posted. Funding to local partners flows through the collaboratives; an organization would approach its local collaborative directly. The foundation's own page (nebraskachildren.org, Community Prevention Systems) also describes no application process.",
-   "tags": [
-    "behavioral_health",
-    "community",
-    "education",
-    "public_health",
-    "tribal"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "Distance Learning & Telemedicine Grants",
-   "sponsor": "USDA Rural Development, Rural Utilities Service",
-   "url": "https://www.rd.usda.gov/programs-services/telecommunications-programs/distance-learning-telemedicine-grants",
-   "eligibility": "'Most entities that provide education or health care through telecommunications': state and local governmental organizations, federally-recognized Tribes, non-profit organizations, incorporated for-profit businesses, and groups of eligible entities working together.",
-   "geography": "National; rural areas with populations of 20,000 or fewer",
-   "cycle": "Closed. The page states the agency 'is NOT currently accepting applications for this program due to funding constraints.'",
-   "note": "Grants of $50,000 to $750,000 with a minimum 15 percent non-federal match when open. For-profits are eligible. Watch the page for a new window; FY26 NOFO and application guide are posted.",
-   "tags": [
-    "behavioral_health",
-    "education",
-    "hospital",
-    "public_health",
-    "research",
-    "tribal"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "Community Facilities Direct Loan & Grant Program",
-   "sponsor": "USDA Rural Development",
-   "url": "https://www.rd.usda.gov/programs-services/community-facilities/community-facilities-direct-loan-grant-program",
-   "eligibility": "'Public bodies,' 'Community-based non-profit corporations,' and 'Federally Recognized Tribes.'",
-   "geography": "National; rural areas and towns with no more than 20,000 residents, including Tribal lands",
-   "cycle": "Ongoing; applications accepted October 1 through September 30",
-   "note": "Mostly low-interest direct loans. Grants are competitive and cover 15 to 75 percent of eligible costs depending on community size and income. For-profits are not eligible; the purpose excludes 'private, commercial or business undertakings.' Apply through the Nebraska USDA RD state office.",
-   "tags": [
-    "community",
-    "education",
-    "hospital",
-    "public_health",
-    "research",
-    "tribal"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "Farm and Ranch Stress Assistance Network (FRSAN) Program",
-   "sponsor": "USDA National Institute of Food and Agriculture",
-   "url": "https://www.nifa.usda.gov/grants/programs/farm-ranch-stress-assistance-network-frsan",
-   "eligibility": "'Applications may only be submitted by a collaborative state; tribal, local or regionally-based network' or partnership of public and private entities. Eligible collaborators include Indian tribes, state departments of agriculture, State Cooperative Extension Services, and nongovernmental organizations.",
-   "geography": "National, awarded by region; Nebraska is in the North Central region led by University of Illinois (farmstress.org)",
-   "cycle": "No open deadline listed. NIFA says it is extending current regional lead institutions and a new competition depends on a Farm Bill and appropriations. An FY26 NOFO technical assistance resource is linked.",
-   "note": "Nebraska organizations do not apply to NIFA directly; the regional center holds the award. The North Central center's About page (farmstress.org/about-us) confirms Nebraska is one of 12 states but lists no subaward or mini-grant program. Contact the center for partnership opportunities.",
-   "tags": [
-    "agriculture",
-    "behavioral_health",
-    "community",
-    "extension",
-    "tribal"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "Funding Opportunities, Division of Grants Management",
-   "sponsor": "Indian Health Service",
-   "url": "https://www.ihs.gov/dgm/funding/",
-   "eligibility": "Not stated on the listing page; each NOFO sets eligibility. Programs serve federally recognized Tribes, Tribal organizations and Urban Indian organizations.",
-   "geography": "National",
-   "cycle": "One listing open as of the page: National Indian Health Outreach and Education (HHS-2026-IHS-NIHOE-0001), no deadline shown. Most 2026 NOFOs are marked closed. Tribal Management Grant Program page says its next NOFO 'will be posted to the IHS and Grants.gov websites soon.'",
-   "note": "Application packages are downloaded and submitted through Grants.gov, so SAM.gov registration applies. Tribal Management Grant awards range up to $70,000 (feasibility) and up to $300,000 (health management structure, 35 months).",
-   "tags": [
-    "tribal"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "ANA FY2026 Funding Opportunity Forecasts",
-   "sponsor": "Administration for Native Americans, Administration for Children and Families",
-   "url": "https://acf.gov/ana/news/ana-announces-fy2026-funding-opportunity-forecasts",
-   "eligibility": "Not stated on page for most programs. Page says changes do not alter eligibility for Tribal Nations, Alaska Native communities, or Native Hawaiian and Pacific Islander organizations.",
-   "geography": "National",
-   "cycle": "Forecasts only; no post dates or deadlines given. Programs forecast: Economic Advancement Grants for Local Empowerment (EAGLE), AI3 Action Institute, National Center for Native Training and Technical Assistance, Environmental Regulatory Enhancement, Native Languages Preservation and Maintenance, Esther Martinez Immersion.",
-   "note": "Save the Grants.gov forecast listings for notification. Final eligibility and deadlines will be in each NOFO.",
-   "tags": [
-    "tribal"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "Tribal Affairs: Funding Opportunities",
-   "sponsor": "Substance Abuse and Mental Health Services Administration",
-   "url": "https://www.samhsa.gov/tribal-affairs/funding-opportunities",
-   "eligibility": "SAMHSA offers specific grants to 'tribes and tribal organizations.' Programs described: Tribal Opioid Response Grants, Circles of Care, Native Connections.",
-   "geography": "National",
-   "cycle": "Not stated; page last updated 04/17/2024. Applications go through Grants.gov.",
-   "note": "Overview page only. The most recent related NOFO found, Tribal Behavioral Health Substance Use Prevention (SP-26-004, samhsa.gov/grants/grant-announcements/sp-26-004), limited eligibility to federally recognized tribes, tribal organizations, Urban Indian Organizations and consortia, up to $350,000 per year, and closed July 13, 2026. Watch for the next cycle.",
-   "tags": [
-    "tribal"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "Early Childhood Education Grant Program (Public Schools & ESUs)",
-   "sponsor": "Nebraska Department of Education, Office of Early Childhood",
-   "url": "https://www.education.ne.gov/oec/public-schools-esus/",
-   "eligibility": "'A public school or an educational service unit is the fiscal agent.' Funded projects must follow Rule 11.",
-   "geography": "Nebraska statewide",
-   "cycle": "2026-27 application period closed. The 2027-28 application period opens in the Grants Management System at the end of the year.",
-   "note": "Covers up to one-half of a project's operating budget. Applications go through NDE's Grants Management System (education.ne.gov/gms2), which is the principal method for NDE grants and requires district administrator access.",
-   "tags": [
-    "education"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "2026 Nebraska 21st Century Community Learning Centers Grant Competition",
-   "sponsor": "Nebraska Department of Education",
-   "url": "https://www.education.ne.gov/21stcclc/grant-competition/",
-   "eligibility": "Schools where 'at least 40.00% of students must have participated in free or reduced-cost meals in 2024-25.' Expanded Learning Opportunity applicants also need a partner providing a 1:1 match.",
-   "geography": "Nebraska statewide",
-   "cycle": "2026 competition closed March 19, 2026; projects began July 1, 2026. Next competition not yet posted.",
-   "note": "Applications limited to three school buildings and submitted through GMS. $1.6 million was available for new grants in 2026 across a four-year period. Community partners participate through the school applicant. ESUCC (esucc.org) describes no grant program of its own; ESUs are service and purchasing cooperatives, not funders.",
-   "tags": [
-    "community",
-    "education"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "Nebraska Academic Research and Development Grants (Phase I and Phase II)",
-   "sponsor": "Nebraska Department of Economic Development (Business Innovation Act)",
-   "url": "https://opportunity.nebraska.gov/programs/business/nebraska-academic-research-and-development-grant/",
-   "eligibility": "'Any for-profit business that has physical operations facilities in Nebraska will be considered for Academic R&D funding,' working with a Nebraska college, university or faculty member.",
-   "geography": "Nebraska",
-   "cycle": "Rolling until funds are exhausted; current submission window opened 7/6/2026",
-   "note": "Phase I capped at $100,000, Phase II at $400,000. 1:1 match from non-state sources (4:1 for value-added agriculture). The business is the applicant; the academic partner performs the R&D. Apply through AmpliFund. Contact Brad Kulwicki at DED. Nonprofits and public entities are not the applicant.",
-   "tags": [
-    "research"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "Nebraska SBIR/STTR Initiative (Phase 0, Phase I Matching, Phase II Matching)",
-   "sponsor": "Nebraska Department of Economic Development (Business Innovation Act)",
-   "url": "https://opportunity.nebraska.gov/wp-content/uploads/2026/07/NEDED-SBIR-STTR-Program-Guidelines-Updated-July-2026.pdf",
-   "eligibility": "A 'for-profit small business with its principal place of business in Nebraska.' Phase 0 requires a qualified federal Phase I proposal; matching awards require an official federal Phase I or Phase II award notification.",
-   "geography": "Nebraska; at least 51 percent of Phase I or II activities must be performed in Nebraska",
-   "cycle": "Rolling, July 1 through June 30 each fiscal year until funds are exhausted. Phase 0 due 30 days before the federal deadline; matching requests due within 45 days of federal award notice.",
-   "note": "Phase 0 up to $5,000 reimbursement. Phase I match 65 percent up to $150,000. Phase II match 65 percent up to $300,000. Up to $6 million per year. For-profit only; universities participate as STTR research partners of the business.",
-   "tags": [
-    "research"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "NETECH Rural Health Catalyst Fund, Cohort 1",
-   "sponsor": "Invest Nebraska Corporation, administering under a subaward from Nebraska DHHS; CMS Rural Health Transformation Program is the federal funder",
-   "url": "https://nebraskaruralhealthtech.com/apply",
-   "eligibility": "'Open to eligible companies, nonprofits, academic institutions, and government entities' that are U.S.-based and U.S.-owned, founded fewer than 10 years ago, have raised less than $50 million, have a functional prototype at TRL 4 or higher, and are not yet fully commercialized.",
-   "geography": "Solutions must be piloted or deployed at rural or frontier sites in Nebraska; applicants may be based anywhere in the U.S., Nebraska-based companies get preference",
-   "cycle": "Closed. Cohort 1 closed November 9, 2026 at 11:59 PM CST. Awardees must spend funds and complete milestones by September 30, 2027.",
-   "note": "Non-dilutive, milestone-based grants of $250,000 to $1,000,000, paid 20/20/25/35 percent. For-profits are eligible. Executed agreements with Nebraska implementation sites are required before the deployment milestone, not at application. Rural hospitals and clinics fit here as implementation partners rather than lead applicants unless they meet the age and prototype rules.",
-   "tags": [
-    "behavioral_health",
-    "hospital",
-    "research"
-   ],
-   "checked": "2026-11-08"
-  },
-  {
-   "name": "Grants.gov Quick Start Guide for Applicants (Search Grants)",
-   "sponsor": "U.S. Department of Health and Human Services (Grants.gov program management office)",
+   "name": "Grants.gov",
+   "sponsor": "U.S. government",
+   "pays": "The place to search and apply for any federal grant.",
+   "can": "See each grant.",
+   "much": "See each grant",
+   "kind": "list",
    "url": "https://grants.gov/quick-start-guide/applicants",
-   "eligibility": "Set by each federal Notice of Funding Opportunity. 'Your organization must register with SAM.gov.' A Login.gov account is also required.",
-   "geography": "National",
-   "cycle": "Ongoing; each NOFO has its own deadline. Search at https://www.grants.gov/search-grants.",
-   "note": "Applicant Registration page (grants.gov/applicants/applicant-registration) says to allow up to 10 business days for SAM.gov registration to become active, longer if information cannot be verified, and renew SAM.gov every year. Register before you need it.",
    "tags": [
     "agriculture",
     "behavioral_health",
@@ -445,37 +1012,181 @@
     "hospital",
     "public_health",
     "research",
-    "tribal"
+    "tribal",
+    "federal"
    ],
-   "checked": "2026-11-08"
+   "where": "National",
+   "note": "Sign up at SAM.gov first. Allow 10 business days.",
+   "checked": "2026-12-27"
   },
   {
-   "name": "Serving Neighbors Through Congregational Collaborations Initiative",
-   "sponsor": "Lilly Endowment Inc.",
-   "url": "https://lillyendowment.org/serving-neighbors-initiative/",
-   "eligibility": "'Interested charitable organizations are able to submit concept papers.' Requires an EIN and IRS exempt status determination letter. Congregations are described as collaboration partners; the page does not say a congregation may apply on its own.",
-   "geography": "National; no geographic restriction stated",
-   "cycle": "Concept papers due January 19, 2027. Planning grant awards expected March 2027. Stage 2 implementation proposals by invitation.",
-   "note": "Stage 1 planning grants up to $50,000; Stage 2 implementation grants up to $5 million over four years; up to 60 grants anticipated. A Nebraska faith nonprofit working with congregations fits; a single congregation applying alone is not confirmed on the page. Lilly's Thriving Congregations Initiative is 'currently closed to new proposals.'",
+   "name": "Indian Health Service grants",
+   "sponsor": "Indian Health Service",
+   "pays": "Health programs for tribes and tribal and urban Indian organizations.",
+   "can": "See each grant.",
+   "much": "See each grant",
+   "when": "One is listed as open: National Indian Health Outreach and Education. No due date is shown.",
+   "kind": "list",
+   "url": "https://www.ihs.gov/dgm/funding/",
+   "tags": [
+    "tribal"
+   ],
+   "where": "National",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Administration for Native Americans grants",
+   "sponsor": "Administration for Children and Families",
+   "pays": "Native languages, jobs, the environment and more.",
+   "can": "See each grant.",
+   "much": "See each grant",
+   "when": "Six grants are planned. No dates are posted.",
+   "kind": "list",
+   "url": "https://acf.gov/ana/news/ana-announces-fy2026-funding-opportunity-forecasts",
+   "tags": [
+    "tribal"
+   ],
+   "where": "National",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Federal mental health grants for tribes",
+   "sponsor": "Substance Abuse and Mental Health Services Administration",
+   "pays": "Points to federal grants for tribes and tribal organizations.",
+   "can": "Tribes and tribal organizations.",
+   "much": "See each grant",
+   "when": "No dates are posted. The page was last updated in April 2024.",
+   "kind": "list",
+   "url": "https://www.samhsa.gov/tribal-affairs/funding-opportunities",
+   "tags": [
+    "tribal"
+   ],
+   "where": "National",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Community Development Block Grants",
+   "sponsor": "Nebraska Department of Economic Development",
+   "pays": "Public buildings, water and sewer, downtowns and planning.",
+   "can": "Counties and towns, except Lincoln, Omaha, Bellevue and Grand Island.",
+   "much": "It depends on the project",
+   "when": "Most were due September 15, 2026. Tourism and economic development money is open until June 30, 2027.",
+   "kind": "closed",
+   "url": "https://opportunity.nebraska.gov/programs/community/cdbg/",
    "tags": [
     "community"
    ],
-   "checked": "2026-11-08"
+   "where": "Nebraska",
+   "checked": "2026-12-27"
   },
   {
-   "name": "Active Funding Opportunities",
-   "sponsor": "Robert Wood Johnson Foundation",
-   "url": "https://www.rwjf.org/en/grants/active-funding-opportunities.html",
-   "eligibility": "Not stated on page. The Grants page says the Foundation must determine 'your organization type and tax exempt status according to the Internal Revenue Code.'",
-   "geography": "National",
-   "cycle": "No open calls for proposals listed. One upcoming: 'Centering Compassion to Create Community and Government Systems that Promote Wellbeing for All,' launching January 13, 2027.",
-   "note": "Sign up for RWJF funding alerts to catch the January 2027 call. Individual CFP pages set eligibility; the Pioneering Idea Submission page did not show an open unsolicited process when checked.",
+   "name": "CHI Health community grants (CommonSpirit)",
+   "sponsor": "CommonSpirit Health",
+   "pays": "Local projects on the health needs each hospital has named, such as mental health and access to care.",
+   "can": "Nonprofits near CHI Health hospitals in Grand Island, Kearney, Lincoln, Nebraska City, Omaha, Papillion, Plainview and Schuyler.",
+   "much": "$4,750 to $48,000 in Nebraska",
+   "when": "The last round closed September 18, 2026. It opens once a year; last time it was July.",
+   "kind": "closed",
+   "url": "https://www.commonspirit.org/communitygrants",
    "tags": [
     "community",
+    "hospital",
+    "behavioral_health",
     "public_health",
+    "foundation"
+   ],
+   "where": "Near CHI Health hospitals",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Land and Water Conservation Fund",
+   "sponsor": "Nebraska Game and Parks Commission",
+   "pays": "Parks, playgrounds, pools and other outdoor places.",
+   "can": "Cities, villages, counties, tribes and natural resource districts. Not schools.",
+   "much": "$20,000 to $600,000. You must match it.",
+   "when": "The last round closed October 30, 2026.",
+   "kind": "closed",
+   "url": "https://outdoornebraska.gov/about/community-resources/grants/land-and-water-conservation-fund",
+   "tags": [
+    "community",
+    "public_health"
+   ],
+   "where": "Nebraska",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Recreational Trails Program",
+   "sponsor": "Nebraska Game and Parks Commission",
+   "pays": "Building and fixing trails.",
+   "can": "State and local governments.",
+   "much": "Recent grants ran from $17,000 to $250,000",
+   "when": "The last round closed August 21, 2026.",
+   "kind": "closed",
+   "url": "https://outdoornebraska.gov/about/community-resources/grants/recreational-trails-program",
+   "tags": [
+    "community",
+    "public_health"
+   ],
+   "where": "Nebraska",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Distance Learning and Telemedicine Grants",
+   "sponsor": "USDA Rural Development",
+   "pays": "Equipment for telehealth and online classes.",
+   "can": "Governments, tribes, nonprofits and businesses.",
+   "much": "$50,000 to $750,000. You must add 15 percent.",
+   "when": "Closed. USDA says it is not taking applications because of a lack of funding.",
+   "kind": "closed",
+   "url": "https://www.rd.usda.gov/programs-services/telecommunications-programs/distance-learning-telemedicine-grants",
+   "tags": [
+    "behavioral_health",
+    "education",
+    "hospital",
+    "public_health",
+    "research",
+    "tribal",
+    "rural_health"
+   ],
+   "where": "Towns of 20,000 people or fewer",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Farm and Ranch Stress Assistance Network",
+   "sponsor": "USDA National Institute of Food and Agriculture",
+   "pays": "Programs that help farmers and ranchers with stress.",
+   "can": "Regional networks and partnerships.",
+   "much": "Not listed",
+   "when": "No open round. The next one depends on Congress.",
+   "kind": "closed",
+   "url": "https://www.nifa.usda.gov/grants/programs/farm-ranch-stress-assistance-network-frsan",
+   "tags": [
+    "agriculture",
+    "behavioral_health",
+    "community",
+    "extension",
+    "tribal"
+   ],
+   "where": "National, by region",
+   "note": "Nebraska is served by the North Central center at farmstress.org.",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "NETECH Rural Health Catalyst Fund",
+   "sponsor": "Invest Nebraska",
+   "pays": "New technology that helps with chronic disease in rural Nebraska.",
+   "can": "U.S. companies, nonprofits, colleges and governments less than 10 years old.",
+   "much": "$250,000 to $1 million",
+   "when": "The first round closed November 9, 2026. No second round is posted.",
+   "kind": "closed",
+   "url": "https://nebraskaruralhealthtech.com/apply",
+   "tags": [
+    "behavioral_health",
+    "hospital",
     "research"
    ],
-   "checked": "2026-11-08"
+   "where": "Rural Nebraska",
+   "checked": "2026-12-27"
   }
  ]
 }

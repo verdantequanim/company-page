@@ -716,7 +716,7 @@ select{width:100%;max-width:100%;min-width:0}
       </section>
       <section class="cat partner" id="funders">
         <div class="cathead"><h2>Find grant money</h2><div class="n" id="fdN">Funding programs, from their own pages</div></div>
-        <p class="about">This list is for counties, hospitals, schools, tribes and nonprofits. For each program you'll see who can apply and when, if the program says, plus a link to its own page. The ones due soonest come first. We checked every one on December 27, 2026, but dates change, so look at the program's page before you count on one.</p>
+        <p class="about">This list is for counties, hospitals, schools, tribes and nonprofits. For each program you'll see who can apply and when, if the program says, plus a link to its own page. The ones due soonest come first. We checked every one on <span id="fdDate">December 27, 2026</span>, but dates change, so look at the program's page before you count on one.</p>
         <div id="fdBody"></div>
       </section>
       <footer>82 sources in 15 categories. We read the summary of each one and checked it against its PubMed or federal record. The date is next to each source. On December 27, 2026 we checked again that none has been withdrawn. We report what was measured, not why. Questions: <a href="mailto:jluginbill@verdantequanim.com">jluginbill@verdantequanim.com</a> · The data file is <a href="research.json">research.json</a>.</footer>
@@ -805,6 +805,7 @@ function renderFD(){
   const items = fs.map((f,i) => ({ f, i, s: fdState(f, today) }));
   const open = items.filter(x => x.s.g === "open").length;
   n.textContent = `${fs.length} grants and places to look. ${open} have a due date and are open now.`;
+  const dt = document.getElementById("fdDate"); if (dt && FD.updated) dt.textContent = nice(FD.updated);
   if (tab) tab.textContent = `${fs.length} grants and places to look`;
   const row = (k,v) => v ? `<div class="fdrow"><dt>${k}</dt><dd>${v}</dd></div>` : "";
   const card = x => { const f = x.f, s = x.s;

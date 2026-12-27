@@ -308,9 +308,9 @@ a{color:var(--accent)}
           <div class="priocol"><h4>CDC PLACES <span class="muted">11 measures, ranked</span></h4><ol class="plist" id="prioCdc"></ol></div>
           <div class="priocol"><h4>County Health Rankings <span class="muted">34 measures, ranked</span></h4><ol class="plist" id="prioChr"></ol></div>
           <div class="priocol"><h4>HeadWater survey <span class="muted">items, ranked by share flagged</span></h4><ol class="plist" id="prioHw"></ol></div>
-          <div class="priocol"><h4>Where sources agree <span class="muted">top quarter in more than one</span></h4><ol class="plist" id="prioBoth"></ol></div>
+          <div class="priocol"><h4>Where measures line up <span class="muted">top quarter in more than one</span></h4><ol class="plist" id="prioBoth"></ol></div>
         </div>
-        <p class="def small">CDC PLACES values are model based estimates for small areas, so in a small county a rank is a signal, not a measurement. HeadWater lists appear only for counties past the respondent floor and after the governance board approves release. County Health Rankings (University of Wisconsin Population Health Institute, 2025 release) draws on BRFSS, Census and vital statistics; measures where higher is better are ranked so that 1 still means most concern. "Where sources agree" lists topics where this county is in the top quarter of the state in both CDC PLACES and County Health Rankings, and, with partner access, where a HeadWater item in the county's top third matches a public measure in the top quarter.</p>
+        <p class="def small">CDC PLACES values are model based estimates for small areas, so in a small county a rank is a signal, not a measurement. HeadWater lists appear only for counties past the respondent floor and after the governance board approves release. County Health Rankings (University of Wisconsin Population Health Institute, 2025 release) draws on BRFSS, Census and vital statistics; measures where higher is better are ranked so that 1 still means most concern. "Where measures line up" lists topics where this county is in the top quarter of the state on two matching measures. Most of these pairs come from the same CDC phone survey, published by both CDC PLACES and County Health Rankings, so a match is not a second source confirming the first. Food, housing and utility pairs come from different sources that share some Census data. With partner access, the list also shows where a HeadWater item in the county's top third matches a public measure in the top quarter.</p>
       </section>
 
       <section class="panel prio chain" id="chain" aria-live="polite">
@@ -673,6 +673,9 @@ const XWALK = {
 };
 // CDC PLACES <-> County Health Rankings, same topic from two sources
 const PUBPAIR = { SLEEP:"chr_sleep", MHLTH:"chr_mentdistress", DEPRESSION:"chr_mentdays", FOODINSECU:"chr_foodinsec", HOUSINSECU:"chr_sevhouse", SHUTUTILITY:"chr_costburden", CSMOKING:"chr_smoke", LPA:"chr_inactive", LONELINESS:"chr_lonely", EMOTIONSPT:"chr_support" };
+// These three pairs use different sources that share some Census data. Every other pair is the same CDC phone survey (BRFSS), published twice.
+const PARTSHARED = new Set(["FOODINSECU","HOUSINSECU","SHUTUTILITY"]);
+const pairTag = id => PARTSHARED.has(id) ? "two sources, some shared data" : "same survey, two publishers";
 function rankedPublic(id, domainPred){
   const out = [];
   CATALOG.filter(domainPred).forEach(d => d.items.forEach(raw => { const it = itemById[raw.id];
@@ -710,7 +713,7 @@ function showPriorities(id){
   const byId = {}; cdc.concat(chr).forEach(r => byId[r.id] = r);
   const agree = [];
   // public-public agreement
-  Object.entries(PUBPAIR).forEach(([a,b]) => { const ra = byId[a], rb = byId[b]; if (ra && rb && ra.q25 && rb.q25) agree.push({ q: ra.q, rank: Math.min(ra.rank, rb.rank), detail: `CDC PLACES ${ra.rank} of ${ra.n} · County Health Rankings ${rb.rank} of ${rb.n}`, src: 2 }); });
+  Object.entries(PUBPAIR).forEach(([a,b]) => { const ra = byId[a], rb = byId[b]; if (ra && rb && ra.q25 && rb.q25) agree.push({ q: ra.q, rank: Math.min(ra.rank, rb.rank), detail: `CDC PLACES ${ra.rank} of ${ra.n} · County Health Rankings ${rb.rank} of ${rb.n}`, src: 2, tag: pairTag(a) }); });
   const hwEl = document.getElementById("prioHw"), bothEl = document.getElementById("prioBoth");
   const hw = partner ? hwRanked(id) : null;
   if (!partner) hwEl.innerHTML = `<li class="lockrow">HeadWater lists open with partner access, for counties past the respondent floor of ${FLOOR()} and after the governance board approves release.</li>`;
@@ -721,8 +724,8 @@ function showPriorities(id){
     hw.slice(0, cut).forEach(r => (XWALK[r.id]||[]).forEach(pid => { const p = byId[pid]; if (p && p.q25) agree.push({ q: p.q, rank: p.rank, detail: `${p.chr ? "County Health Rankings" : "CDC PLACES"} ${p.rank} of ${p.n} · HeadWater: ${r.pct.toFixed(0)}% ${r.q.toLowerCase()}`, src: 3 }); }));
   }
   agree.sort((a,b) => b.src - a.src || a.rank - b.rank);
-  bothEl.innerHTML = agree.length ? agree.map(p => `<li class="${p.src===3?"both":"high"}"><span class="lab">${p.q}${p.src===3?`<span class="tag">survey + public</span>`:`<span class="tag">two public sources</span>`}<small>${p.detail}</small></span><b>${p.rank}</b></li>`).join("")
-    : `<li class="lockrow">No topic yet where ${names[id]} County is in the top quarter of the state in more than one source.</li>`;
+  bothEl.innerHTML = agree.length ? agree.map(p => `<li class="${p.src===3?"both":"high"}"><span class="lab">${p.q}${p.src===3?`<span class="tag">HeadWater + public</span>`:`<span class="tag">${p.tag}</span>`}<small>${p.detail}</small></span><b>${p.rank}</b></li>`).join("")
+    : `<li class="lockrow">No topic yet where ${names[id]} County is in the top quarter of the state on more than one measure.</li>`;
 }
 // ---------- Research Library ----------
 const ITEMCAT = { MHLTH:"mood", DEPRESSION:"mood", SLEEP:"sleep", FOODINSECU:"food", HOUSINSECU:"money", SHUTUTILITY:"money", EMOTIONSPT:"social", LONELINESS:"social", LACKTRPT:"access", LPA:"physical_activity", CSMOKING:"substance",
@@ -839,7 +842,7 @@ function showChain(id){
       s5 = `<div class="step"><h5>5 · The gap <span class="n">${missing.length} not yet in place</span></h5>${missing.length ? `<div class="inv">${missing.map(w => `<div>${esc(w.intervention)} <span class="n">${esc(w.grade)}</span></div>`).join("")}</div>` : `<p>Every graded intervention for this priority has been reported in place.</p>`}</div>`;
     }
     return `<div class="pstep">
-      <div class="ptitle"><b>${esc(r.q)}</b><span class="rk">${rankTxt}</span>${p.agree ? `<span class="tag">two public sources</span>` : ""}</div>
+      <div class="ptitle"><b>${esc(r.q)}</b><span class="rk">${rankTxt}</span>${p.agree ? `<span class="tag">${pairTag(p.pair[0].id)}</span>` : ""}</div>
       <div class="steps">
         <div class="step"><h5>1 · The problem here</h5><p>${esc(names[id])} County: ${r.fmt(r.v)}, state median ${r.fmt(r.med)} (${r.chr ? "County Health Rankings 2025" : "CDC PLACES 2023"}). Rank ${r.rank} of ${r.n}, where 1 is most concern.</p></div>
         <div class="step"><h5>2 · Why it matters <span class="n">${nres} sources</span></h5><p>${esc(cat ? cat.name : "")}.</p><a href="../research/#${cid}">Research Library shelf ›</a></div>
@@ -849,7 +852,7 @@ function showChain(id){
     </div>`;
   }).join("");
   const nInv = (inv.entries||[]).length;
-  document.getElementById("chainFoot").innerHTML = `Priorities are the topics where ${esc(names[id])} County is in the top quarter of the state, two-source agreement first. ${live ? `HeadWater layer live since ${fmtDate(new Date(live+"T00:00:00"))}.` : "HeadWater layer not yet live for this county."} ${nInv} reported item${nInv===1?"":"s"} in place. Reports are verified before posting; nothing here is a judgment of the county, and the priority call belongs to the county and the data governance board. <a href="../research/#role=grant_writer">Write about this county: open the Research Library as a grant writer ›</a>`;
+  document.getElementById("chainFoot").innerHTML = `Priorities are the topics where ${esc(names[id])} County is in the top quarter of the state, topics that line up on two measures first. ${live ? `HeadWater layer live since ${fmtDate(new Date(live+"T00:00:00"))}.` : "HeadWater layer not yet live for this county."} ${nInv} reported item${nInv===1?"":"s"} in place. Reports are verified before posting; nothing here is a judgment of the county, and the priority call belongs to the county and the data governance board. <a href="../research/#role=grant_writer">Write about this county: open the Research Library as a grant writer ›</a>`;
 }
 let POP = { counties: {} };
 function popLine(id, c){

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="The Research Library behind the HeadWater chronic stress survey and the Nebraska Stress Atlas: 75 verified sources in 15 categories, with citations.">
+<meta name="description" content="The Research Library behind the HeadWater chronic stress survey and the Nebraska Stress Atlas: 82 checked sources in 15 categories, with citations.">
 <title>Research Library · Verdant Equanim</title>
 <style>
 :root{
@@ -125,13 +125,16 @@ select{width:100%;max-width:100%;min-width:0}
 .wrap[data-tab="works"] .layout,.wrap[data-tab="funders"] .layout{grid-template-columns:minmax(0,1fr)}
 .cat{scroll-margin-top:84px}
 .copy[hidden]{display:none}
+.fdg{margin-top:34px}.fdg h3{font-size:21px;margin:0 0 2px}.fdg h3 span{font-weight:400;font-size:15px;opacity:.7;margin-left:4px}
+.fdl{margin:6px 0 4px;display:grid;gap:4px;max-width:78ch}.fdrow{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;font-size:15.5px;line-height:1.45}.fdrow dt{font-weight:600}.fdrow dd{margin:0}
+@media(max-width:560px){.fdrow{grid-template-columns:1fr;gap:0}.fdl{gap:9px}}
 </style>
 <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body class="v-tool">
 <div class="ve-in ve-top"><a class="ve-name" href="../">Verdant Equanim</a><nav class="ve-nav" aria-label="Main"><a href="../#survey">The survey</a><a href="../atlas/">The Atlas</a><a href="../research/" aria-current="page">Research</a><a href="../#about">About us</a></nav></div>
 <img class="ve-photo" src="../assets/cottonwoods.jpg" alt="Cottonwoods in the Nebraska Sandhills">
-<div class="ve-band "><div class="ve-in"><h1>Research Library</h1><p>These are the studies behind the HeadWater survey and the Nebraska Stress Atlas. If you are writing a grant, you can copy a citation with one click. If you want to check our work, every study links to its source.</p><p>75 sources, last updated November 16, 2026</p></div></div>
+<div class="ve-band "><div class="ve-in"><h1>Research Library</h1><p>These are the studies behind the HeadWater survey and the Nebraska Stress Atlas. If you are writing a grant, you can copy a citation with one click. If you want to check our work, every study links to its source.</p><p>82 sources, last updated December 27, 2026</p></div></div>
 <div class="wrap" data-tab="research">
     <section class="panel who" id="who">
     <div class="whohead">
@@ -143,30 +146,30 @@ select{width:100%;max-width:100%;min-width:0}
     <div id="roleExtras" class="roleextras" hidden></div>
   </section>
   <div class="tabs" role="tablist" aria-label="Sections of the library">
-    <button type="button" role="tab" id="tab-research" data-tab="research" aria-selected="true">What drives stress<small>75 studies and sources</small></button>
+    <button type="button" role="tab" id="tab-research" data-tab="research" aria-selected="true">What drives stress<small>82 studies and sources</small></button>
     <button type="button" role="tab" id="tab-works" data-tab="works" aria-selected="false">What works<small>tested programs and treatments</small></button>
-    <button type="button" role="tab" id="tab-funders" data-tab="funders" aria-selected="false">Grant money<small>30 programs</small></button>
+    <button type="button" role="tab" id="tab-funders" data-tab="funders" aria-selected="false">Grant money<small id="fdTab">grants and places to look</small></button>
   </div>
   <div class="layout">
-    <nav class="panel toc" aria-label="Categories"><h2>Categories</h2><ol><li><a href="#chronic_stress">Chronic stress and chronic disease</a><span>6</span></li><li><a href="#money">Money, work and health</a><span>4</span></li><li><a href="#sleep">Sleep</a><span>5</span></li><li><a href="#mood">Mood and anxiety</a><span>6</span></li><li><a href="#social">Social connection and loneliness</a><span>3</span></li><li><a href="#childhood">Childhood adversity</a><span>16</span></li><li><a href="#family_history">Family history: famine, war and displacement</a><span>2</span></li><li><a href="#food">Food security and diet</a><span>6</span></li><li><a href="#physical_activity">Physical activity</a><span>6</span></li><li><a href="#recreation">Recreation and free time</a><span>3</span></li><li><a href="#environment">Environment</a><span>2</span></li><li><a href="#substance">Substance use</a><span>3</span></li><li><a href="#access">Access to help</a><span>2</span></li><li><a href="#differences">Differences by race, sex, income and disability</a><span>4</span></li><li><a href="#methods">Methods and data sources</a><span>7</span></li></ol></nav>
+    <nav class="panel toc" aria-label="Categories"><h2>Categories</h2><ol><li><a href="#chronic_stress">Chronic stress and chronic disease</a><span>7</span></li><li><a href="#money">Money, work and health</a><span>6</span></li><li><a href="#sleep">Sleep</a><span>5</span></li><li><a href="#mood">Mood and anxiety</a><span>7</span></li><li><a href="#social">Social connection and loneliness</a><span>4</span></li><li><a href="#childhood">Childhood adversity</a><span>16</span></li><li><a href="#family_history">Family history: famine, war and displacement</a><span>2</span></li><li><a href="#food">Food security and diet</a><span>6</span></li><li><a href="#physical_activity">Physical activity</a><span>6</span></li><li><a href="#recreation">Recreation and free time</a><span>3</span></li><li><a href="#environment">Environment</a><span>2</span></li><li><a href="#substance">Substance use</a><span>3</span></li><li><a href="#access">Access to help</a><span>3</span></li><li><a href="#differences">Differences by race, sex, income and disability</a><span>5</span></li><li><a href="#methods">Methods and data sources</a><span>7</span></li></ol></nav>
     <div class="main">
       <div class="panel findbox"><label for="q">Search the library</label><input id="q" type="search" placeholder="Try sleep, diabetes, loneliness" autocomplete="off"><div id="qn" class="about" role="status" aria-live="polite"></div></div>
-      <details class="panel std"><summary>The standard for what goes in</summary><ol><li>A finding is included when it has been replicated in at least two independent populations, or comes from a meta-analysis or a cohort of tens of thousands, and has held for at least ten years. Federal surveillance data (BRFSS, Census, vital statistics) is included as the source for a measure itself.</li><li>Primary sources only: the original study or the federal record, never a news story or a vendor summary. Systematic reviews and meta-analyses rank above single studies.</li><li>Every entry carries a DOI or PubMed ID, the sample size, the population, one plain sentence on what it shows, and the date it was last checked. If the one sentence cannot be written from the record, the entry is not included.</li><li>Entries report what was measured. They do not report why. Where the study&#x27;s own authors say an effect is small, the entry says so.</li><li>Two papers are the reason for this standard: Ioannidis (2005) on why most published findings are false, and the 2015 Reproducibility Project, which replicated 36 of 100 psychology findings. Both are in the Methods shelf.</li><li>Some categories have only a few sources. We would rather list two strong ones than ten weak ones.</li></ol><p class="about" style="margin-top:10px">Review: Pending: data governance board review. Once a year, and whenever a source is added or retired.</p></details>
-      <section class="panel cite" id="cite"><h2>Cite HeadWater and the Atlas</h2><div class="c"><b>Survey</b><code>Verdant Equanim, LLC. (2026). HeadWater chronic stress survey, version 2 (Nebraska Under Stress: Community Wellbeing Survey, Wave 2). Lincoln, Nebraska. https://verdantequanim.com</code><button class="copy" type="button" data-cite="Verdant Equanim, LLC. (2026). HeadWater chronic stress survey, version 2 (Nebraska Under Stress: Community Wellbeing Survey, Wave 2). Lincoln, Nebraska. https://verdantequanim.com">Copy</button></div><div class="c"><b>Atlas</b><code>Verdant Equanim, LLC. (2026). Nebraska Stress Atlas: county estimates from CDC PLACES and County Health Rankings with HeadWater survey layers. Lincoln, Nebraska. https://verdantequanim.com/atlas/ (data vintages shown on the page)</code><button class="copy" type="button" data-cite="Verdant Equanim, LLC. (2026). Nebraska Stress Atlas: county estimates from CDC PLACES and County Health Rankings with HeadWater survey layers. Lincoln, Nebraska. https://verdantequanim.com/atlas/ (data vintages shown on the page)">Copy</button></div><div class="c"><b>Reliability</b><code>Reliability of HeadWater version 1 subscales, March 2026 staff test (n = 86): Stability .79 (n = 64), Support .77 (n = 53), Sleep .65 (n = 52). Reported by subscale; rural validation is in progress.</code><button class="copy" type="button" data-cite="Reliability of HeadWater version 1 subscales, March 2026 staff test (n = 86): Stability .79 (n = 64), Support .77 (n = 53), Sleep .65 (n = 52). Reported by subscale; rural validation is in progress.">Copy</button></div></section>
+      <details class="panel std"><summary>The standard for what goes in</summary><ol><li>A finding is included when it has been replicated in at least two independent populations, or comes from a meta-analysis or a cohort of tens of thousands, and has held for at least ten years. Federal surveillance data (BRFSS, Census, vital statistics) is included as the source for a measure itself.</li><li>Primary sources only: the original study or the federal record, never a news story or a vendor summary. Systematic reviews and meta-analyses rank above single studies.</li><li>Every entry carries a DOI or PubMed ID, the sample size, the population, one plain sentence on what it shows, and the date it was last checked. If the one sentence cannot be written from the record, the entry is not included.</li><li>Entries report what was measured. They do not report why. Where the study&#x27;s own authors say an effect is small, the entry says so.</li><li>Two papers are the reason for this standard: Ioannidis (2005) on why most published findings are false, and the 2015 Reproducibility Project, which replicated 36 of 100 psychology findings. Both are in the Methods section.</li><li>Some categories have only a few sources. We would rather list two strong ones than ten weak ones.</li></ol><p class="about" style="margin-top:10px">Review: Pending: data governance board review. Once a year, and whenever a source is added or retired.</p></details>
+      <section class="panel cite" id="cite"><h2>Cite HeadWater and the Atlas</h2><div class="c"><b>Survey</b><code>Verdant Equanim, LLC. (2026). HeadWater chronic stress survey, version 2 (Nebraska Under Stress: Community Wellbeing Survey, Wave 2). Lincoln, Nebraska. https://verdantequanim.com</code><button class="copy" type="button" data-cite="Verdant Equanim, LLC. (2026). HeadWater chronic stress survey, version 2 (Nebraska Under Stress: Community Wellbeing Survey, Wave 2). Lincoln, Nebraska. https://verdantequanim.com">Copy</button></div><div class="c"><b>Atlas</b><code>Verdant Equanim, LLC. (2026). Nebraska Stress Atlas: county estimates from CDC PLACES and County Health Rankings with HeadWater survey layers. Lincoln, Nebraska. https://verdantequanim.com/atlas/ (data vintages shown on the page)</code><button class="copy" type="button" data-cite="Verdant Equanim, LLC. (2026). Nebraska Stress Atlas: county estimates from CDC PLACES and County Health Rankings with HeadWater survey layers. Lincoln, Nebraska. https://verdantequanim.com/atlas/ (data vintages shown on the page)">Copy</button></div><div class="c"><b>Reliability</b><code>Reliability of HeadWater version 1 subscales, March 2026 staff test (n = 86): Stability .79 (n = 64), Support .77 (n = 53), Sleep .65 (n = 52). Reported by subscale; rural testing is in progress.</code><button class="copy" type="button" data-cite="Reliability of HeadWater version 1 subscales, March 2026 staff test (n = 86): Stability .79 (n = 64), Support .77 (n = 53), Sleep .65 (n = 52). Reported by subscale; rural testing is in progress.">Copy</button></div></section>
       <section class="cat" id="chronic_stress">
-  <div class="cathead"><h2>Chronic stress and chronic disease </h2><div class="n">6 sources · Whole instrument; HeadWater scales</div></div>
+  <div class="cathead"><h2>Chronic stress and chronic disease </h2><div class="n">7 sources · The whole survey</div></div>
   <p class="about">How long-running stress affects the body, and what large studies found about heart disease and early death. Stress in adulthood is a modest risk by itself, far smaller than smoking, and it matters most as a trigger in people who already have disease. Stress in childhood, and the social and economic conditions behind stress, carry more weight. That is why HeadWater asks about early life, money, sleep and the people around you rather than only &#x27;are you stressed&#x27;.</p>
   <div class="grid"><div class="entry">
   <div class="src">Rockefeller University (McEwen)</div>
   <div class="ttl">Protective and damaging effects of stress mediators</div>
   <div class="meta">Review, New England Journal of Medicine · 1998 · Review · General</div>
-  <p class="find">Sets out allostatic load: the stress hormones that protect the body in the short run damage it when activation is sustained.</p>
+  <p class="find">The stress hormones that protect the body in the short run damage it when stress goes on for a long time. Scientists call that wear and tear allostatic load.</p>
   <div class="links"><a href="https://doi.org/10.1056/NEJM199801153380307" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/9428819/" target="_blank" rel="noopener">PubMed</a> <button class="copy" type="button" data-cite="McEwen BS (1998). Protective and damaging effects of stress mediators. The New England journal of medicine. https://doi.org/10.1056/NEJM199801153380307">Copy citation</button><span class="meta">checked November 6, 2026</span></div>
 </div><div class="entry">
   <div class="src">University of Montreal and Rockefeller University (Juster, McEwen, Lupien)</div>
   <div class="ttl">Allostatic load biomarkers of chronic stress and impact on health and cognition</div>
   <div class="meta">Review · 2010 · Review of allostatic load studies · General</div>
-  <p class="find">Indexes combining neuroendocrine, immune, metabolic and cardiovascular markers predict illness and death beyond what standard clinical measures predict.</p>
+  <p class="find">Scores that combine several signs of wear on the body, such as stress hormones, blood sugar, inflammation and blood pressure, predict illness and death better than standard medical tests alone.</p>
   <div class="links"><a href="https://doi.org/10.1016/j.neubiorev.2009.10.002" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/19822172/" target="_blank" rel="noopener">PubMed</a> <button class="copy" type="button" data-cite="Juster RP et al. (2010). Allostatic load biomarkers of chronic stress and impact on health and cognition. Neuroscience and biobehavioral reviews. https://doi.org/10.1016/j.neubiorev.2009.10.002">Copy citation</button><span class="meta">checked November 6, 2026</span></div>
 </div><div class="entry">
   <div class="src">Carnegie Mellon University (Cohen)</div>
@@ -178,7 +181,7 @@ select{width:100%;max-width:100%;min-width:0}
   <div class="src">University College London (Steptoe, Kivimäki)</div>
   <div class="ttl">Stress and cardiovascular disease</div>
   <div class="meta">Review, Nature Reviews Cardiology · 2012 · Review of cohort evidence · Adults</div>
-  <p class="find">Chronic stress predicts first coronary events; work stress, social isolation and loneliness each raise the risk; acute stress triggers events in people with advanced atherosclerosis.</p>
+  <p class="find">Long-term stress predicts a first heart attack or other heart event. Stress at work, being isolated and being lonely each raise the risk. In people whose arteries are already badly clogged, a sudden shock can set one off.</p>
   <div class="links"><a href="https://doi.org/10.1038/nrcardio.2012.45" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/22473079/" target="_blank" rel="noopener">PubMed</a> <button class="copy" type="button" data-cite="Steptoe A and Kivimäki M (2012). Stress and cardiovascular disease. Nature reviews. Cardiology. https://doi.org/10.1038/nrcardio.2012.45">Copy citation</button><span class="meta">checked November 6, 2026</span></div>
 </div><div class="entry">
   <div class="src">University College London (Kivimäki, Steptoe)</div>
@@ -192,10 +195,16 @@ select{width:100%;max-width:100%;min-width:0}
   <div class="meta">Individual participant meta-analysis of 10 cohorts, BMJ · 2012 · 68,222 adults followed an average of 8.2 years; 8,365 deaths · Adults 35 and older in England, free of heart disease and cancer at the start</div>
   <p class="find">The more psychological distress people reported, the higher their risk of death, in a step-by-step pattern. Risk was raised even at low levels of distress: 20 percent higher for the mildest group and 94 percent higher for the most distressed.</p>
   <div class="links"><a href="https://doi.org/10.1136/bmj.e4933" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/22849956/" target="_blank" rel="noopener">PubMed</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3409083/" target="_blank" rel="noopener">Free full text</a> <button class="copy" type="button" data-cite="Russ TC et al. (2012). Association between psychological distress and mortality: individual participant pooled analysis of 10 prospective cohort studies. BMJ. https://doi.org/10.1136/bmj.e4933">Copy citation</button><span class="meta">checked November 16, 2026</span></div>
+</div><div class="entry">
+  <div class="src">Columbia University (Richardson, Edmondson and colleagues)</div>
+  <div class="ttl">Meta-analysis of perceived stress and its association with incident coronary heart disease</div>
+  <div class="meta">Meta-analysis, American Journal of Cardiology · 2012 · 6 studies, 118,696 people · Adults followed for at least six months</div>
+  <p class="find">People who said they felt a lot of stress had a 27 percent higher risk of developing heart disease than people who said they felt little. The authors call this a moderate increase.</p>
+  <div class="links"><a href="https://doi.org/10.1016/j.amjcard.2012.08.004" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/22975465/" target="_blank" rel="noopener">PubMed</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3511594/" target="_blank" rel="noopener">Free full text</a> <button class="copy" type="button" data-cite="Richardson S et al. (2012). Meta-analysis of perceived stress and its association with incident coronary heart disease. The American journal of cardiology. https://doi.org/10.1016/j.amjcard.2012.08.004">Copy citation</button><span class="meta">checked December 27, 2026</span></div>
 </div></div>
 </section><section class="cat" id="money">
-  <div class="cathead"><h2>Money, work and health </h2><div class="n">4 sources · Money &amp; Work section</div></div>
-  <p class="about">Income, job security and job strain and their measured relationship to length and quality of life. The gradient runs through the whole income range, not only at the poverty line.</p>
+  <div class="cathead"><h2>Money, work and health </h2><div class="n">6 sources · Money &amp; Work section</div></div>
+  <p class="about">How income, debt, job security and strain at work go with health and length of life. The pattern runs through every income level, not only at the poverty line.</p>
   <div class="grid"><div class="entry">
   <div class="src">Stanford, MIT and Harvard (Chetty, Cutler and colleagues) with the US Treasury</div>
   <div class="ttl">The Association Between Income and Life Expectancy in the United States, 2001-2014</div>
@@ -206,20 +215,32 @@ select{width:100%;max-width:100%;min-width:0}
   <div class="src">University College London (Marmot)</div>
   <div class="ttl">Health inequalities among British civil servants: the Whitehall II study</div>
   <div class="meta">Cohort, Lancet · 1991 · 10,314 British civil servants aged 35 to 55 · Employed adults</div>
-  <p class="find">Twenty years after the first Whitehall study, lower employment grade still meant more angina, more ECG evidence of ischemia, more chronic bronchitis, worse self-rated health, more smoking, less exercise, less job control and less social support. The gradient ran through every grade, not only the bottom.</p>
+  <p class="find">Twenty years after the first study, people in lower-ranked jobs still had more heart disease symptoms, worse health, more smoking, less exercise, less control at work and less support. It ran step by step through every job level, not only the bottom.</p>
   <div class="links"><a href="https://doi.org/10.1016/0140-6736(91)93068-k" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/1674771/" target="_blank" rel="noopener">PubMed</a> <button class="copy" type="button" data-cite="Marmot MG et al. (1991). Health inequalities among British civil servants: the Whitehall II study. Lancet (London, England). https://doi.org/10.1016/0140-6736(91)93068-k">Copy citation</button><span class="meta">checked November 6, 2026</span></div>
 </div><div class="entry">
   <div class="src">University of California San Francisco and colleagues (Adler)</div>
   <div class="ttl">Socioeconomic status and health. The challenge of the gradient</div>
   <div class="meta">Review, American Psychologist · 1994 · Review · General</div>
   <p class="find">Socioeconomic status is associated with health at every level, not only below the poverty line, which means the mechanisms have to work across the whole range.</p>
-  <div class="links"><a href="https://doi.org/10.1037//0003-066x.49.1.15" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/8122813/" target="_blank" rel="noopener">PubMed</a> <button class="copy" type="button" data-cite="Adler NE et al. (1994). Socioeconomic status and health. The challenge of the gradient. The American psychologist. https://doi.org/10.1037//0003-066x.49.1.15">Copy citation</button><span class="meta">checked November 6, 2026</span></div>
+  <div class="links"><a href="https://doi.org/10.1037/0003-066X.49.1.15" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/8122813/" target="_blank" rel="noopener">PubMed</a> <button class="copy" type="button" data-cite="Adler NE et al. (1994). Socioeconomic status and health. The challenge of the gradient. The American psychologist. https://doi.org/10.1037/0003-066X.49.1.15">Copy citation</button><span class="meta">checked November 6, 2026</span></div>
 </div><div class="entry">
   <div class="src">IPD-Work Consortium, University College London (Kivimäki)</div>
   <div class="ttl">Job strain as a risk factor for coronary heart disease: a collaborative meta-analysis of individual participant data</div>
   <div class="meta">Individual participant meta-analysis, Lancet · 2012 · 197,473 employees in 13 European cohorts; 2,358 coronary events · Working adults without heart disease at baseline</div>
-  <p class="find">Job strain raised the risk of a first coronary event by 23 percent after adjustment, with a population attributable risk of 3.4 percent. The authors state the effect is much smaller than standard risk factors such as smoking.</p>
+  <p class="find">Workers with high demands and little control had a 23 percent higher risk of a first heart attack or other heart event. The authors say this is much smaller than the risk from things like smoking.</p>
   <div class="links"><a href="https://doi.org/10.1016/S0140-6736(12)60994-5" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/22981903/" target="_blank" rel="noopener">PubMed</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3486012/" target="_blank" rel="noopener">Free full text</a> <button class="copy" type="button" data-cite="Kivimäki M et al. (2012). Job strain as a risk factor for coronary heart disease: a collaborative meta-analysis of individual participant data. Lancet (London, England). https://doi.org/10.1016/S0140-6736(12)60994-5">Copy citation</button><span class="meta">checked November 6, 2026</span></div>
+</div><div class="entry">
+  <div class="src">University of Southampton (Richardson, Elliott, Roberts)</div>
+  <div class="ttl">The relationship between personal unsecured debt and mental and physical health: a systematic review and meta-analysis</div>
+  <div class="meta">Systematic review and meta-analysis, Clinical Psychology Review · 2013 · 65 papers · Adults, including students, older adults and people in debt programs</div>
+  <p class="find">People with unsecured debt, such as credit card debt, had about three times the odds of a mental disorder and nearly three times the odds of depression. Most studies found that worse debt went with worse health. The authors say it is hard to prove that debt is the cause.</p>
+  <div class="links"><a href="https://doi.org/10.1016/j.cpr.2013.08.009" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/24121465/" target="_blank" rel="noopener">PubMed</a> <button class="copy" type="button" data-cite="Richardson T et al. (2013). The relationship between personal unsecured debt and mental and physical health: a systematic review and meta-analysis. Clinical psychology review. https://doi.org/10.1016/j.cpr.2013.08.009">Copy citation</button><span class="meta">checked December 27, 2026</span></div>
+</div><div class="entry">
+  <div class="src">University of Melbourne (Milner, Spittal, Pirkis, LaMontagne)</div>
+  <div class="ttl">Suicide by occupation: systematic review and meta-analysis</div>
+  <div class="meta">Systematic review and meta-analysis, British Journal of Psychiatry · 2013 · 34 studies · Working-age adults</div>
+  <p class="find">Suicide rates were higher in some kinds of work than in the working-age population as a whole: 64 percent higher for farm and other agricultural workers, and 84 percent higher for laborers and cleaners. If you are thinking about suicide, call or text 988 any time.</p>
+  <div class="links"><a href="https://doi.org/10.1192/bjp.bp.113.128405" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/24297788/" target="_blank" rel="noopener">PubMed</a> <button class="copy" type="button" data-cite="Milner A et al. (2013). Suicide by occupation: systematic review and meta-analysis. The British journal of psychiatry. https://doi.org/10.1192/bjp.bp.113.128405">Copy citation</button><span class="meta">checked December 27, 2026</span></div>
 </div></div>
 </section><section class="cat" id="sleep">
   <div class="cathead"><h2>Sleep </h2><div class="n">5 sources · Stress &amp; Sleep section; CDC PLACES short sleep; County Health Rankings insufficient sleep</div></div>
@@ -256,8 +277,8 @@ select{width:100%;max-width:100%;min-width:0}
   <div class="links"><a href="https://doi.org/10.1016/j.smrv.2008.04.006" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/18952469/" target="_blank" rel="noopener">PubMed</a> <button class="copy" type="button" data-cite="van Straten A, Cuijpers P. (2009). Self-help therapy for insomnia: a meta-analysis. Sleep Medicine Reviews. https://doi.org/10.1016/j.smrv.2008.04.006">Copy citation</button><span class="meta">checked November 16, 2026</span></div>
 </div></div>
 </section><section class="cat" id="mood">
-  <div class="cathead"><h2>Mood and anxiety </h2><div class="n">6 sources · Feelings section; CDC PLACES frequent mental distress and depression</div></div>
-  <p class="about">Where HeadWater&#x27;s mood items come from and how well two-item screens perform. These sources are mostly about the questions, not the illness. It also holds the meta-analyses on mindfulness programs for stress, anxiety and depression.</p>
+  <div class="cathead"><h2>Mood and anxiety </h2><div class="n">7 sources · Feelings section; CDC PLACES frequent mental distress and depression</div></div>
+  <p class="about">Where the survey's mood questions come from, and how well short two-question checks work. It also has studies on depression and diabetes, and on mindfulness programs for stress, anxiety and depression.</p>
   <div class="grid"><div class="entry">
   <div class="src">Indiana University and Columbia University (Kroenke, Spitzer, Williams)</div>
   <div class="ttl">The Patient Health Questionnaire-2: validity of a two-item depression screener</div>
@@ -294,10 +315,16 @@ select{width:100%;max-width:100%;min-width:0}
   <div class="meta">Meta-analysis of randomized trials, Clinical Psychology Review · 2016 · 15 randomized trials · People taking online mindfulness programs</div>
   <p class="find">Online mindfulness programs had a moderate effect on stress and small effects on depression, anxiety and well-being. Programs with a guide did better on stress than programs without one.</p>
   <div class="links"><a href="https://doi.org/10.1016/j.cpr.2016.03.009" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/27111302/" target="_blank" rel="noopener">PubMed</a> <button class="copy" type="button" data-cite="Spijkerman MP, Pots WT, Bohlmeijer ET. (2016). Effectiveness of online mindfulness-based interventions in improving mental health: A review and meta-analysis of randomised controlled trials. Clinical Psychology Review. https://doi.org/10.1016/j.cpr.2016.03.009">Copy citation</button><span class="meta">checked November 16, 2026</span></div>
+</div><div class="entry">
+  <div class="src">University of Michigan and Johns Hopkins University (Mezuk, Eaton, Golden and colleagues)</div>
+  <div class="ttl">Depression and type 2 diabetes over the lifespan: a meta-analysis</div>
+  <div class="meta">Meta-analysis, Diabetes Care · 2008 · 13 studies of depression leading to diabetes (6,916 new cases); 7 studies of diabetes leading to depression (6,414 new cases) · People followed over time</div>
+  <p class="find">People with depression had a 60 percent higher risk of developing type 2 diabetes. It also ran the other way, but the link was weaker: people with type 2 diabetes had a 15 percent higher risk of developing depression.</p>
+  <div class="links"><a href="https://doi.org/10.2337/dc08-0985" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/19033418/" target="_blank" rel="noopener">PubMed</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2584200/" target="_blank" rel="noopener">Free full text</a> <button class="copy" type="button" data-cite="Mezuk B et al. (2008). Depression and type 2 diabetes over the lifespan: a meta-analysis. Diabetes care. https://doi.org/10.2337/dc08-0985">Copy citation</button><span class="meta">checked December 27, 2026</span></div>
 </div></div>
 </section><section class="cat" id="social">
-  <div class="cathead"><h2>Social connection and loneliness </h2><div class="n">3 sources · People Around You section; CDC PLACES social and emotional support, loneliness</div></div>
-  <p class="about">Two meta-analyses from the same group a decade apart, covering more than 300,000 people, put the effect of social connection on survival in the same range as established medical risk factors.</p>
+  <div class="cathead"><h2>Social connection and loneliness </h2><div class="n">4 sources · People Around You section; CDC PLACES social and emotional support, loneliness</div></div>
+  <p class="about">Being connected to other people goes with living longer, about as strongly as some well-known medical risks. The last study here is about people caring for an older family member.</p>
   <div class="grid"><div class="entry">
   <div class="src">Brigham Young University (Holt-Lunstad, Smith, Layton)</div>
   <div class="ttl">Social relationships and mortality risk: a meta-analytic review</div>
@@ -316,10 +343,16 @@ select{width:100%;max-width:100%;min-width:0}
   <div class="meta">Meta-analysis, Psychosomatic Medicine · 2016 · 10 prospective studies, 136,265 people · Adults</div>
   <p class="find">A higher sense of purpose in life was associated with 17 percent lower all-cause mortality and 17 percent fewer cardiovascular events, consistent across countries, questionnaires and age. Source for HeadWater&#x27;s meaning item.</p>
   <div class="links"><a href="https://doi.org/10.1097/PSY.0000000000000274" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/26630073/" target="_blank" rel="noopener">PubMed</a> <button class="copy" type="button" data-cite="Cohen R et al. (2016). Purpose in Life and Its Relationship to All-Cause Mortality and Cardiovascular Events: A Meta-Analysis. Psychosomatic medicine. https://doi.org/10.1097/PSY.0000000000000274">Copy citation</button><span class="meta">checked November 6, 2026</span></div>
+</div><div class="entry">
+  <div class="src">Friedrich Schiller University (Pinquart, Sörensen)</div>
+  <div class="ttl">Differences between caregivers and noncaregivers in psychological health and physical health: a meta-analysis</div>
+  <div class="meta">Meta-analysis, Psychology and Aging · 2003 · 84 articles · People caring for a frail older adult, compared with people who are not</div>
+  <p class="find">People caring for a frail older adult had more depression and more stress than people who were not caregivers. The difference in physical health was real but small. The gaps were larger for people caring for someone with dementia.</p>
+  <div class="links"><a href="https://doi.org/10.1037/0882-7974.18.2.250" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/12825775/" target="_blank" rel="noopener">PubMed</a> <button class="copy" type="button" data-cite="Pinquart M and Sörensen S (2003). Differences between caregivers and noncaregivers in psychological health and physical health: a meta-analysis. Psychology and aging. https://doi.org/10.1037/0882-7974.18.2.250">Copy citation</button><span class="meta">checked December 27, 2026</span></div>
 </div></div>
 </section><section class="cat" id="childhood">
   <div class="cathead"><h2>Childhood adversity </h2><div class="n">16 sources · Early Life section</div></div>
-  <p class="about">The ACE count as a whole, then each experience HeadWater asks about, one shelf per item: emotional and physical abuse and neglect, sexual abuse, seeing violence at home, drug or alcohol use in the home, mental illness or a suicide attempt in the household, parents separated or divorced, and a household member in jail or prison. Meta-analyses and national register cohorts only. Where an effect is small, the entry says so; the divorce and incarceration effects are real and small, the abuse and suicide effects are large.</p>
+  <p class="about">First, studies that count hard experiences in childhood together. Then studies on each one the survey asks about: abuse and neglect, sexual abuse, seeing violence at home, drinking or drugs in the home, mental illness or a suicide attempt in the home, parents splitting up, and a family member in jail or prison. Where an effect is small, we say so. The effects of divorce and of a parent in prison are real but small. The effects of abuse are large.</p>
   <div class="grid"><h3 class="topic">The ACE count as a whole</h3><div class="entry">
   <div class="src">Kaiser Permanente and the Centers for Disease Control and Prevention (Felitti, Anda)</div>
   <div class="ttl">Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults. The Adverse Childhood Experiences (ACE) Study</div>
@@ -409,7 +442,7 @@ select{width:100%;max-width:100%;min-width:0}
   <div class="ttl">Children of divorce in the 1990s: an update of the Amato and Keith (1991) meta-analysis</div>
   <div class="meta">Meta-analysis update, Journal of Family Psychology · 2001 · 67 studies from the 1990s · Children of divorced versus continuously married parents</div>
   <p class="find">The same gaps in achievement, conduct, adjustment, self-concept and social relations held a decade later. The gap narrowed in the 1980s and widened again in the 1990s. Small effects, consistent across forty years of studies.</p>
-  <div class="links"><a href="https://doi.org/10.1037//0893-3200.15.3.355" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/11584788/" target="_blank" rel="noopener">PubMed</a> <button class="copy" type="button" data-cite="Amato PR (2001). Children of divorce in the 1990s: an update of the Amato and Keith (1991) meta-analysis. Journal of family psychology. https://doi.org/10.1037//0893-3200.15.3.355">Copy citation</button><span class="meta">checked November 6, 2026</span></div>
+  <div class="links"><a href="https://doi.org/10.1037/0893-3200.15.3.355" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/11584788/" target="_blank" rel="noopener">PubMed</a> <button class="copy" type="button" data-cite="Amato PR (2001). Children of divorce in the 1990s: an update of the Amato and Keith (1991) meta-analysis. Journal of family psychology. https://doi.org/10.1037/0893-3200.15.3.355">Copy citation</button><span class="meta">checked November 6, 2026</span></div>
 </div><h3 class="topic">Household member in jail or prison</h3><div class="entry">
   <div class="src">University of Cambridge (Murray, Farrington)</div>
   <div class="ttl">Children&#x27;s antisocial behavior, mental health, drug use, and educational performance after parental incarceration: a systematic review and meta-analysis</div>
@@ -430,7 +463,7 @@ select{width:100%;max-width:100%;min-width:0}
   <div class="src">Columbia University and Emory University (Lumey, Stein, Susser)</div>
   <div class="ttl">Prenatal famine and adult health</div>
   <div class="meta">Review, Annual Review of Public Health · 2011 · Review of famine cohorts · Adults exposed to famine before birth</div>
-  <p class="find">Across famine studies, prenatal famine is consistently tied to adult body size, diabetes and schizophrenia. For other outcomes the findings are less robust, and the epigenetic mechanism remains a hypothesis. This is why the shelf is labeled evidence developing.</p>
+  <p class="find">Across famine studies, prenatal famine is consistently tied to adult body size, diabetes and schizophrenia. For other outcomes the findings are less robust, and the epigenetic mechanism remains a hypothesis. This is why we label this section &quot;evidence developing.&quot;</p>
   <div class="links"><a href="https://doi.org/10.1146/annurev-publhealth-031210-101230" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/21219171/" target="_blank" rel="noopener">PubMed</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3857581/" target="_blank" rel="noopener">Free full text</a> <button class="copy" type="button" data-cite="Lumey LH et al. (2011). Prenatal famine and adult health. Annual review of public health. https://doi.org/10.1146/annurev-publhealth-031210-101230">Copy citation</button><span class="meta">checked November 6, 2026</span></div>
 </div></div>
 </section><section class="cat" id="food">
@@ -507,11 +540,11 @@ select{width:100%;max-width:100%;min-width:0}
   <p class="find">People in outdoor walking groups saw lower blood pressure, resting heart rate, body fat and depression scores, and better fitness. No notable harms were reported. The studies compared people before and after joining, so other causes cannot be ruled out.</p>
   <div class="links"><a href="https://doi.org/10.1136/bjsports-2014-094157" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/25601182/" target="_blank" rel="noopener">PubMed</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4453623/" target="_blank" rel="noopener">Free full text</a> <button class="copy" type="button" data-cite="Hanson S, Jones A. (2015). Is there evidence that walking groups have health benefits? A systematic review and meta-analysis. British Journal of Sports Medicine. https://doi.org/10.1136/bjsports-2014-094157">Copy citation</button><span class="meta">checked November 16, 2026</span></div>
 </div><div class="entry">
-  <div class="src">Cochrane review (Cooney and colleagues)</div>
+  <div class="src">University of Lancashire and University of Edinburgh (Clegg, Mead and colleagues)</div>
   <div class="ttl">Exercise for depression</div>
-  <div class="meta">Cochrane systematic review and meta-analysis · 2013 · 39 trials, 2,326 people · Adults with depression</div>
-  <p class="find">Exercise reduced symptoms of depression moderately more than no treatment. When only the six best-run trials were counted, the effect was small and not statistically significant. In a few small trials exercise did about as well as talk therapy or medication.</p>
-  <div class="links"><a href="https://doi.org/10.1002/14651858.CD004366.pub6" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/24026850/" target="_blank" rel="noopener">PubMed</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9721454/" target="_blank" rel="noopener">Free full text</a> <button class="copy" type="button" data-cite="Cooney GM et al. (2013). Exercise for depression. Cochrane Database of Systematic Reviews. https://doi.org/10.1002/14651858.CD004366.pub6">Copy citation</button><span class="meta">checked November 16, 2026</span></div>
+  <div class="meta">Cochrane systematic review and meta-analysis · 2026 · 73 trials, at least 4,985 people · Adults with depression</div>
+  <p class="find">Exercise may ease symptoms of depression moderately more than no treatment. When only the seven best-run trials were counted, the effect was smaller but still there. Exercise did about as well as talk therapy, and about as well as medicine in a few small trials. This is the 2026 update of a review from 2013, and adding 35 trials barely changed the answer.</p>
+  <div class="links"><a href="https://doi.org/10.1002/14651858.CD004366.pub7" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/41500513/" target="_blank" rel="noopener">PubMed</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12779368/" target="_blank" rel="noopener">Free full text</a> <button class="copy" type="button" data-cite="Clegg AJ et al. (2026). Exercise for depression. Cochrane Database of Systematic Reviews. https://doi.org/10.1002/14651858.CD004366.pub7">Copy citation</button><span class="meta">checked December 27, 2026</span></div>
 </div></div>
 </section><section class="cat" id="recreation">
   <div class="cathead"><h2>Recreation and free time </h2><div class="n">3 sources · Free time, leisure and time outdoors</div></div>
@@ -574,8 +607,8 @@ select{width:100%;max-width:100%;min-width:0}
   <div class="links"><a href="https://doi.org/10.1001/archinte.158.16.1789" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/9738608/" target="_blank" rel="noopener">PubMed</a> <button class="copy" type="button" data-cite="Bush K et al. (1998). The AUDIT alcohol consumption questions (AUDIT-C): an effective brief screening test for problem drinking. Archives of internal medicine. https://doi.org/10.1001/archinte.158.16.1789">Copy citation</button><span class="meta">checked November 6, 2026</span></div>
 </div></div>
 </section><section class="cat" id="access">
-  <div class="cathead"><h2>Access to help </h2><div class="n">2 sources · Community Needs section; County Health Rankings provider rates and uninsured</div></div>
-  <p class="about">How much mental health need goes untreated, and the standard model of what determines whether people get care.</p>
+  <div class="cathead"><h2>Access to help </h2><div class="n">3 sources · Community Needs section; County Health Rankings provider rates and uninsured</div></div>
+  <p class="about">How many people with a mental health need go without treatment, what decides whether people get care, and what distance does.</p>
   <div class="grid"><div class="entry">
   <div class="src">Harvard Medical School (Kessler)</div>
   <div class="ttl">Prevalence and treatment of mental disorders, 1990 to 2003</div>
@@ -588,9 +621,15 @@ select{width:100%;max-width:100%;min-width:0}
   <div class="meta">Model review, Journal of Health and Social Behavior · 1995 · Conceptual model · General</div>
   <p class="find">The Behavioral Model of Health Services Use: whether people get care depends on predisposing factors, enabling resources and need. The standard frame for HeadWater&#x27;s community needs and confidence items.</p>
   <div class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/7738325/" target="_blank" rel="noopener">PubMed</a> <button class="copy" type="button" data-cite="Andersen RM (1995). Revisiting the behavioral model and access to medical care: does it matter? Journal of health and social behavior. PMID 7738325.">Copy citation</button><span class="meta">checked November 6, 2026</span></div>
+</div><div class="entry">
+  <div class="src">University of Leeds (Kelly, Hulme, Farragher, Clarke)</div>
+  <div class="ttl">Are differences in travel time or distance to healthcare for adults in global north countries associated with an impact on health outcomes? A systematic review</div>
+  <div class="meta">Systematic review, BMJ Open · 2016 · 108 studies · Adults in higher-income countries; emergency travel and maternity care left out</div>
+  <p class="find">In 77 percent of the studies, people who lived farther from care had worse health results, such as lower survival or more missed follow-up visits. In 19 studies distance made no difference, and in 6 people farther away did better. The authors say a link cannot be ruled out.</p>
+  <div class="links"><a href="https://doi.org/10.1136/bmjopen-2016-013059" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/27884848/" target="_blank" rel="noopener">PubMed</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5178808/" target="_blank" rel="noopener">Free full text</a> <button class="copy" type="button" data-cite="Kelly C et al. (2016). Are differences in travel time or distance to healthcare for adults in global north countries associated with an impact on health outcomes? A systematic review. BMJ open. https://doi.org/10.1136/bmjopen-2016-013059">Copy citation</button><span class="meta">checked December 27, 2026</span></div>
 </div></div>
 </section><section class="cat" id="differences">
-  <div class="cathead"><h2>Differences by race, sex, income and disability </h2><div class="n">4 sources · About You section; County Health Rankings income and demographic measures</div></div>
+  <div class="cathead"><h2>Differences by race, sex, income and disability </h2><div class="n">5 sources · About You section; County Health Rankings income and demographic measures</div></div>
   <p class="about">Measured differences only, from federal vital statistics and large cohorts. Entries report the difference and the population it was measured in. They do not report why.</p>
   <div class="grid"><div class="entry">
   <div class="src">National Center for Health Statistics (Murphy, Kochanek, Xu, Arias)</div>
@@ -616,10 +655,16 @@ select{width:100%;max-width:100%;min-width:0}
   <div class="meta">Review and position paper, American Journal of Public Health · 2015 · Review · US adults with significant disabilities, more than 12 percent of the population</div>
   <p class="find">Summarizes documented differences in health outcomes for people with disabilities and argues they meet the criteria for a health disparity population. Included for the documented differences; the policy recommendations are the authors&#x27; own.</p>
   <div class="links"><a href="https://doi.org/10.2105/AJPH.2014.302182" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/25689212/" target="_blank" rel="noopener">PubMed</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4355692/" target="_blank" rel="noopener">Free full text</a> <button class="copy" type="button" data-cite="Krahn GL et al. (2015). Persons with disabilities as an unrecognized health disparity population. American journal of public health. https://doi.org/10.2105/AJPH.2014.302182">Copy citation</button><span class="meta">checked November 6, 2026</span></div>
+</div><div class="entry">
+  <div class="src">U.S. Health Resources and Services Administration and University of Nebraska Medical Center (Singh, Siahpush)</div>
+  <div class="ttl">Widening rural-urban disparities in life expectancy, U.S., 1969-2009</div>
+  <div class="meta">National county-level death records, American Journal of Preventive Medicine · 2014 · U.S. county death records, 1969 to 2009 · The whole U.S. population</div>
+  <p class="find">People in cities and suburbs lived longer than people in rural areas, and the gap grew. It was 0.4 years around 1970 and 2.0 years by 2005 to 2009. Heart disease, accidents, lung disease, lung cancer, stroke, suicide and diabetes added most to the gap.</p>
+  <div class="links"><a href="https://doi.org/10.1016/j.amepre.2013.10.017" target="_blank" rel="noopener">Publisher (DOI)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/24439358/" target="_blank" rel="noopener">PubMed</a> <button class="copy" type="button" data-cite="Singh GK and Siahpush M (2014). Widening rural-urban disparities in life expectancy, U.S., 1969-2009. American journal of preventive medicine. https://doi.org/10.1016/j.amepre.2013.10.017">Copy citation</button><span class="meta">checked December 27, 2026</span></div>
 </div></div>
 </section><section class="cat" id="methods">
   <div class="cathead"><h2>Methods and data sources </h2><div class="n">7 sources · The Atlas itself</div></div>
-  <p class="about">How the public numbers on the Atlas are made, how HeadWater&#x27;s reliability is reported, and the two papers that set this library&#x27;s bar.</p>
+  <p class="about">How the public numbers on the Atlas are made, how we report how reliable the survey is, and the two papers that set the bar for this library.</p>
   <div class="grid"><div class="entry">
   <div class="src">Centers for Disease Control and Prevention</div>
   <div class="ttl">PLACES: Local Data for Better Health, methodology</div>
@@ -671,10 +716,10 @@ select{width:100%;max-width:100%;min-width:0}
       </section>
       <section class="cat partner" id="funders">
         <div class="cathead"><h2>Find grant money</h2><div class="n" id="fdN">Funding programs, from their own pages</div></div>
-        <p class="about">This list is for counties, hospitals, schools, tribes and nonprofits. For each program you'll see who can apply and when, if the program says, plus a link to its own page. Some are closed right now and may open again. We last checked these on November 8, 2026, so look at the program's page before you plan around a date.</p>
+        <p class="about">This list is for counties, hospitals, schools, tribes and nonprofits. For each program you'll see who can apply and when, if the program says, plus a link to its own page. The ones due soonest come first. We checked every one on December 27, 2026, but dates change, so look at the program's page before you count on one.</p>
         <div id="fdBody"></div>
       </section>
-      <footer>75 entries in 15 categories. Each was read and checked against its PubMed or federal record on 2026-11-06, the three Recreation entries on 2026-11-15, and twelve entries behind the four pillars on 2026-11-16. Entries report what was measured, not why. Questions: <a href="mailto:jluginbill@verdantequanim.com">jluginbill@verdantequanim.com</a> · The data file is <a href="research.json">research.json</a>.</footer>
+      <footer>82 sources in 15 categories. We read the summary of each one and checked it against its PubMed or federal record. The date is next to each source. On December 27, 2026 we checked again that none has been withdrawn. We report what was measured, not why. Questions: <a href="mailto:jluginbill@verdantequanim.com">jluginbill@verdantequanim.com</a> · The data file is <a href="research.json">research.json</a>.</footer>
 <div class="ve-foot"><div class="ve-in"><div><b>Verdant Equanim, LLC</b><br>1430 South Street, Lincoln, Nebraska 68502<br>Questions or corrections: <a href="mailto:jluginbill@verdantequanim.com">jluginbill@verdantequanim.com</a></div><ul><li><a href="../survey/">Take the survey</a></li><li><a href="../questions/">Read the questions</a></li><li><a href="../pillars/">Sleep, food, exercise and mindfulness</a></li><li><a href="../care/">Low cost care</a></li></ul><ul><li><a href="../howto/">How to use this site</a></li><li><a href="../results/">Results screen prototype</a></li><li><a href="../privacy/">Privacy policy</a></li></ul><small>Photo: cottonwoods in the Nebraska Sandhills, by Z3lvs, public domain (CC0), cropped.</small></div></div>
 
     </div>
@@ -711,7 +756,7 @@ What you need partner access for:
 }
 async function sha256(t){ const b = new TextEncoder().encode(t); const h = await crypto.subtle.digest("SHA-256", b); return [...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,"0")).join(""); }
 function gateHtml(id){
-  return `<div class="gatebox"><div><b>Partner preview.</b> This shelf opens with the Atlas partner passcode until the data governance board's reviewer has signed off. The passcode is a preview curtain, not an account system; registration by seat type is a 2027 platform feature.</div>
+  return `<div class="gatebox"><div><b>Partner preview.</b> This part is open to partners while a reviewer checks it. After that it opens to everyone.</div>
   <form data-gate="${id}"><input type="password" placeholder="Partner passcode" autocomplete="off" aria-label="Partner passcode"><button type="submit">Unlock</button><span class="msg"></span></form>
   <div><a href="${accessMail()}">No passcode? Request partner access by email ›</a></div></div>`;
 }
@@ -734,15 +779,51 @@ function renderWW(){
   const topics = []; es.forEach(e => { if (!topics.includes(e.topic)) topics.push(e.topic); });
   body.innerHTML = topics.map(t => `<h3 class="wwtopic">${esc(t)}</h3><div class="grid">` + es.filter(e => e.topic === t).map(w => `<div class="wwi"><div class="nm">${esc(w.intervention)}</div><div><span class="gr ${gradeClass(w.grade)}">${esc(w.grade)}</span><span class="by">${esc(w.body)}${w.year ? " · " + esc(w.year) : ""}${w.setting ? " · " + esc(w.setting) : ""}</span></div><div class="fd">${esc(w.finding)}</div><div class="by">${w.url ? `<a href="${esc(w.url)}" target="_blank" rel="noopener">Source page</a> · ` : ""}measures: ${(w.measures||[]).map(esc).join(", ")}${w.checked ? " · checked " + esc(nice(w.checked)) : ""}</div></div>`).join("") + `</div>`).join("");
 }
+const FD_GROUPS = [
+  ["open","Taking applications now","Due soonest first."],
+  ["soon","Opening soon","Not open yet. You can start getting ready."],
+  ["anytime","Apply any time","No fixed due date, or a long one."],
+  ["ask","Talk to them first","Call or email before you write anything."],
+  ["list","Places to look for more","These are lists of grants, not single grants."],
+  ["closed","Closed right now","These may open again."]
+];
+function fdState(f, today){
+  const dues = f.due || [], next = dues.find(d => d >= today);
+  if (f.kind === "closed" || (dues.length && !next) || (f.until && f.until <= today)) return { g: "closed", passed: f.kind !== "closed" && dues.length ? dues[dues.length-1] : "" };
+  if (f.kind === "expected" || (f.opens && f.opens > today)) return { g: "soon", next, est: f.kind === "expected" };
+  if (f.kind === "deadline") return { g: "open", next };
+  return { g: f.kind };
+}
 function renderFD(){
-  const body = document.getElementById("fdBody"); const n = document.getElementById("fdN");
+  const body = document.getElementById("fdBody"), n = document.getElementById("fdN"), tab = document.getElementById("fdTab");
   const fs = FD.funders || [];
-  n.textContent = `${fs.length} programs, each verified on its own page`;
-  if (!fs.length) { body.innerHTML = `<p class="about">Loading.</p>`; return; }
-  const tags = role ? (role.funder_tags || []) : [];
-  const fits = f => tags.includes("all") || (f.tags||[]).some(t => tags.includes(t));
-  const sorted = fs.slice().sort((a,b) => (fits(b)?1:0) - (fits(a)?1:0) || a.name.localeCompare(b.name));
-  body.innerHTML = (role && tags.length ? `<p class="about">Programs that fit <b>${esc(role.label)}</b> are listed first and marked.</p>` : "") + `<div class="grid">` + sorted.map(f => `<div class="fd1${role && fits(f) ? " fit" : ""}"><div class="sp">${esc(f.sponsor)}</div><div class="nm">${esc(f.name)}${role && fits(f) ? `<span class="fitTag">fits your role</span>` : ""}</div><div class="el">${esc(f.eligibility)}</div><div class="by">${esc(f.geography||"")}${f.cycle ? " · " + esc(f.cycle) : ""}${f.note ? " · " + esc(f.note) : ""}</div><div class="by"><a href="${esc(f.url)}" target="_blank" rel="noopener">Program page</a>${f.checked ? " · checked " + esc(nice(f.checked)) : ""}</div></div>`).join("") + `</div>`;
+  if (!fs.length) { n.textContent = ""; body.innerHTML = `<p class="about">Loading.</p>`; return; }
+  const t = new Date(), today = `${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,"0")}-${String(t.getDate()).padStart(2,"0")}`;
+  const tags = role ? (role.funder_tags || []) : [], all = tags.includes("all");
+  const fits = f => all || (f.tags||[]).some(x => tags.includes(x));
+  const marks = role && tags.length && !all;
+  const items = fs.map((f,i) => ({ f, i, s: fdState(f, today) }));
+  const open = items.filter(x => x.s.g === "open").length;
+  n.textContent = `${fs.length} grants and places to look. ${open} have a due date and are open now.`;
+  if (tab) tab.textContent = `${fs.length} grants and places to look`;
+  const row = (k,v) => v ? `<div class="fdrow"><dt>${k}</dt><dd>${v}</dd></div>` : "";
+  const card = x => { const f = x.f, s = x.s;
+    let when = "";
+    if (s.g === "closed" && s.passed) when = `The ${nice(s.passed)} deadline has passed.${f.after ? " " + esc(f.after) : ""}`;
+    else if (s.g === "closed" && f.kind !== "closed") when = `Check their page for new dates.${f.after ? " " + esc(f.after) : ""}`;
+    else {
+      if (s.g === "soon" && f.kind === "deadline") when += `Opens ${nice(f.opens)}. `;
+      if (s.next && !(f.kind === "deadline" && f.when && /^Due/.test(f.when))) when += `<b>${s.est ? "Expected due date: " : "Due "}${nice(s.next)}.</b> `;
+      const later = s.next ? f.due.filter(d => d > s.next) : [];
+      if (later.length) when += `After that: ${later.map(d => nice(d)).join(", ").replace(/, (\d{4})/g, " $1").replace(/ \d{4}/g, "")}. `;
+      if (f.when) when += esc(f.when.replace(/\.?$/, "."));
+    }
+    return `<div class="fd1${marks && fits(f) ? " fit" : ""}"><div class="sp">${esc(f.sponsor)}</div><div class="nm">${esc(f.name)}${marks && fits(f) ? `<span class="fitTag">may fit you</span>` : ""}</div><dl class="fdl">${row("Pays for", esc(f.pays))}${row("Who can apply", f.can === "See each grant." ? "" : esc(f.can))}${row("How much", f.much === "See each grant" ? "" : esc(f.much))}${row("When", when.trim())}${row("Where", esc(f.where))}${row("Good to know", esc(f.note))}</dl><div class="by"><a href="${esc(f.url)}" target="_blank" rel="noopener">Go to the ${s.g === "list" ? "list" : "program's page"}</a>${f.checked ? " · checked " + esc(nice(f.checked)) : ""}</div></div>`; };
+  body.innerHTML = (marks ? `<p class="about">Grants that may fit a <b>${esc(role.label)}</b> are first in each group and marked.</p>` : "")
+    + FD_GROUPS.map(([g,h,sub]) => { const xs = items.filter(x => x.s.g === g);
+      if (!xs.length) return "";
+      xs.sort((a,b) => (marks ? (fits(b.f)?1:0) - (fits(a.f)?1:0) : 0) || (a.s.next||"9").localeCompare(b.s.next||"9") || a.i - b.i);
+      return `<section class="fdg"><h3>${h} <span>${xs.length}</span></h3><p class="about">${sub}</p><div class="grid">${xs.map(card).join("")}</div></section>`; }).join("");
 }
 function applyRole(id){
   role = (AUD.audiences||[]).find(a => a.id === id) || null;
@@ -756,7 +837,7 @@ function applyRole(id){
     line.innerHTML = `<b>${esc(role.label)}.</b> ${esc(role.one_line)}`;
     let ex = "";
     if (role.seats) ex += `<div class="seats">${role.seats.map(s => `<span>${esc(s)}</span>`).join("")}</div>`;
-    if (role.one_page) ex += `<div class="onepage">One page. The shelves below are the three or four this role usually needs; the <a href="../atlas/">county card on the Atlas</a> has the rest. Use "Show the library as it is" for everything.</div>`;
+    if (role.one_page) ex += `<div class="onepage">These are the few sections you are most likely to need. The <a href="../atlas/">county card on the Atlas</a> has your county's numbers. Press "Show the library as it is" to see everything.</div>`;
     if (role.review_note) ex += `<div class="onepage">${esc(role.review_note)}</div>`;
     if (role.id === "individual") ex += `<div class="onepage">Your county's page, including what works and what is in place, is on the <a href="../atlas/">Atlas</a>. Click your county.</div>`;
     extras.innerHTML = ex; extras.hidden = !ex; clear.hidden = false;
@@ -805,7 +886,7 @@ window.addEventListener("hashchange", () => { const t = tabForHash(); if (t) { s
 
 <script>
 (function(){
-  var cats=[].slice.call(document.querySelectorAll('section.cat'));
+  var cats=[].slice.call(document.querySelectorAll('section.cat:not(.partner)'));
   var small=window.matchMedia('(max-width:760px)').matches;
   function setOpen(c,open){c.classList.toggle('shut',!open);var b=c.querySelector('.shelfbtn');if(b){b.setAttribute('aria-expanded',open?'true':'false');b.textContent=(open?'Hide':'Show')+' the '+c.querySelectorAll('.entry').length+' sources';}}
   cats.forEach(function(c){

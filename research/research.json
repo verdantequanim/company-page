@@ -1,8 +1,8 @@
 {
  "name": "Research Library",
  "owner": "Verdant Equanim, LLC",
- "version": "1.3",
- "updated": "2026-11-16",
+ "version": "1.4",
+ "updated": "2026-12-27",
  "description": "The Research Library is the evidence behind the HeadWater chronic stress survey and the Nebraska Stress Atlas. It exists so that a county, a hospital, a clinic or a health department writing a grant can cite the science in one click, and so that anyone can check what HeadWater measures against the studies that have held up. Each category matches a section of the survey or a layer of the Atlas. Each entry names who did the work, what they found, how many people were studied, and links to the publisher's record, the PubMed record and the free full text where one exists.",
  "standard": [
   "A finding is included when it has been replicated in at least two independent populations, or comes from a meta-analysis or a cohort of tens of thousands, and has held for at least ten years. Federal surveillance data (BRFSS, Census, vital statistics) is included as the source for a measure itself.",
@@ -32,7 +32,7 @@
    "id": "money",
    "name": "Money, work and health",
    "survey": "Money & Work section",
-   "about": "Income, job security and job strain and their measured relationship to length and quality of life. The gradient runs through the whole income range, not only at the poverty line."
+   "about": "How income, debt, job security and strain at work go with health and length of life. The pattern runs through every income level, not only at the poverty line."
   },
   {
    "id": "sleep",
@@ -44,19 +44,19 @@
    "id": "mood",
    "name": "Mood and anxiety",
    "survey": "Feelings section; CDC PLACES frequent mental distress and depression",
-   "about": "Where HeadWater's mood items come from and how well two-item screens perform. This shelf documents the instruments more than the disease. It also holds the meta-analyses on mindfulness programs for stress, anxiety and depression."
+   "about": "Where the survey's mood questions come from, and how well short two-question checks work. It also has studies on depression and diabetes, and on mindfulness programs for stress, anxiety and depression."
   },
   {
    "id": "social",
    "name": "Social connection and loneliness",
    "survey": "People Around You section; CDC PLACES social and emotional support, loneliness",
-   "about": "Two meta-analyses from the same group a decade apart, covering more than 300,000 people, put the effect of social connection on survival in the same range as established medical risk factors."
+   "about": "Being connected to other people goes with living longer, about as strongly as some well-known medical risks. The last study here is about people caring for an older family member."
   },
   {
    "id": "childhood",
    "name": "Childhood adversity",
    "survey": "Early Life section",
-   "about": "The ACE count as a whole, then each experience HeadWater asks about, one shelf per item: emotional and physical abuse and neglect, sexual abuse, seeing violence at home, drug or alcohol use in the home, mental illness or a suicide attempt in the household, parents separated or divorced, and a household member in jail or prison. Meta-analyses and national register cohorts only. Where an effect is small, the entry says so; the divorce and incarceration effects are real and small, the abuse and suicide effects are large."
+   "about": "First, studies that count hard experiences in childhood together. Then studies on each one the survey asks about: abuse and neglect, sexual abuse, seeing violence at home, drinking or drugs in the home, mental illness or a suicide attempt in the home, parents splitting up, and a family member in jail or prison. Where an effect is small, we say so. The effects of divorce and of a parent in prison are real but small. The effects of abuse are large."
   },
   {
    "id": "family_history",
@@ -99,7 +99,7 @@
    "id": "access",
    "name": "Access to help",
    "survey": "Community Needs section; County Health Rankings provider rates and uninsured",
-   "about": "How much mental health need goes untreated, and the standard model of what determines whether people get care."
+   "about": "How many people with a mental health need go without treatment, what decides whether people get care, and what distance does."
   },
   {
    "id": "differences",
@@ -111,7 +111,7 @@
    "id": "methods",
    "name": "Methods and data sources",
    "survey": "The Atlas itself",
-   "about": "How the public numbers on the Atlas are made, how HeadWater's reliability is reported, and the two papers that set this library's bar."
+   "about": "How the public numbers on the Atlas are made, how we report how reliable the survey is, and the two papers that set the bar for this library."
   }
  ],
  "entries": [
@@ -128,7 +128,7 @@
    "journal": "The New England journal of medicine",
    "sample": "Review",
    "population": "General",
-   "finding": "Sets out allostatic load: the stress hormones that protect the body in the short run damage it when activation is sustained. The physiological frame behind the whole platform.",
+   "finding": "The stress hormones that protect the body in the short run damage it when stress goes on for a long time. Scientists call that wear and tear allostatic load.",
    "citation": "McEwen BS (1998). Protective and damaging effects of stress mediators. The New England journal of medicine. https://doi.org/10.1056/NEJM199801153380307",
    "pmid": "9428819",
    "doi": "10.1056/NEJM199801153380307",
@@ -153,7 +153,7 @@
    "journal": "Neuroscience and biobehavioral reviews",
    "sample": "Review of allostatic load studies",
    "population": "General",
-   "finding": "Indexes combining neuroendocrine, immune, metabolic and cardiovascular markers predict illness and death beyond what standard clinical measures predict.",
+   "finding": "Scores that combine several signs of wear on the body, such as stress hormones, blood sugar, inflammation and blood pressure, predict illness and death better than standard medical tests alone.",
    "citation": "Juster RP et al. (2010). Allostatic load biomarkers of chronic stress and impact on health and cognition. Neuroscience and biobehavioral reviews. https://doi.org/10.1016/j.neubiorev.2009.10.002",
    "pmid": "19822172",
    "doi": "10.1016/j.neubiorev.2009.10.002",
@@ -202,7 +202,7 @@
    "journal": "Nature reviews. Cardiology",
    "sample": "Review of cohort evidence",
    "population": "Adults",
-   "finding": "Chronic stress predicts first coronary events; work stress, social isolation and loneliness each raise the risk; acute stress triggers events in people with advanced atherosclerosis.",
+   "finding": "Long-term stress predicts a first heart attack or other heart event. Stress at work, being isolated and being lonely each raise the risk. In people whose arteries are already badly clogged, a sudden shock can set one off.",
    "citation": "Steptoe A and Kivimäki M (2012). Stress and cardiovascular disease. Nature reviews. Cardiology. https://doi.org/10.1038/nrcardio.2012.45",
    "pmid": "22473079",
    "doi": "10.1038/nrcardio.2012.45",
@@ -317,7 +317,7 @@
    "journal": "Lancet (London, England)",
    "sample": "10,314 British civil servants aged 35 to 55",
    "population": "Employed adults",
-   "finding": "Twenty years after the first Whitehall study, lower employment grade still meant more angina, more ECG evidence of ischemia, more chronic bronchitis, worse self-rated health, more smoking, less exercise, less job control and less social support. The gradient ran through every grade, not only the bottom.",
+   "finding": "Twenty years after the first study, people in lower-ranked jobs still had more heart disease symptoms, worse health, more smoking, less exercise, less control at work and less support. It ran step by step through every job level, not only the bottom.",
    "citation": "Marmot MG et al. (1991). Health inequalities among British civil servants: the Whitehall II study. Lancet (London, England). https://doi.org/10.1016/0140-6736(91)93068-k",
    "pmid": "1674771",
    "doi": "10.1016/0140-6736(91)93068-k",
@@ -347,12 +347,12 @@
    "sample": "Review",
    "population": "General",
    "finding": "Socioeconomic status is associated with health at every level, not only below the poverty line, which means the mechanisms have to work across the whole range.",
-   "citation": "Adler NE et al. (1994). Socioeconomic status and health. The challenge of the gradient. The American psychologist. https://doi.org/10.1037//0003-066x.49.1.15",
+   "citation": "Adler NE et al. (1994). Socioeconomic status and health. The challenge of the gradient. The American psychologist. https://doi.org/10.1037/0003-066X.49.1.15",
    "pmid": "8122813",
-   "doi": "10.1037//0003-066x.49.1.15",
+   "doi": "10.1037/0003-066X.49.1.15",
    "links": {
     "pubmed": "https://pubmed.ncbi.nlm.nih.gov/8122813/",
-    "doi": "https://doi.org/10.1037//0003-066x.49.1.15"
+    "doi": "https://doi.org/10.1037/0003-066X.49.1.15"
    },
    "checked": "2026-11-06"
   },
@@ -372,7 +372,7 @@
    "journal": "Lancet (London, England)",
    "sample": "197,473 employees in 13 European cohorts; 2,358 coronary events",
    "population": "Working adults without heart disease at baseline",
-   "finding": "Job strain raised the risk of a first coronary event by 23 percent after adjustment, with a population attributable risk of 3.4 percent. The authors state the effect is much smaller than standard risk factors such as smoking.",
+   "finding": "Workers with high demands and little control had a 23 percent higher risk of a first heart attack or other heart event. The authors say this is much smaller than the risk from things like smoking.",
    "citation": "Kivimäki M et al. (2012). Job strain as a risk factor for coronary heart disease: a collaborative meta-analysis of individual participant data. Lancet (London, England). https://doi.org/10.1016/S0140-6736(12)60994-5",
    "pmid": "22981903",
    "doi": "10.1016/S0140-6736(12)60994-5",
@@ -1157,12 +1157,12 @@
    "sample": "67 studies from the 1990s",
    "population": "Children of divorced versus continuously married parents",
    "finding": "The same gaps in achievement, conduct, adjustment, self-concept and social relations held a decade later. The gap narrowed in the 1980s and widened again in the 1990s. Small effects, consistent across forty years of studies.",
-   "citation": "Amato PR (2001). Children of divorce in the 1990s: an update of the Amato and Keith (1991) meta-analysis. Journal of family psychology. https://doi.org/10.1037//0893-3200.15.3.355",
+   "citation": "Amato PR (2001). Children of divorce in the 1990s: an update of the Amato and Keith (1991) meta-analysis. Journal of family psychology. https://doi.org/10.1037/0893-3200.15.3.355",
    "pmid": "11584788",
-   "doi": "10.1037//0893-3200.15.3.355",
+   "doi": "10.1037/0893-3200.15.3.355",
    "links": {
     "pubmed": "https://pubmed.ncbi.nlm.nih.gov/11584788/",
-    "doi": "https://doi.org/10.1037//0893-3200.15.3.355"
+    "doi": "https://doi.org/10.1037/0893-3200.15.3.355"
    },
    "checked": "2026-11-06",
    "topic": "Parents separated or divorced"
@@ -1234,7 +1234,7 @@
    "journal": "Annual review of public health",
    "sample": "Review of famine cohorts",
    "population": "Adults exposed to famine before birth",
-   "finding": "Across famine studies, prenatal famine is consistently tied to adult body size, diabetes and schizophrenia. For other outcomes the findings are less robust, and the epigenetic mechanism remains a hypothesis. This is why the shelf is labeled evidence developing.",
+   "finding": "Across famine studies, prenatal famine is consistently tied to adult body size, diabetes and schizophrenia. For other outcomes the findings are less robust, and the epigenetic mechanism remains a hypothesis. This is why we label this section \"evidence developing.\"",
    "citation": "Lumey LH et al. (2011). Prenatal famine and adult health. Annual review of public health. https://doi.org/10.1146/annurev-publhealth-031210-101230",
    "pmid": "21219171",
    "doi": "10.1146/annurev-publhealth-031210-101230",
@@ -1537,32 +1537,35 @@
   {
    "id": "pa5",
    "category": "physical_activity",
-   "source": "Cochrane review (Cooney and colleagues)",
+   "source": "University of Lancashire and University of Edinburgh (Clegg, Mead and colleagues)",
    "type": "Cochrane systematic review and meta-analysis",
    "title": "Exercise for depression",
    "authors": [
-    "Cooney GM",
+    "Clegg AJ",
+    "Hill JE",
+    "Mullin DS",
+    "Harris C",
+    "Smith CJ",
+    "Lightbody CE",
     "Dwan K",
-    "Greig CA",
-    "Lawlor DA",
-    "Rimer J",
-    "Waugh FR",
-    "et al."
+    "Cooney GM",
+    "Mead GE",
+    "Watkins CL"
    ],
-   "year": "2013",
+   "year": "2026",
    "journal": "Cochrane Database of Systematic Reviews",
-   "sample": "39 trials, 2,326 people",
+   "sample": "73 trials, at least 4,985 people",
    "population": "Adults with depression",
-   "finding": "Exercise reduced symptoms of depression moderately more than no treatment. When only the six best-run trials were counted, the effect was small and not statistically significant. In a few small trials exercise did about as well as talk therapy or medication.",
-   "citation": "Cooney GM et al. (2013). Exercise for depression. Cochrane Database of Systematic Reviews. https://doi.org/10.1002/14651858.CD004366.pub6",
-   "pmid": "24026850",
-   "doi": "10.1002/14651858.CD004366.pub6",
+   "finding": "Exercise may ease symptoms of depression moderately more than no treatment. When only the seven best-run trials were counted, the effect was smaller but still there. Exercise did about as well as talk therapy, and about as well as medicine in a few small trials. This is the 2026 update of a review from 2013, and adding 35 trials barely changed the answer.",
+   "citation": "Clegg AJ et al. (2026). Exercise for depression. Cochrane Database of Systematic Reviews. https://doi.org/10.1002/14651858.CD004366.pub7",
+   "pmid": "41500513",
+   "doi": "10.1002/14651858.CD004366.pub7",
    "links": {
-    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/24026850/",
-    "doi": "https://doi.org/10.1002/14651858.CD004366.pub6",
-    "free_full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9721454/"
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/41500513/",
+    "doi": "https://doi.org/10.1002/14651858.CD004366.pub7",
+    "free_full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12779368/"
    },
-   "checked": "2026-11-16"
+   "checked": "2026-12-27"
   },
   {
    "id": "rec1",
@@ -2089,6 +2092,188 @@
     "doi": "https://doi.org/10.1126/science.aac4716"
    },
    "checked": "2026-11-06"
+  },
+  {
+   "id": "cs7",
+   "category": "chronic_stress",
+   "source": "Columbia University (Richardson, Edmondson and colleagues)",
+   "type": "Meta-analysis, American Journal of Cardiology",
+   "title": "Meta-analysis of perceived stress and its association with incident coronary heart disease",
+   "authors": [
+    "Richardson S",
+    "Shaffer JA",
+    "Falzon L",
+    "Krupka D",
+    "Davidson KW",
+    "Edmondson D"
+   ],
+   "year": "2012",
+   "journal": "The American journal of cardiology",
+   "sample": "6 studies, 118,696 people",
+   "population": "Adults followed for at least six months",
+   "finding": "People who said they felt a lot of stress had a 27 percent higher risk of developing heart disease than people who said they felt little. The authors call this a moderate increase.",
+   "pmid": "22975465",
+   "doi": "10.1016/j.amjcard.2012.08.004",
+   "citation": "Richardson S et al. (2012). Meta-analysis of perceived stress and its association with incident coronary heart disease. The American journal of cardiology. https://doi.org/10.1016/j.amjcard.2012.08.004",
+   "links": {
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/22975465/",
+    "doi": "https://doi.org/10.1016/j.amjcard.2012.08.004",
+    "free_full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3511594/"
+   },
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "mo5",
+   "category": "money",
+   "source": "University of Southampton (Richardson, Elliott, Roberts)",
+   "type": "Systematic review and meta-analysis, Clinical Psychology Review",
+   "title": "The relationship between personal unsecured debt and mental and physical health: a systematic review and meta-analysis",
+   "authors": [
+    "Richardson T",
+    "Elliott P",
+    "Roberts R"
+   ],
+   "year": "2013",
+   "journal": "Clinical psychology review",
+   "sample": "65 papers",
+   "population": "Adults, including students, older adults and people in debt programs",
+   "finding": "People with unsecured debt, such as credit card debt, had about three times the odds of a mental disorder and nearly three times the odds of depression. Most studies found that worse debt went with worse health. The authors say it is hard to prove that debt is the cause.",
+   "pmid": "24121465",
+   "doi": "10.1016/j.cpr.2013.08.009",
+   "citation": "Richardson T et al. (2013). The relationship between personal unsecured debt and mental and physical health: a systematic review and meta-analysis. Clinical psychology review. https://doi.org/10.1016/j.cpr.2013.08.009",
+   "links": {
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/24121465/",
+    "doi": "https://doi.org/10.1016/j.cpr.2013.08.009"
+   },
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "mo6",
+   "category": "money",
+   "source": "University of Melbourne (Milner, Spittal, Pirkis, LaMontagne)",
+   "type": "Systematic review and meta-analysis, British Journal of Psychiatry",
+   "title": "Suicide by occupation: systematic review and meta-analysis",
+   "authors": [
+    "Milner A",
+    "Spittal MJ",
+    "Pirkis J",
+    "LaMontagne AD"
+   ],
+   "year": "2013",
+   "journal": "The British journal of psychiatry",
+   "sample": "34 studies",
+   "population": "Working-age adults",
+   "finding": "Suicide rates were higher in some kinds of work than in the working-age population as a whole: 64 percent higher for farm and other agricultural workers, and 84 percent higher for laborers and cleaners. If you are thinking about suicide, call or text 988 any time.",
+   "pmid": "24297788",
+   "doi": "10.1192/bjp.bp.113.128405",
+   "citation": "Milner A et al. (2013). Suicide by occupation: systematic review and meta-analysis. The British journal of psychiatry. https://doi.org/10.1192/bjp.bp.113.128405",
+   "links": {
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/24297788/",
+    "doi": "https://doi.org/10.1192/bjp.bp.113.128405"
+   },
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "md7",
+   "category": "mood",
+   "source": "University of Michigan and Johns Hopkins University (Mezuk, Eaton, Golden and colleagues)",
+   "type": "Meta-analysis, Diabetes Care",
+   "title": "Depression and type 2 diabetes over the lifespan: a meta-analysis",
+   "authors": [
+    "Mezuk B",
+    "Eaton WW",
+    "Albrecht S",
+    "Golden SH"
+   ],
+   "year": "2008",
+   "journal": "Diabetes care",
+   "sample": "13 studies of depression leading to diabetes (6,916 new cases); 7 studies of diabetes leading to depression (6,414 new cases)",
+   "population": "People followed over time",
+   "finding": "People with depression had a 60 percent higher risk of developing type 2 diabetes. It also ran the other way, but the link was weaker: people with type 2 diabetes had a 15 percent higher risk of developing depression.",
+   "pmid": "19033418",
+   "doi": "10.2337/dc08-0985",
+   "citation": "Mezuk B et al. (2008). Depression and type 2 diabetes over the lifespan: a meta-analysis. Diabetes care. https://doi.org/10.2337/dc08-0985",
+   "links": {
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/19033418/",
+    "doi": "https://doi.org/10.2337/dc08-0985",
+    "free_full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2584200/"
+   },
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "so4",
+   "category": "social",
+   "source": "Friedrich Schiller University (Pinquart, Sörensen)",
+   "type": "Meta-analysis, Psychology and Aging",
+   "title": "Differences between caregivers and noncaregivers in psychological health and physical health: a meta-analysis",
+   "authors": [
+    "Pinquart M",
+    "Sörensen S"
+   ],
+   "year": "2003",
+   "journal": "Psychology and aging",
+   "sample": "84 articles",
+   "population": "People caring for a frail older adult, compared with people who are not",
+   "finding": "People caring for a frail older adult had more depression and more stress than people who were not caregivers. The difference in physical health was real but small. The gaps were larger for people caring for someone with dementia.",
+   "pmid": "12825775",
+   "doi": "10.1037/0882-7974.18.2.250",
+   "citation": "Pinquart M and Sörensen S (2003). Differences between caregivers and noncaregivers in psychological health and physical health: a meta-analysis. Psychology and aging. https://doi.org/10.1037/0882-7974.18.2.250",
+   "links": {
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/12825775/",
+    "doi": "https://doi.org/10.1037/0882-7974.18.2.250"
+   },
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "ac3",
+   "category": "access",
+   "source": "University of Leeds (Kelly, Hulme, Farragher, Clarke)",
+   "type": "Systematic review, BMJ Open",
+   "title": "Are differences in travel time or distance to healthcare for adults in global north countries associated with an impact on health outcomes? A systematic review",
+   "authors": [
+    "Kelly C",
+    "Hulme C",
+    "Farragher T",
+    "Clarke G"
+   ],
+   "year": "2016",
+   "journal": "BMJ open",
+   "sample": "108 studies",
+   "population": "Adults in higher-income countries; emergency travel and maternity care left out",
+   "finding": "In 77 percent of the studies, people who lived farther from care had worse health results, such as lower survival or more missed follow-up visits. In 19 studies distance made no difference, and in 6 people farther away did better. The authors say a link cannot be ruled out.",
+   "pmid": "27884848",
+   "doi": "10.1136/bmjopen-2016-013059",
+   "citation": "Kelly C et al. (2016). Are differences in travel time or distance to healthcare for adults in global north countries associated with an impact on health outcomes? A systematic review. BMJ open. https://doi.org/10.1136/bmjopen-2016-013059",
+   "links": {
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/27884848/",
+    "doi": "https://doi.org/10.1136/bmjopen-2016-013059",
+    "free_full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5178808/"
+   },
+   "checked": "2026-12-27"
+  },
+  {
+   "id": "di5",
+   "category": "differences",
+   "source": "U.S. Health Resources and Services Administration and University of Nebraska Medical Center (Singh, Siahpush)",
+   "type": "National county-level death records, American Journal of Preventive Medicine",
+   "title": "Widening rural-urban disparities in life expectancy, U.S., 1969-2009",
+   "authors": [
+    "Singh GK",
+    "Siahpush M"
+   ],
+   "year": "2014",
+   "journal": "American journal of preventive medicine",
+   "sample": "U.S. county death records, 1969 to 2009",
+   "population": "The whole U.S. population",
+   "finding": "People in cities and suburbs lived longer than people in rural areas, and the gap grew. It was 0.4 years around 1970 and 2.0 years by 2005 to 2009. Heart disease, accidents, lung disease, lung cancer, stroke, suicide and diabetes added most to the gap.",
+   "pmid": "24439358",
+   "doi": "10.1016/j.amepre.2013.10.017",
+   "citation": "Singh GK and Siahpush M (2014). Widening rural-urban disparities in life expectancy, U.S., 1969-2009. American journal of preventive medicine. https://doi.org/10.1016/j.amepre.2013.10.017",
+   "links": {
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/24439358/",
+    "doi": "https://doi.org/10.1016/j.amepre.2013.10.017"
+   },
+   "checked": "2026-12-27"
   }
  ]
 }

@@ -611,7 +611,8 @@ function showDetail(id){
       <div class="barlbl"><span>${it.scale ? "0 least strain" : "0%"}</span><span>${it.scale ? "100 most strain" : "100%"}</span></div>` + foot;
 }
 function surveyLine(id, c){
-  if (!c || c.status === "UNDER_FLOOR") return `<strong>${c ? c.band[0].toUpperCase() + c.band.slice(1) : "Fewer than 10"} survey answers so far.</strong> Results show once a county reaches ${FLOOR()}.${c && c.last_response ? ` Last answer: ${c.last_response}.` : ""}`;
+  if (!c) return `<strong>Survey results are not posted for this county yet.</strong> Results show once a county reaches ${FLOOR()}.`;
+  if (c.status === "UNDER_FLOOR") return `<strong>${c.band[0].toUpperCase() + c.band.slice(1)} survey answers${AGG.as_of ? ` as of ${nice(AGG.as_of)}` : " so far"}.</strong> Results show once a county reaches ${FLOOR()}.${c.last_response ? ` Last answer: ${c.last_response}.` : ""}`;
   if (c.status === "WAITING_FOR_BOARD") return `<strong>${FLOOR()} or more survey answers.</strong> The data governance board has not released this county's results yet.`;
   return `<strong>HeadWater survey: ${c.n} people</strong> are in this county's results. Pick a HeadWater topic to see them.`;
 }

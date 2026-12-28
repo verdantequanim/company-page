@@ -1,9 +1,10 @@
 {
  "name": "Grant list",
  "owner": "Verdant Equanim, LLC",
- "version": "0.2",
+ "version": "0.3",
  "updated": "2026-12-27",
  "standard": "Each entry was checked on the program's own page on the date shown: what it pays for, who it says can apply, where and when. Plain words, no grant advice. Entries with a due date move to the closed list by themselves once every date has passed.",
+ "fields": "counties: only when a grant covers certain Nebraska counties; leave it out for statewide and national grants. near: neighboring counties that should ask first. rural: true when the grant is for rural places only. Keep these three when an entry is updated, and add them to new entries when they apply.",
  "funders": [
   {
    "name": "Working Here Fund",
@@ -49,6 +50,18 @@
     "2027-04-01",
     "2027-07-01",
     "2027-10-01"
+   ],
+   "counties": [
+    "Dodge"
+   ],
+   "near": [
+    "Burt",
+    "Butler",
+    "Colfax",
+    "Cuming",
+    "Douglas",
+    "Saunders",
+    "Washington"
    ]
   },
   {
@@ -67,7 +80,8 @@
    "checked": "2026-12-27",
    "due": [
     "2027-01-07"
-   ]
+   ],
+   "rural": true
   },
   {
    "name": "Civic and Community Center Financing Fund",
@@ -111,6 +125,20 @@
     "2027-04-15",
     "2027-07-15",
     "2027-10-15"
+   ],
+   "counties": [
+    "Arthur",
+    "Custer",
+    "Dawson",
+    "Frontier",
+    "Hayes",
+    "Hooker",
+    "Keith",
+    "Lincoln",
+    "Logan",
+    "McPherson",
+    "Perkins",
+    "Thomas"
    ]
   },
   {
@@ -151,6 +179,19 @@
    "due": [
     "2027-02-01",
     "2027-08-01"
+   ],
+   "counties": [
+    "Buffalo"
+   ],
+   "near": [
+    "Adams",
+    "Custer",
+    "Dawson",
+    "Hall",
+    "Howard",
+    "Kearney",
+    "Phelps",
+    "Sherman"
    ]
   },
   {
@@ -212,6 +253,9 @@
    "due": [
     "2027-02-15",
     "2027-08-15"
+   ],
+   "counties": [
+    "Lancaster"
    ]
   },
   {
@@ -236,6 +280,19 @@
    "checked": "2026-12-27",
    "due": [
     "2027-02-26"
+   ],
+   "counties": [
+    "Lancaster"
+   ],
+   "near": [
+    "Butler",
+    "Cass",
+    "Gage",
+    "Johnson",
+    "Otoe",
+    "Saline",
+    "Saunders",
+    "Seward"
    ]
   },
   {
@@ -256,7 +313,11 @@
    "due": [
     "2027-03-01"
    ],
-   "after": "These open every January 1 and close March 1."
+   "after": "These open every January 1 and close March 1.",
+   "counties": [
+    "Douglas",
+    "Sarpy"
+   ]
   },
   {
    "name": "North Central rural development grants",
@@ -316,6 +377,10 @@
    "opens": "2027-07-01",
    "due": [
     "2027-08-01"
+   ],
+   "counties": [
+    "Douglas",
+    "Sarpy"
    ]
   },
   {
@@ -339,7 +404,8 @@
    "checked": "2026-12-27",
    "due": [
     "2027-03-16"
-   ]
+   ],
+   "rural": true
   },
   {
    "name": "After-school grants (21st Century Community Learning Centers)",
@@ -381,7 +447,8 @@
    "checked": "2026-12-27",
    "due": [
     "2027-03-23"
-   ]
+   ],
+   "rural": true
   },
   {
    "name": "Drug-Free Communities (first-time grants)",
@@ -428,7 +495,8 @@
    "checked": "2026-12-27",
    "due": [
     "2027-04-30"
-   ]
+   ],
+   "rural": true
   },
   {
    "name": "Rural opioid grants: children and families",
@@ -452,7 +520,8 @@
    "checked": "2026-12-27",
    "due": [
     "2027-05-14"
-   ]
+   ],
+   "rural": true
   },
   {
    "name": "Rural opioid grants: building local systems of care",
@@ -475,7 +544,8 @@
    "checked": "2026-12-27",
    "due": [
     "2027-05-28"
-   ]
+   ],
+   "rural": true
   },
   {
    "name": "Nebraska Blue Foundation spring grants",
@@ -552,7 +622,10 @@
     "foundation"
    ],
    "where": "Lincoln and Lancaster County",
-   "checked": "2026-12-27"
+   "checked": "2026-12-27",
+   "counties": [
+    "Lancaster"
+   ]
   },
   {
    "name": "Community Facilities loans and grants",
@@ -574,7 +647,8 @@
    ],
    "where": "Towns of 20,000 people or fewer",
    "note": "Start with the USDA Rural Development office for Nebraska.",
-   "checked": "2026-12-27"
+   "checked": "2026-12-27",
+   "rural": true
   },
   {
    "name": "Nebraska Loan Repayment Program",
@@ -643,7 +717,8 @@
     "foundation"
    ],
    "where": "Greater Nebraska",
-   "checked": "2026-12-27"
+   "checked": "2026-12-27",
+   "rural": true
   },
   {
    "name": "Academic Research and Development Grants",
@@ -713,7 +788,10 @@
    ],
    "where": "Hall County",
    "note": "Meet with their staff before you start.",
-   "checked": "2026-12-27"
+   "checked": "2026-12-27",
+   "counties": [
+    "Hall"
+   ]
   },
   {
    "name": "Cooper Foundation grants",
@@ -855,7 +933,35 @@
     "community"
    ],
    "where": "26 Nebraska counties. The page lists them.",
-   "checked": "2026-12-27"
+   "checked": "2026-12-27",
+   "counties": [
+    "Adams",
+    "Banner",
+    "Buffalo",
+    "Butler",
+    "Cass",
+    "Clay",
+    "Dawson",
+    "Fillmore",
+    "Frontier",
+    "Gage",
+    "Gosper",
+    "Hall",
+    "Hamilton",
+    "Johnson",
+    "Kearney",
+    "Kimball",
+    "Lincoln",
+    "Merrick",
+    "Otoe",
+    "Perkins",
+    "Phelps",
+    "Platte",
+    "Polk",
+    "Saline",
+    "Sarpy",
+    "York"
+   ]
   },
   {
    "name": "Nebraska rural health funding list",
@@ -923,7 +1029,8 @@
    ],
    "where": "Rural Nebraska",
    "note": "Questions: DHHS.RHTP@nebraska.gov",
-   "checked": "2026-12-27"
+   "checked": "2026-12-27",
+   "rural": true
   },
   {
    "name": "Nebraska Division of Behavioral Health",
@@ -975,7 +1082,8 @@
     "federal"
    ],
    "where": "National, rural",
-   "checked": "2026-12-27"
+   "checked": "2026-12-27",
+   "rural": true
   },
   {
    "name": "Federal mental health and substance use grants",
@@ -1096,7 +1204,46 @@
     "foundation"
    ],
    "where": "Near CHI Health hospitals",
-   "checked": "2026-12-27"
+   "checked": "2026-12-27",
+   "counties": [
+    "Hall",
+    "Buffalo",
+    "Lancaster",
+    "Otoe",
+    "Douglas",
+    "Sarpy",
+    "Pierce",
+    "Colfax"
+   ],
+   "near": [
+    "Adams",
+    "Antelope",
+    "Butler",
+    "Cass",
+    "Cedar",
+    "Cuming",
+    "Custer",
+    "Dawson",
+    "Dodge",
+    "Gage",
+    "Hamilton",
+    "Howard",
+    "Johnson",
+    "Kearney",
+    "Knox",
+    "Madison",
+    "Merrick",
+    "Nemaha",
+    "Phelps",
+    "Platte",
+    "Saline",
+    "Saunders",
+    "Seward",
+    "Sherman",
+    "Stanton",
+    "Washington",
+    "Wayne"
+   ]
   },
   {
    "name": "Land and Water Conservation Fund",
@@ -1149,7 +1296,8 @@
     "rural_health"
    ],
    "where": "Towns of 20,000 people or fewer",
-   "checked": "2026-12-27"
+   "checked": "2026-12-27",
+   "rural": true
   },
   {
    "name": "Farm and Ranch Stress Assistance Network",
@@ -1186,7 +1334,8 @@
     "research"
    ],
    "where": "Rural Nebraska",
-   "checked": "2026-12-27"
+   "checked": "2026-12-27",
+   "rural": true
   }
  ]
 }

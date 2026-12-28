@@ -866,7 +866,21 @@ function applyRole(id){
 }
 const sel = document.getElementById("roleSel");
 sel.addEventListener("change", () => applyRole(sel.value));
+// A link can carry the county: /research/#county=Box%20Butte (the Atlas county card uses this)
+function countyFromHash(){
+  const m = (location.hash.match(/county=([^&]+)/) || [])[1]; if (!m) return "";
+  let v = ""; try { v = decodeURIComponent(m).replace(/\+/g, " ").replace(/ County$/i, "").trim(); } catch(e){}
+  const o = [...document.getElementById("fdCounty").options].find(o => o.value && o.value.toLowerCase() === v.toLowerCase());
+  return o ? o.value : "";
+}
+function useHashCounty(){
+  const h = countyFromHash(); if (!h) return false;
+  county = h; document.getElementById("fdCounty").value = h;
+  try { localStorage.setItem("nsa-grant-county", h); } catch(e){}
+  return true;
+}
 { const cs = document.getElementById("fdCounty"); cs.value = county; if (cs.value !== county) { county = ""; cs.value = ""; }
+  useHashCounty();
   cs.addEventListener("change", () => { county = cs.value; try { county ? localStorage.setItem("nsa-grant-county", county) : localStorage.removeItem("nsa-grant-county"); } catch(e){} renderFD(); }); }
 document.getElementById("roleClear").addEventListener("click", () => { sel.value = ""; applyRole(""); });
 Promise.all([
@@ -890,14 +904,14 @@ function setTab(t, scroll){
 }
 function tabForHash(){
   const id = (location.hash || "").slice(1);
-  if (id === "funders") return "funders";
+  if (id === "funders" || countyFromHash()) return "funders";
   if (id === "whatworks") return "works";
   if (id && id.indexOf("=") < 0 && catEls[id]) return "research";
   return null;
 }
 tabBtns.forEach(b => b.addEventListener("click", () => setTab(b.dataset.tab, "top")));
-window.addEventListener("hashchange", () => { const t = tabForHash(); if (t) { setTab(t); const el = document.getElementById(location.hash.slice(1)); if (el && t === "research") el.scrollIntoView(); } });
-{ const t = tabForHash(); if (t) { setTab(t); if (t === "research") { const el = document.getElementById(location.hash.slice(1)); if (el) setTimeout(() => el.scrollIntoView(), 80); } } }
+window.addEventListener("hashchange", () => { if (useHashCounty()) renderFD(); const t = tabForHash(); if (t) { setTab(t); const el = document.getElementById(location.hash.slice(1)); if (el && t === "research") el.scrollIntoView(); } });
+{ const t = tabForHash(); if (t) { setTab(t); if (countyFromHash()) setTimeout(() => document.querySelector(".tabs").scrollIntoView(), 80); if (t === "research") { const el = document.getElementById(location.hash.slice(1)); if (el) setTimeout(() => el.scrollIntoView(), 80); } } }
 </script>
 
 <script>

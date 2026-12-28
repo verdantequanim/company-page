@@ -125,6 +125,7 @@ select{width:100%;max-width:100%;min-width:0}
 .wrap[data-tab="works"] .layout,.wrap[data-tab="funders"] .layout{grid-template-columns:minmax(0,1fr)}
 .cat{scroll-margin-top:84px}
 .copy[hidden]{display:none}
+.fdpick{margin:18px 0 0;padding:16px 18px;max-width:560px}.fdpick label{display:block;margin-bottom:8px}.fdpick select{font:inherit;padding:10px 12px;width:100%;max-width:340px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}.fdpick .about{margin:8px 0 0}.fd1 .fitTag{white-space:normal;display:inline-block}
 .fdg{margin-top:34px}.fdg h3{font-size:21px;margin:0 0 2px}.fdg h3 span{font-weight:400;font-size:15px;opacity:.7;margin-left:4px}
 .fdl{margin:6px 0 4px;display:grid;gap:4px;max-width:78ch}.fdrow{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;font-size:15.5px;line-height:1.45}.fdrow dt{font-weight:600}.fdrow dd{margin:0}
 @media(max-width:560px){.fdrow{grid-template-columns:1fr;gap:0}.fdl{gap:9px}}
@@ -717,6 +718,7 @@ select{width:100%;max-width:100%;min-width:0}
       <section class="cat partner" id="funders">
         <div class="cathead"><h2>Find grant money</h2><div class="n" id="fdN">Funding programs, from their own pages</div></div>
         <p class="about">This list is for counties, hospitals, schools, tribes and nonprofits. For each program you'll see who can apply and when, if the program says, plus a link to its own page. The ones due soonest come first. We checked every one on <span id="fdDate">December 27, 2026</span>, but dates change, so look at the program's page before you count on one.</p>
+        <div class="panel fdpick"><label for="fdCounty"><b>Show grants for my county</b></label><select id="fdCounty"><option value="">All of Nebraska</option><option>Adams</option><option>Antelope</option><option>Arthur</option><option>Banner</option><option>Blaine</option><option>Boone</option><option>Box Butte</option><option>Boyd</option><option>Brown</option><option value="Buffalo">Buffalo (city of Kearney)</option><option>Burt</option><option>Butler</option><option>Cass</option><option>Cedar</option><option>Chase</option><option>Cherry</option><option>Cheyenne</option><option>Clay</option><option>Colfax</option><option>Cuming</option><option>Custer</option><option>Dakota</option><option>Dawes</option><option>Dawson</option><option>Deuel</option><option>Dixon</option><option value="Dodge">Dodge (Fremont)</option><option value="Douglas">Douglas (Omaha)</option><option>Dundy</option><option>Fillmore</option><option>Franklin</option><option>Frontier</option><option>Furnas</option><option>Gage</option><option>Garden</option><option>Garfield</option><option>Gosper</option><option>Grant</option><option>Greeley</option><option value="Hall">Hall (Grand Island)</option><option>Hamilton</option><option>Harlan</option><option>Hayes</option><option>Hitchcock</option><option>Holt</option><option>Hooker</option><option>Howard</option><option>Jefferson</option><option>Johnson</option><option value="Kearney">Kearney (Minden)</option><option>Keith</option><option>Keya Paha</option><option>Kimball</option><option>Knox</option><option value="Lancaster">Lancaster (city of Lincoln)</option><option value="Lincoln">Lincoln (North Platte)</option><option>Logan</option><option>Loup</option><option>Madison</option><option>McPherson</option><option>Merrick</option><option>Morrill</option><option>Nance</option><option>Nemaha</option><option>Nuckolls</option><option>Otoe</option><option>Pawnee</option><option>Perkins</option><option>Phelps</option><option>Pierce</option><option>Platte</option><option>Polk</option><option>Red Willow</option><option>Richardson</option><option>Rock</option><option>Saline</option><option>Sarpy</option><option>Saunders</option><option>Scotts Bluff</option><option>Seward</option><option>Sheridan</option><option>Sherman</option><option>Sioux</option><option>Stanton</option><option>Thayer</option><option>Thomas</option><option>Thurston</option><option>Valley</option><option>Washington</option><option>Wayne</option><option>Webster</option><option>Wheeler</option><option>York</option></select><p class="about" id="fdCN" role="status">Pick your county to hide grants that only cover other places.</p></div>
         <div id="fdBody"></div>
       </section>
       <footer>82 sources in 15 categories. We read the summary of each one and checked it against its PubMed or federal record. The date is next to each source. On December 27, 2026 we checked again that none has been withdrawn. We report what was measured, not why. Questions: <a href="mailto:jluginbill@verdantequanim.com">jluginbill@verdantequanim.com</a> · The data file is <a href="research.json">research.json</a>.</footer>
@@ -795,6 +797,14 @@ function fdState(f, today){
   if (f.kind === "deadline") return { g: "open", next };
   return { g: f.kind };
 }
+const METRO = ["Douglas","Lancaster","Sarpy"];
+let county = ""; try { county = localStorage.getItem("nsa-grant-county") || ""; } catch(e){}
+// "" = not in this county, "yes" = covered, "local" = made for this area, "near" = next door, "rural" = city county, rural-only grant
+function covers(f, c){
+  if (f.counties) return f.counties.includes(c) ? "local" : (f.near||[]).includes(c) ? "near" : "";
+  return f.rural && METRO.includes(c) ? "rural" : "yes";
+}
+const COVER_TAG = { local: "covers your area", near: "next to your county, ask first", rural: "rural places only, ask if yours counts" };
 function renderFD(){
   const body = document.getElementById("fdBody"), n = document.getElementById("fdN"), tab = document.getElementById("fdTab");
   const fs = FD.funders || [];
@@ -803,7 +813,9 @@ function renderFD(){
   const tags = role ? (role.funder_tags || []) : [], all = tags.includes("all");
   const fits = f => all || (f.tags||[]).some(x => tags.includes(x));
   const marks = role && tags.length && !all;
-  const items = fs.map((f,i) => ({ f, i, s: fdState(f, today) }));
+  const items = fs.map((f,i) => ({ f, i, s: fdState(f, today), c: county ? covers(f, county) : "yes" })).filter(x => x.c);
+  const cn = document.getElementById("fdCN");
+  if (cn) cn.innerHTML = county ? `Showing <b>${items.length}</b> of ${fs.length} for <b>${esc(county)} County</b>. The other ${fs.length - items.length} only cover other places.` : "Pick your county to hide grants that only cover other places.";
   const open = items.filter(x => x.s.g === "open").length;
   n.textContent = `${fs.length} grants and places to look. ${open} have a due date and are open now.`;
   const dt = document.getElementById("fdDate"); if (dt && FD.updated) dt.textContent = nice(FD.updated);
@@ -820,7 +832,7 @@ function renderFD(){
       if (later.length) when += `After that: ${later.map(d => nice(d)).join(", ").replace(/, (\d{4})/g, " $1").replace(/ \d{4}/g, "")}. `;
       if (f.when) when += esc(f.when.replace(/\.?$/, "."));
     }
-    return `<div class="fd1${marks && fits(f) ? " fit" : ""}"><div class="sp">${esc(f.sponsor)}</div><div class="nm">${esc(f.name)}${marks && fits(f) ? `<span class="fitTag">may fit you</span>` : ""}</div><dl class="fdl">${row("Pays for", esc(f.pays))}${row("Who can apply", f.can === "See each grant." ? "" : esc(f.can))}${row("How much", f.much === "See each grant" ? "" : esc(f.much))}${row("When", when.trim())}${row("Where", esc(f.where))}${row("Good to know", esc(f.note))}</dl><div class="by"><a href="${esc(f.url)}" target="_blank" rel="noopener">Go to the ${s.g === "list" ? "list" : "program's page"}</a>${f.checked ? " · checked " + esc(nice(f.checked)) : ""}</div></div>`; };
+    return `<div class="fd1${marks && fits(f) ? " fit" : ""}"><div class="sp">${esc(f.sponsor)}</div><div class="nm">${esc(f.name)}${marks && fits(f) ? `<span class="fitTag">may fit you</span>` : ""}${COVER_TAG[x.c] ? `<span class="fitTag">${COVER_TAG[x.c]}</span>` : ""}</div><dl class="fdl">${row("Pays for", esc(f.pays))}${row("Who can apply", f.can === "See each grant." ? "" : esc(f.can))}${row("How much", f.much === "See each grant" ? "" : esc(f.much))}${row("When", when.trim())}${row("Where", esc(f.where))}${row("Good to know", esc(f.note))}</dl><div class="by"><a href="${esc(f.url)}" target="_blank" rel="noopener">Go to the ${s.g === "list" ? "list" : "program's page"}</a>${f.checked ? " · checked " + esc(nice(f.checked)) : ""}</div></div>`; };
   body.innerHTML = (marks ? `<p class="about">Grants that may fit a <b>${esc(role.label)}</b> are first in each group and marked.</p>` : "")
     + FD_GROUPS.map(([g,h,sub]) => { const xs = items.filter(x => x.s.g === g);
       if (!xs.length) return "";
@@ -854,6 +866,8 @@ function applyRole(id){
 }
 const sel = document.getElementById("roleSel");
 sel.addEventListener("change", () => applyRole(sel.value));
+{ const cs = document.getElementById("fdCounty"); cs.value = county; if (cs.value !== county) { county = ""; cs.value = ""; }
+  cs.addEventListener("change", () => { county = cs.value; try { county ? localStorage.setItem("nsa-grant-county", county) : localStorage.removeItem("nsa-grant-county"); } catch(e){} renderFD(); }); }
 document.getElementById("roleClear").addEventListener("click", () => { sel.value = ""; applyRole(""); });
 Promise.all([
   fetch("../data/audiences.json").then(r => r.ok ? r.json() : { audiences: [] }).catch(() => ({ audiences: [] })),

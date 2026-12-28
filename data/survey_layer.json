@@ -1,0 +1,379 @@
+{
+ "spec_version": "1.4",
+ "as_of": "2026-12-27",
+ "floor": 30,
+ "counties": {
+  "Adams": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Antelope": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Arthur": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Banner": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Blaine": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Boone": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Box Butte": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Boyd": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Brown": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Buffalo": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Burt": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Butler": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Cass": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Cedar": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Chase": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Cherry": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Cheyenne": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Clay": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Colfax": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Cuming": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Custer": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Dakota": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Dawes": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Dawson": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Deuel": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Dixon": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Dodge": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Douglas": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Dundy": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Fillmore": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Franklin": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Frontier": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Furnas": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Gage": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Garden": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Garfield": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Gosper": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Grant": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Greeley": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Hall": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Hamilton": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Harlan": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Hayes": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Hitchcock": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Holt": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Hooker": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Howard": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Jefferson": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Johnson": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Kearney": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Keith": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Keya Paha": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Kimball": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Knox": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Lancaster": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Lincoln": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Logan": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Loup": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Madison": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "McPherson": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Merrick": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Morrill": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Nance": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Nemaha": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Nuckolls": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Otoe": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Pawnee": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Perkins": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Phelps": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Pierce": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Platte": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Polk": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Red Willow": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Richardson": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Rock": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Saline": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Sarpy": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Saunders": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Scotts Bluff": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Seward": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Sheridan": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Sherman": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Sioux": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Stanton": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Thayer": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Thomas": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Thurston": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Valley": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Washington": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Wayne": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Webster": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "Wheeler": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  },
+  "York": {
+   "status": "UNDER_FLOOR",
+   "band": "fewer than 10"
+  }
+ }
+}

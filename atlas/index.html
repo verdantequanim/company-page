@@ -113,6 +113,7 @@ svg{display:block;width:100%;height:auto;max-width:100%}
 .card{padding:16px 18px;display:grid;gap:10px;align-content:start;min-width:0}
 .card h3{font:600 12px/1 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:0}
 .cname{font:700 24px/1.1 var(--display);margin:0}
+.grantlink{margin:6px 0 10px}.grantlink a{color:var(--survey);font-weight:600}
 .popline{margin:4px 0 0;font:500 12px var(--mono);letter-spacing:.04em;color:var(--muted)}
 .popline b{color:var(--ink);font-weight:600}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
@@ -300,6 +301,7 @@ a{color:var(--accent)}
           <h3>County priorities</h3>
           <p class="cname" id="prioName"></p>
           <p class="popline" id="prioPop"></p>
+          <div id="prioGrant"></div>
           <p class="def">Each list is ranked from the strongest signal down. A rank is where this county sits against the other 92 Nebraska counties; the priority call belongs to the county and the data governance board. Shaded rows are where this county ranks in the top quarter of the state (rank 23 or better of 93). White rows are everywhere else.</p>
         </div>
         <div class="priogrid">
@@ -569,7 +571,7 @@ function render(){
 function showDetail(id){
   const it = itemById[current]; const L = layerValues(); const vals = L.vals; const v = vals[id];
   const c = (AGG.counties||{})[id];
-  let head = `<h3>County detail</h3><p class="cname">${names[id]} County</p>${popLine(id, c && c.status === "RELEASED" ? c : null)}`;
+  let head = `<h3>County detail</h3><p class="cname">${names[id]} County</p>${popLine(id, c && c.status === "RELEASED" ? c : null)}${grantLink(id)}`;
   if (it.places && v == null) {
     document.getElementById("detail").innerHTML = head + `<div class="svy"><strong>No number for this county.</strong> ${it.chr ? "County Health Rankings" : "CDC PLACES"} did not report one.</div>`;
     return;
@@ -661,6 +663,7 @@ function rowPublic(r){
 }
 function showPriorities(id){
   document.getElementById("prioName").textContent = names[id] + " County";
+  document.getElementById("prioGrant").innerHTML = grantLink(id);
   const popEl = document.getElementById("prioPop"); if (popEl) { const pl = popLine(id, (AGG.counties||{})[id]); popEl.outerHTML = pl ? pl.replace('<p class="popline">', '<p class="popline" id="prioPop">') : '<p class="popline" id="prioPop"></p>'; }
   const cdc = cdcRanked(id), chr = chrRanked(id);
   document.getElementById("prioCdc").innerHTML = cdc.map(rowPublic).join("");
@@ -808,6 +811,8 @@ function showChain(id){
   document.getElementById("chainFoot").innerHTML = `Priorities are the topics where ${esc(names[id])} County is in the top quarter of the state, strongest signal first. ${live ? `HeadWater layer live since ${fmtDate(new Date(live+"T00:00:00"))}.` : "HeadWater layer not yet live for this county."} ${nInv} reported item${nInv===1?"":"s"} in place. Reports are verified before posting; nothing here is a judgment of the county, and the priority call belongs to the county and the data governance board. <a href="../research/#role=grant_writer">Writing a grant for this county? Start in the Research Library</a>`;
 }
 let POP = { counties: {} };
+// Opens the Grant money tab with this county already picked.
+function grantLink(id){ return `<p class="grantlink"><a href="../research/#county=${encodeURIComponent(names[id])}">See grant money for ${names[id]} County</a></p>`; }
 function popLine(id, c){
   const p = POP.counties[id]; if (!p) return "";
   const per = c && c.n ? ` · <b>${(c.n / p.pop * 1000).toFixed(1)}</b> HeadWater responses per 1,000 residents` : "";

@@ -570,6 +570,10 @@ function showDetail(id){
   const it = itemById[current]; const L = layerValues(); const vals = L.vals; const v = vals[id];
   const c = (AGG.counties||{})[id];
   let head = `<h3>County detail</h3><p class="cname">${names[id]} County</p>${popLine(id, c && c.status === "RELEASED" ? c : null)}`;
+  if (it.places && v == null) {
+    document.getElementById("detail").innerHTML = head + `<div class="svy"><strong>No number for this county.</strong> ${it.chr ? "County Health Rankings" : "CDC PLACES"} did not report one.</div>`;
+    return;
+  }
   if (it.places) {
     const arr = Object.values(vals).sort(d3.ascending), med = d3.median(arr);
     const worseHigh = !(it.chr && it.worse === false);

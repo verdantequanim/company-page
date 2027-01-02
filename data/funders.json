@@ -160,6 +160,29 @@
    ]
   },
   {
+   "name": "Women Investing in Nebraska (WIN) grants",
+   "sponsor": "Women Investing in Nebraska",
+   "pays": "Projects that meet a serious need and make a difference for Nebraskans.",
+   "can": "Nebraska nonprofits and University of Nebraska programs.",
+   "much": "Changes each year. In 2026, two programs shared $305,710.",
+   "when": "That date is for a short letter. WIN then invites 12 to 16 groups to send a full application.",
+   "kind": "deadline",
+   "url": "https://nufoundation.org/university-of-nebraska-programs-nonprofits-eligible-for-2027-win-grants/",
+   "tags": [
+    "community",
+    "education",
+    "public_health",
+    "extension",
+    "foundation"
+   ],
+   "where": "Nebraska",
+   "checked": "2027-01-01",
+   "opens": "2027-01-05",
+   "due": [
+    "2027-01-27"
+   ]
+  },
+  {
    "name": "Building for Tomorrow",
    "sponsor": "Kearney Area Community Foundation",
    "pays": "Programs and projects in the Kearney area.",
@@ -294,6 +317,35 @@
     "Saunders",
     "Seward"
    ]
+  },
+  {
+   "name": "Rural Community Impact Grant",
+   "sponsor": "Heartland United Way",
+   "pays": "Health, youth, money skills and stronger towns. Not buildings or other big purchases, scholarships, camps, youth sports, fire departments or religious activities.",
+   "can": "Nonprofits located in and serving these places. One application per group.",
+   "much": "Up to $1,500",
+   "kind": "deadline",
+   "url": "https://www.heartlandunitedway.org/rural-community-impact-grant",
+   "tags": [
+    "community",
+    "education",
+    "public_health",
+    "behavioral_health",
+    "foundation"
+   ],
+   "where": "Hamilton, Howard and Merrick counties, and the rural towns in Hall County",
+   "checked": "2027-01-01",
+   "opens": "2027-01-18",
+   "due": [
+    "2027-02-26"
+   ],
+   "counties": [
+    "Hall",
+    "Hamilton",
+    "Howard",
+    "Merrick"
+   ],
+   "rural": true
   },
   {
    "name": "Community Interest Funds and Neighborhood Grants",
@@ -546,6 +598,29 @@
     "2027-05-28"
    ],
    "rural": true
+  },
+  {
+   "name": "Nebraska Environmental Trust grants",
+   "sponsor": "Nebraska Environmental Trust",
+   "pays": "Wildlife habitat, clean water, clean air, healthy soil and waste management.",
+   "can": "People, private groups and public offices. A business must show its project helps the public.",
+   "much": "No set minimum or maximum. A match is not required, but it helps your score.",
+   "when": "Opens around July.",
+   "kind": "expected",
+   "url": "https://environmentaltrust.nebraska.gov/grants/",
+   "tags": [
+    "agriculture",
+    "community",
+    "education",
+    "extension",
+    "research"
+   ],
+   "where": "Nebraska",
+   "note": "The Trust pays you back after you spend the money.",
+   "checked": "2027-01-01",
+   "due": [
+    "2027-09-07"
+   ]
   },
   {
    "name": "Nebraska Blue Foundation spring grants",
